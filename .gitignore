@@ -1,0 +1,31 @@
+# Môi trường
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+studio/out/
+studio/.remotion/
+
+# Dữ liệu giọng cá nhân (chỉ giữ trên máy)
+*.m4a
+giong/
+voice_test/
+finetune/*/raw_audio/
+finetune/*/*.parquet
+finetune/output/
+
+# Mã nguồn bên thứ ba tải về
+vendor/
+
+# Sản phẩm render và file nặng
+*.mp4
+*.wav
+kich_ban/*/am_thanh/
+kich_ban/*/lipsync/
+kich_ban/*/review/
+kich_ban/*/xuat/
+
+# Bí mật
+.env
+*.token
+.claude/settings.local.json

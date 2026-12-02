@@ -1,0 +1,1805 @@
+{
+ "title": "Vàng lên 5.600 đô rồi rơi hơn một phần ba: chuyện gì đã xảy ra?",
+ "cast": [
+  {
+   "id": "ong-fed",
+   "name": "Ông Fed",
+   "desc": "ông già đeo kính tròn, vest xám, thẻ đeo cổ in chữ FED, luôn đứng cạnh van lãi suất"
+  },
+  {
+   "id": "ong-do-la",
+   "name": "Ông Đô La",
+   "desc": "lực sĩ người que màu xanh lá, ngực in chữ $, gầy nhom khi đô yếu, cơ bắp cuồn cuộn khi đô mạnh"
+  },
+  {
+   "id": "thu-kho",
+   "name": "Thủ kho ngân hàng trung ương",
+   "desc": "mũ bảo hộ vàng, áo khoác có huy hiệu ngân hàng, kẹp sổ kiểm kê"
+  },
+  {
+   "id": "dam-dong",
+   "name": "Đám đông mua vàng",
+   "desc": "năm đến tám người que đội nón, cầm phong bì tiền, xếp hàng"
+  },
+  {
+   "id": "thuong-nhan",
+   "name": "Thương nhân sàn giao dịch",
+   "desc": "áo sơ mi trắng, cà vạt đỏ, tai nghe, tay cầm cốc cà phê"
+  }
+ ],
+ "sets": [
+  {
+   "id": "tiem-vang",
+   "name": "Tiệm vàng Việt Nam",
+   "desc": "quầy kính sáng, bảng LED giá đỏ trên tường, cửa cuốn, vỉa hè có hàng người"
+  },
+  {
+   "id": "san-giao-dich",
+   "name": "Sàn giao dịch",
+   "desc": "bảng điện tử khổng lồ có biểu đồ giá vàng, dãy bàn máy tính, đèn trần trắng"
+  },
+  {
+   "id": "kho-vang",
+   "name": "Kho vàng ngân hàng trung ương",
+   "desc": "cửa thép tròn khổng lồ, kệ vàng thỏi cao tới trần, xe nâng"
+  },
+  {
+   "id": "phong-fed",
+   "name": "Phòng máy của Fed",
+   "desc": "một cái van lãi suất khổng lồ gắn đồng hồ đo kim đỏ, ống dẫn chằng chịt"
+  },
+  {
+   "id": "eo-bien",
+   "name": "Eo biển Hoóc-mút",
+   "desc": "mặt biển xanh, tàu chở dầu, phao chắn ngang có biển ĐÓNG"
+  },
+  {
+   "id": "cay-xang",
+   "name": "Cây xăng ở Mỹ",
+   "desc": "bảng giá số lớn, trụ bơm, ô tô xếp hàng"
+  },
+  {
+   "id": "ngan-hang",
+   "name": "Quầy ngân hàng",
+   "desc": "quầy giao dịch, bảng lãi suất, két sắt, sổ tiết kiệm trên bàn"
+  }
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Tháng một năm nay, người ta xếp hàng từ sáng sớm để mua vàng.",
+   "visual": "hàng người dài uốn quanh vỉa hè trước tiệm vàng, Quân đứng cuối hàng, ngáp",
+   "onscreen": null,
+   "camera": "toàn",
+   "sources": []
+  },
+  {
+   "i": 2,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Mỗi lượng vàng miếng lúc đó khoảng một trăm chín mươi triệu đồng.",
+   "visual": "cận bảng LED đỏ trên tường tiệm, số nhảy lên liên tục rồi dừng",
+   "onscreen": "SJC ~190 TRIỆU/LƯỢNG",
+   "camera": "cận",
+   "sources": [
+    "F18"
+   ]
+  },
+  {
+   "i": 3,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Còn cuối tháng mười một, bảng giá chỉ còn khoảng một trăm ba mươi sáu triệu.",
+   "visual": "cửa cuốn kéo lên, vỉa hè vắng tanh, bảng LED tụt số từng nấc",
+   "onscreen": "SJC 136 TRIỆU/LƯỢNG",
+   "camera": null,
+   "sources": [
+    "F19"
+   ]
+  },
+  {
+   "i": 4,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ai mua ở đỉnh, bán lại bây giờ, mỗi lượng mất gần sáu mươi triệu.",
+   "visual": "Quân ôm một thỏi vàng đứng một mình giữa vỉa hè, gió thổi lá bay qua",
+   "onscreen": "−59 TRIỆU/LƯỢNG",
+   "camera": null,
+   "sources": [
+    "C2"
+   ]
+  },
+  {
+   "i": 5,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Gần bằng mấy năm tiền trọ của tôi.",
+   "visual": "Cường đi ngang, giơ điện thoại chụp ảnh tự sướng cạnh Quân",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 6,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Ông có thôi đi không.",
+   "visual": "Quân giật lấy điện thoại, Cường vẫn giữ nguyên tư thế tạo dáng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 7,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Kỷ niệm mà ông.",
+   "visual": "Cường giật lại điện thoại, cất vào túi, vuốt cọng lá trên đầu",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 8,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Giá vàng thế giới cũng đang ở mức thấp nhất khoảng mười bốn tháng.",
+   "visual": "thỏi vàng trong tay Quân xì hơi như quả bóng, teo lại",
+   "onscreen": "THẤP NHẤT 14 THÁNG",
+   "camera": null,
+   "sources": [
+    "F16"
+   ]
+  },
+  {
+   "i": 9,
+   "scene": "Ngày vàng sập",
+   "title_card": "Thứ Sáu, 30/01/2026",
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Mọi chuyện bắt đầu đổi chiều vào một ngày thứ Sáu.",
+   "visual": "sàn giao dịch sáng sủa, bảng điện tử khổng lồ có biểu đồ vàng dựng đứng, thương nhân cụng cốc ăn mừng",
+   "onscreen": null,
+   "camera": "toàn",
+   "sources": []
+  },
+  {
+   "i": 10,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Hôm trước đó, vàng vừa chạm gần năm nghìn sáu trăm đô một ao-xơ.",
+   "visual": "cận biểu đồ, mũi tên vàng chọc lên tận trần nhà",
+   "onscreen": "ĐỈNH ~5.600 USD/OZ",
+   "camera": null,
+   "sources": [
+    "F4"
+   ]
+  },
+  {
+   "i": 11,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Lúc đó ai cũng tưởng vàng chỉ có một chiều là đi lên.",
+   "visual": "một thương nhân đeo kính râm nhảy múa trên bàn, tay vung cốc cà phê",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 12,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Rồi một tờ giấy bay vào.",
+   "visual": "một tờ giấy chập chờn bay qua cửa sổ, đáp xuống bàn thương nhân, dòng chữ hiện rõ",
+   "onscreen": "ĐỀ CỬ CHỦ TỊCH FED",
+   "camera": "đẩy vào",
+   "sources": []
+  },
+  {
+   "i": 13,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Tổng thống Đô-nan Trăm đề cử ông Ke-vin Oóc-sơ làm Chủ tịch Phét.",
+   "visual": "thương nhân cầm tờ giấy lên đọc, cả dãy bàn quay đầu nhìn",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 14,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Và trong một ngày, vàng giảm chín phẩy năm phần trăm.",
+   "visual": "bảng điện tử chuyển đỏ rực, đường giá cắm đầu thẳng xuống sàn",
+   "onscreen": "−9,5% TRONG 1 NGÀY",
+   "camera": "rung",
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 15,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Chín phẩy năm phần trăm một ngày?",
+   "visual": "Quân há hốc mồm, kính trễ xuống mũi",
+   "onscreen": null,
+   "camera": "cận",
+   "sources": []
+  },
+  {
+   "i": 16,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Mạnh nhất kể từ năm một nghìn chín trăm tám mươi hai.",
+   "visual": "cả dãy thương nhân đồng loạt đánh rơi cốc cà phê, cà phê văng tung tóe",
+   "onscreen": "MẠNH NHẤT TỪ 1982",
+   "camera": null,
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 17,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Bạc còn thảm hơn, mất gần ba mươi phần trăm.",
+   "visual": "một thỏi bạc trên bàn nứt đôi, rơi xuống ghế",
+   "onscreen": "BẠC −30%",
+   "camera": null,
+   "sources": [
+    "F7"
+   ]
+  },
+  {
+   "i": 18,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nhưng sao một tờ giấy lại làm vàng sập?",
+   "visual": "Quân cầm tờ giấy đề cử, lật qua lật lại soi dưới đèn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 19,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Ông Oóc-sơ được xem là người cứng rắn với lạm phát.",
+   "visual": "tờ giấy đề cử mọc hai cánh tay cơ bắp, khoanh tay nghiêm nghị",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F7"
+   ]
+  },
+  {
+   "i": 20,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Thị trường bớt lo Phét bị chính trị điều khiển.",
+   "visual": "một đám mây lo âu lơ lửng trên sàn bị thổi tan",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F7"
+   ]
+  },
+  {
+   "i": 21,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nỗi lo giảm thì sao lại hại vàng?",
+   "visual": "Quân chỉ vào chỗ đám mây vừa tan, mặt ngơ ngác",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 22,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Vì chính nỗi lo đó là một cái cột chống của vàng.",
+   "visual": "thỏi vàng đứng trên cái cột chữ LO ÂU; cột bị rút ra, thỏi vàng rơi bộp",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 23,
+   "scene": "Ngày vàng sập",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Vàng sập không vì bom đạn, mà vì một tờ giấy!",
+   "visual": "Cường giơ tờ giấy lên trời như cúp vô địch, nền là bảng điện tử đỏ",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  },
+  {
+   "i": 24,
+   "scene": "Câu hỏi",
+   "title_card": "Thế giới có chiến tranh, sao vàng lại rơi?",
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nhưng tờ giấy đó mới chỉ là cú đầu tiên.",
+   "visual": "sàn giao dịch mờ dần, đồng hồ trên tường quay nhanh qua nhiều tháng",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  },
+  {
+   "i": 25,
+   "scene": "Câu hỏi",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Một tháng sau, thế giới nổ ra chiến tranh. Lẽ ra vàng phải tăng chứ?",
+   "visual": "chữ lớn hiện từng phần trên nền tối: THẾ GIỚI CÓ CHIẾN TRANH… SAO VÀNG LẠI RƠI?",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 26,
+   "scene": "Câu hỏi",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Câu hỏi tỉ đô đấy. Hôm nay gỡ từng nút một.",
+   "visual": "Cường chui ra từ sau dòng chữ, cầm kính lúp soi chữ RƠI",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 27,
+   "scene": "Câu hỏi",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Chào các bạn, mình là Quân dấm.",
+   "visual": "Quân bước vào khung, vẫy tay chào, cà vạt bay nhẹ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 28,
+   "scene": "Câu hỏi",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Còn tôi là Cường tỏy. Bấm đăng ký đi rồi xem tiếp.",
+   "visual": "Cường chỉ thẳng vào ống kính, cọng lá trên đầu rung rinh",
+   "onscreen": null,
+   "camera": "cận",
+   "sources": []
+  },
+  {
+   "i": 29,
+   "scene": "Tua lại",
+   "title_card": "Năm 2025 – tháng 1/2026",
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Tua lại một chút. Năm hai nghìn không trăm hai mươi lăm, vàng tăng sáu mươi tư phần trăm.",
+   "visual": "lịch treo tường lật ngược về 2025, thỏi vàng trên kệ lớn dần như được bơm hơi",
+   "onscreen": "2025: +64%",
+   "camera": null,
+   "sources": [
+    "F1"
+   ]
+  },
+  {
+   "i": 30,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Sang năm nay, chỉ trong tháng một, nó tăng thêm hơn hai mươi bảy phần trăm.",
+   "visual": "thỏi vàng tiếp tục phồng, đẩy kệ bên cạnh nghiêng ra",
+   "onscreen": "THÁNG 1/2026: +27%",
+   "camera": null,
+   "sources": [
+    "F1"
+   ]
+  },
+  {
+   "i": 31,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ngày hai mươi lăm tháng một, lần đầu tiên vượt năm nghìn đô.",
+   "visual": "thỏi vàng phá ngưỡng một vạch kẻ trên tường in chữ 5.000, pháo giấy nổ",
+   "onscreen": "25/01: VƯỢT 5.000 USD",
+   "camera": null,
+   "sources": [
+    "F2"
+   ]
+  },
+  {
+   "i": 32,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Vậy vì sao nó tăng dữ thế?",
+   "visual": "Quân đứng dưới chân thỏi vàng khổng lồ, ngửa cổ nhìn lên",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 33,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Có bốn lý do. Mỗi lý do một món đồ.",
+   "visual": "Cường kéo một tấm bảng đen có bốn ô trống ra giữa kho",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 34,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Thứ nhất là nỗi sợ.",
+   "visual": "một đám mây đen phình to trên đầu đám đông; đám đông nối đuôi nhau vào kho",
+   "onscreen": "1. NỖI SỢ",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 35,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Sợ gì cơ?",
+   "visual": "Quân ngó lên đám mây, giơ ô che",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 36,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Nào là đe doạ thuế quan quanh đảo Grin-len, nào là chiến dịch quân sự ở Vê-nê-xu-ê-la.",
+   "visual": "trong đám mây hiện hai bản đồ nhỏ: đảo Grin-len và Vê-nê-xu-ê-la, có dấu chấm than",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F3"
+   ]
+  },
+  {
+   "i": 37,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Thứ hai, đồng đô la yếu.",
+   "visual": "Ông Đô La gầy nhom cố nâng một quả tạ nhỏ, run lẩy bẩy",
+   "onscreen": "2. ĐÔ LA YẾU",
+   "camera": null,
+   "sources": [
+    "F3"
+   ]
+  },
+  {
+   "i": 38,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Đô la yếu thì người ta tìm chỗ khác để cất tiền à?",
+   "visual": "Quân chạy tới đỡ quả tạ hộ Ông Đô La",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 39,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Đúng, và chỗ quen thuộc nhất là vàng. Thứ ba, ai cũng tin Phét sắp hạ lãi suất.",
+   "visual": "ông Fed đặt tay lên cái van khổng lồ, chuẩn bị vặn xuống",
+   "onscreen": "3. KỲ VỌNG HẠ LÃI SUẤT",
+   "camera": null,
+   "sources": [
+    "F3"
+   ]
+  },
+  {
+   "i": 40,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Thứ tư, ngân hàng trung ương các nước gom vàng, mỗi năm hơn một nghìn tấn.",
+   "visual": "Thủ kho lái xe nâng chở nguyên một pallet vàng, kệ đầy ắp",
+   "onscreen": "4. >1.000 TẤN/NĂM",
+   "camera": null,
+   "sources": [
+    "F5"
+   ]
+  },
+  {
+   "i": 41,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Khoan. Lãi suất thì liên quan gì tới vàng?",
+   "visual": "Quân giơ tay chặn xe nâng lại, xe nâng thắng gấp",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 42,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Ra đây tôi chỉ cho.",
+   "visual": "Cường kéo Quân tới quầy ngân hàng, đặt thỏi vàng và sổ tiết kiệm cạnh nhau",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 43,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Vàng là cục kim loại nằm im. Nó không đẻ ra đồng lãi nào.",
+   "visual": "thỏi vàng nằm ngủ trong két sắt, ngáy ra chữ Z",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 44,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Còn sổ tiết kiệm thì tháng nào cũng mọc thêm tiền.",
+   "visual": "cuốn sổ tiết kiệm mở ra, tờ tiền mọc lên như mầm cây",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 45,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nhưng nếu lãi suất thấp thì sao?",
+   "visual": "bảng lãi suất trên tường tụt về số rất nhỏ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 46,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Thì sổ mọc chậm như rùa, giữ vàng cũng chẳng thiệt gì.",
+   "visual": "mầm tiền trong sổ chỉ nhú một chút rồi héo; thỏi vàng vẫn ngủ ngon",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 47,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Hiểu rồi. Vàng sáng giá khi người ta sợ, và khi tiền gửi chẳng sinh lãi.",
+   "visual": "Quân dán hai nhãn lên thỏi vàng: NỖI SỢ và LÃI THẤP",
+   "onscreen": "VÀNG TĂNG = SỢ + LÃI THẤP",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 48,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Nhớ hai cái nhãn này. Lát nữa nó bị bóc ra đấy.",
+   "visual": "Cường gõ gõ vào hai cái nhãn, nháy mắt với ống kính",
+   "onscreen": null,
+   "camera": "cận",
+   "sources": []
+  },
+  {
+   "i": 49,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": "Thứ Bảy, 28/02/2026",
+   "set": "eo-bien",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Ngày hai mươi tám tháng hai, Mỹ và I-xra-en mở chiến dịch tấn công I-ran.",
+   "visual": "toàn cảnh eo biển lúc hoàng hôn, xa xa có khói bốc lên, tàu dầu nằm chờ",
+   "onscreen": "28/02/2026",
+   "camera": "toàn",
+   "sources": [
+    "F8"
+   ]
+  },
+  {
+   "i": 50,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "I-ran đáp trả và chặn eo biển Hoóc-mút.",
+   "visual": "một phao chắn khổng lồ kéo ngang mặt biển, biển ĐÓNG dựng lên",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F8"
+   ]
+  },
+  {
+   "i": 51,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Khoảng một phần năm lượng dầu thế giới bị kẹt lại.",
+   "visual": "hàng tàu dầu xếp dài như kẹt xe, tàu sau bấm còi tàu trước",
+   "onscreen": "~1/5 DẦU THẾ GIỚI",
+   "camera": null,
+   "sources": [
+    "F9"
+   ]
+  },
+  {
+   "i": 52,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Theo sách vở thì có chiến tranh, người ta sợ, vàng phải tăng vèo vèo.",
+   "visual": "Cường mở một cuốn sách dày, trang sách vẽ mũi tên vàng đi lên",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 53,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Nhưng lần này có một hàng domino khác.",
+   "visual": "Cường gập sách lại, quay sang chỉ một hàng domino khổng lồ dựng trên mặt biển",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 54,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Ông đẩy từng quân một đi.",
+   "visual": "Quân xắn tay áo, đứng cạnh quân domino đầu tiên",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 55,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Quân thứ nhất: dầu. Giá dầu thô Mỹ có lúc vượt một trăm đô một thùng.",
+   "visual": "quân domino in hình thùng dầu đổ xuống, tràn sang khung hình tiếp theo",
+   "onscreen": "DẦU > 100 USD/THÙNG",
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 56,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "cay-xang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Quân thứ hai: xăng.",
+   "visual": "domino thùng dầu đổ đập vào quân domino hình trụ bơm xăng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 57,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "cay-xang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Tháng mười, giá xăng ở Mỹ đắt hơn cùng kỳ năm ngoái ba mươi bảy phần trăm.",
+   "visual": "bảng giá cây xăng nhảy số liên tục, một ông tài xế đánh rơi chìa khoá",
+   "onscreen": "XĂNG +37,4%",
+   "camera": null,
+   "sources": [
+    "F11"
+   ]
+  },
+  {
+   "i": 58,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "cay-xang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Quân thứ ba chắc là giá cả nói chung.",
+   "visual": "Quân thổi một quả bóng bay in chữ GIÁ CẢ, quả bóng phồng to dần",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 59,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "cay-xang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Chuẩn. Tháng chín, giá cả ở Mỹ cao hơn năm ngoái ba phẩy bảy phần trăm.",
+   "visual": "quả bóng GIÁ CẢ phồng tới mức nhấc Quân lơ lửng khỏi mặt đất",
+   "onscreen": "LẠM PHÁT MỸ 3,7%",
+   "camera": null,
+   "sources": [
+    "F11"
+   ]
+  },
+  {
+   "i": 60,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Thế là tới quân thứ tư.",
+   "visual": "quả bóng bay trôi vào phòng máy của Fed, va vào cái van khổng lồ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 61,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Ông Fed?",
+   "visual": "ông Fed quay lại, đẩy kính, nhìn quả bóng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 62,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ngày mười sáu tháng chín, Phét tăng lãi suất lần đầu tiên kể từ năm hai nghìn không trăm hai mươi ba.",
+   "visual": "ông Fed dùng cả hai tay vặn van lên, kim đồng hồ đo nhảy vọt",
+   "onscreen": "16/09: LÃI SUẤT 3,75–4%",
+   "camera": "đẩy vào",
+   "sources": [
+    "F12"
+   ]
+  },
+  {
+   "i": 63,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ông ấy nói lạm phát đã quá cao, quá lâu.",
+   "visual": "ông Fed lau mồ hôi, chỉ vào quả bóng GIÁ CẢ đang dính trên trần",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F12"
+   ]
+  },
+  {
+   "i": 64,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Lãi suất tăng thì đồng đô la mạnh lên.",
+   "visual": "hơi từ van phun vào Ông Đô La; Ông Đô La phồng cơ bắp từng nhịp",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 65,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Giữa tháng mười một, đô la lên mức cao nhất mười chín tháng.",
+   "visual": "Ông Đô La cơ bắp cuồn cuộn, nâng quả tạ khổng lồ bằng một tay",
+   "onscreen": "USD CAO NHẤT 19 THÁNG",
+   "camera": null,
+   "sources": [
+    "F13"
+   ]
+  },
+  {
+   "i": 66,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Và quân domino cuối cùng là… vàng.",
+   "visual": "Ông Đô La búng tay một cái, thỏi vàng trên bàn ngã lăn quay",
+   "onscreen": null,
+   "camera": "rung",
+   "sources": []
+  },
+  {
+   "i": 67,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Nhưng vì sao lãi suất cao lại đánh gục vàng?",
+   "visual": "Quân quay lại quầy ngân hàng, bảng lãi suất trên tường giờ hiện số to",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 68,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Vì giờ sổ tiết kiệm mọc tiền nhanh như nấm sau mưa.",
+   "visual": "cuốn sổ tiết kiệm mọc cả một bụi tiền, lá tiền rơi xuống bàn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 69,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Còn vàng thì vẫn ngủ. Ôm vàng là bỏ lỡ tiền lãi.",
+   "visual": "thỏi vàng vẫn ngáy trong két; một mũi tên đỏ chỉ vào đống tiền lãi bị bỏ lỡ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 70,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Vậy là tiền rút khỏi vàng, chạy sang chỗ có lãi.",
+   "visual": "những tờ tiền mọc chân chạy khỏi két vàng, xếp hàng vào sổ tiết kiệm",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 71,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "ngan-hang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Tiền nó cũng biết tính toán lắm ông ạ.",
+   "visual": "một tờ tiền đeo kính, ngồi bấm máy tính, gật gù",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 72,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Tức là chiến tranh tác động lên vàng theo hai đường ngược nhau.",
+   "visual": "Quân đứng giữa hai mũi tên lớn trên mặt biển: một mũi chỉ lên, một mũi chỉ xuống",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 73,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Đường nỗi sợ đẩy vàng lên. Đường giá xăng và lãi suất kéo vàng xuống.",
+   "visual": "kéo co: đám mây sợ hãi kéo một đầu thỏi vàng, Ông Đô La kéo đầu kia",
+   "onscreen": "NỖI SỢ ↑   LÃI SUẤT ↓",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 74,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Và năm nay, Ông Đô La thắng kéo co!",
+   "visual": "Ông Đô La giật mạnh, đám mây sợ hãi bị kéo ngã sấp xuống biển",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 75,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Thứ được gọi là bảo hiểm chiến tranh lại bị chính chiến tranh làm mất giá.",
+   "visual": "thỏi vàng đội mũ cứu hộ ngồi trên phao, phao bị domino đè xẹp",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 76,
+   "scene": "Nghịch lý chiến tranh",
+   "title_card": null,
+   "set": "eo-bien",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Qua đúng cái cây xăng. Ai mà ngờ.",
+   "visual": "Cường ngồi trên quân domino cuối cùng, chống cằm, nhún vai",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  },
+  {
+   "i": 77,
+   "scene": "Ai mua, ai bán",
+   "title_card": "Quý 3/2026",
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Thế bây giờ ai còn mua vàng?",
+   "visual": "cửa thép tròn của kho vàng từ từ quay mở, ánh sáng hắt ra",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 78,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Hội đồng Vàng Thế giới vừa công bố số liệu quý ba.",
+   "visual": "Thủ kho cầm một xấp báo cáo dày cộp đặt lên bàn",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F14"
+   ]
+  },
+  {
+   "i": 79,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Quý ba là từ tháng bảy tới tháng chín nhé các bạn.",
+   "visual": "Quân lật tờ lịch treo trong kho, khoanh ba tháng bảy, tám, chín",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 80,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Ngân hàng trung ương các nước mua ba trăm hai mươi mốt tấn.",
+   "visual": "một đoàn xe nâng nối đuôi nhau chở vàng vào kệ, còi xe tít tít",
+   "onscreen": "QUÝ 3: +321 TẤN",
+   "camera": null,
+   "sources": [
+    "F14"
+   ]
+  },
+  {
+   "i": 81,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Tăng bốn mươi hai phần trăm so với cùng kỳ.",
+   "visual": "bảng điện trên cửa kho nhảy số, Thủ kho giơ ngón cái",
+   "onscreen": "+42%",
+   "camera": null,
+   "sources": [
+    "F14"
+   ]
+  },
+  {
+   "i": 82,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Ai mua nhiều nhất?",
+   "visual": "Quân nhón chân nhìn vào danh sách treo trên kệ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 83,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Trong số công bố, Trung Quốc sáu mươi ba tấn, rồi đến Ba Lan bốn mươi tấn.",
+   "visual": "hai pallet vàng gắn cờ Trung Quốc và Ba Lan, pallet Trung Quốc cao hơn hẳn",
+   "onscreen": "TRUNG QUỐC 63 TẤN · BA LAN 40 TẤN",
+   "camera": null,
+   "sources": [
+    "F14"
+   ]
+  },
+  {
+   "i": 84,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Các quỹ ê-tê-ép vàng cũng mua thêm hai trăm mười một tấn.",
+   "visual": "một chiếc xe tải khác chạy vào, thùng xe in chữ QUỸ ETF",
+   "onscreen": "QUỸ ETF +211 TẤN",
+   "camera": null,
+   "sources": [
+    "F15"
+   ]
+  },
+  {
+   "i": 85,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Họ mua vàng để làm gì nhỉ?",
+   "visual": "Quân gõ gõ vào một thỏi vàng trên kệ, nghe tiếng boong boong",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 86,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Giới phân tích cho rằng để bớt phụ thuộc vào đồng đô la.",
+   "visual": "Ông Đô La gõ cửa kho; Thủ kho mỉm cười, đóng sập cửa thép lại",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 87,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "kho-vang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Vàng nằm trong kho nhà mình thì không ai phong tỏa được.",
+   "visual": "Thủ kho treo thêm ba ổ khoá to lên cửa thép",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 88,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Còn người dân thì sao?",
+   "visual": "vỉa hè trước tiệm vàng thưa thớt, chỉ còn hai người đứng ngập ngừng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 89,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ngược lại hoàn toàn. Nhu cầu vàng miếng, vàng xu giảm mười chín phần trăm.",
+   "visual": "một người trong hàng quay lưng bỏ đi, cất phong bì tiền vào túi",
+   "onscreen": "VÀNG MIẾNG, XU −19%",
+   "camera": null,
+   "sources": [
+    "F15"
+   ]
+  },
+  {
+   "i": 90,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Trang sức giảm mười bảy phần trăm.",
+   "visual": "tủ kính trang sức trong tiệm phủ bụi, nhện giăng tơ",
+   "onscreen": "TRANG SỨC −17%",
+   "camera": null,
+   "sources": [
+    "F15"
+   ]
+  },
+  {
+   "i": 91,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Tức là các tổ chức lớn mua khi giá xuống, còn người mua nhỏ lẻ thì chùn tay.",
+   "visual": "màn hình chia đôi: bên trái kho vàng tấp nập xe nâng, bên phải tiệm vàng vắng ngắt",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 92,
+   "scene": "Ai mua, ai bán",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Người lớn mua lúc giá giảm, người nhỏ mua lúc giá tăng. Nghe quen không? [cười]",
+   "visual": "Cường giơ một tấm ảnh hàng người xếp hàng hồi tháng một, gõ gõ vào ảnh",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 93,
+   "scene": "Tháng 11",
+   "title_card": "Thứ Năm, 20/11/2026",
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Ngày hai mươi tháng mười một, vàng có lúc xuống ba nghìn năm trăm mười ba đô.",
+   "visual": "bảng điện tử khổng lồ, đường giá chạm đáy, đèn đỏ nhấp nháy",
+   "onscreen": "3.513 USD/OZ",
+   "camera": null,
+   "sources": [
+    "F16"
+   ]
+  },
+  {
+   "i": 94,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Tính từ đỉnh là mất khoảng ba mươi bảy phần trăm.",
+   "visual": "một thước dây kéo từ đỉnh biểu đồ xuống đáy, trên thước in −37%",
+   "onscreen": "−37% TỪ ĐỈNH",
+   "camera": null,
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "i": 95,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Hơn một phần ba, chỉ trong mười tháng.",
+   "visual": "thỏi vàng khổng lồ bị một lưỡi dao vô hình cắt mất một phần ba, rơi uỵch",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 96,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Người mua hồi tháng một chắc đang đếm từng ngày.",
+   "visual": "một người trong đám đông ngồi bó gối trước cuốn lịch, gạch từng ngày bằng bút đỏ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 97,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Và tháng mười một là tháng giảm thứ ba liên tiếp.",
+   "visual": "ba quả bóng đỏ có chữ T9, T10, T11 lần lượt xì hơi trên bàn thương nhân",
+   "onscreen": "3 THÁNG GIẢM LIÊN TIẾP",
+   "camera": null,
+   "sources": [
+    "F17"
+   ]
+  },
+  {
+   "i": 98,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Còn thị trường đang chờ gì?",
+   "visual": "Quân và Cường rón rén bước vào phòng máy, nấp sau ống dẫn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 99,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Họ đặt cược khoảng chín mươi hai phần trăm là Phét sẽ tăng lãi suất tiếp trong tháng mười hai.",
+   "visual": "ông Fed đặt tay lên van, trên tường hiện bảng cược nhấp nháy",
+   "onscreen": "92%: TĂNG TIẾP THÁNG 12",
+   "camera": null,
+   "sources": [
+    "F13"
+   ]
+  },
+  {
+   "i": 100,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Vậy vàng sẽ đi đâu?",
+   "visual": "Quân nhìn cái van, rồi nhìn thỏi vàng đang nằm bẹp dưới sàn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 101,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Có hai ngả.",
+   "visual": "một ngã ba đường hiện ra giữa phòng máy, hai biển chỉ đường cắm ở giữa",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 102,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Phét vặn tiếp, Ông Đô La còn khoẻ, thì vàng còn bị đè.",
+   "visual": "nhánh trái: Ông Đô La ngồi đè lên thỏi vàng, vừa ngồi vừa đọc báo",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 103,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Còn nếu chiến tranh leo thang, hay kinh tế yếu tới mức Phét phải dừng tay, vàng có cửa hồi lại.",
+   "visual": "nhánh phải: ông Fed buông tay khỏi van; thỏi vàng ngồi dậy, phủi bụi",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 104,
+   "scene": "Tháng 11",
+   "title_card": null,
+   "set": "phong-fed",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Và thật lòng mà nói, không ai biết chắc ngả nào.",
+   "visual": "một làn sương mù kéo tới phủ kín cả hai nhánh đường",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  },
+  {
+   "i": 105,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Giờ quay về Việt Nam.",
+   "visual": "Quân và Cường bước vào tiệm vàng, chuông cửa leng keng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 106,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Vàng miếng ét-giê-xê, từ khoảng một trăm chín mươi triệu, giờ còn khoảng một trăm ba mươi sáu triệu một lượng.",
+   "visual": "bảng LED trong tiệm tụt số từ 190 xuống 136, mỗi lần tụt kêu tít",
+   "onscreen": "~190 → 136 TRIỆU/LƯỢNG",
+   "camera": null,
+   "sources": [
+    "F18",
+    "F19"
+   ]
+  },
+  {
+   "i": 107,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Ai mua ở đỉnh mà bán bây giờ, mỗi lượng mất gần sáu mươi triệu.",
+   "visual": "Cường đập trán vào quầy kính, quầy kính rung rinh",
+   "onscreen": "−59 TRIỆU/LƯỢNG",
+   "camera": null,
+   "sources": [
+    "C2"
+   ]
+  },
+  {
+   "i": 108,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Mà ngoài giá lên xuống, còn hai khoản mất ngay.",
+   "visual": "hai trạm thu phí nhỏ có thanh chắn hiện ra trước quầy",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 109,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Khoản thứ nhất: vàng trong nước vẫn cao hơn giá thế giới quy đổi khoảng mười tám đến hai mươi mốt triệu.",
+   "visual": "trạm thu phí số một có biển CHÊNH VỚI THẾ GIỚI, thanh chắn hạ xuống",
+   "onscreen": "+18–21 TRIỆU/LƯỢNG",
+   "camera": null,
+   "sources": [
+    "F19"
+   ]
+  },
+  {
+   "i": 110,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Khoản thứ hai: chênh lệch giữa giá mua và giá bán đã nới lên bốn phẩy năm triệu.",
+   "visual": "trạm thu phí số hai có biển CHÊNH MUA–BÁN, thanh chắn hạ tiếp",
+   "onscreen": "CHÊNH MUA–BÁN 4,5 TRIỆU",
+   "camera": null,
+   "sources": [
+    "F20"
+   ]
+  },
+  {
+   "i": 111,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Tức là vừa mua xong bán lại ngay cũng mất bốn triệu rưỡi.",
+   "visual": "Quân bỏ tiền vào trạm, trạm nhả ra ít tiền hơn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 112,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Để tôi thử.",
+   "visual": "Cường dắt một chiếc xe máy cũ vào tiệm, đổi lấy một chỉ vàng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 113,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Bán lại ngay. Và đây là kết quả.",
+   "visual": "Cường bước ra khỏi tiệm đi bộ, chiếc xe máy đã biến mất",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  },
+  {
+   "i": 114,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Ông bán thật đấy à?",
+   "visual": "Quân chạy theo, nhìn quanh tìm chiếc xe máy",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 115,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Đùa thôi, xe vẫn ở nhà. Nhưng tiền chênh thì mất thật.",
+   "visual": "Cường rút chìa khoá xe trong túi ra lắc lắc, nháy mắt",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 116,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Mà giá trong nước cũng chẳng đứng ngoài thế giới được.",
+   "visual": "một sợi dây nối bảng LED trong tiệm với bảng điện tử thế giới ở phía xa",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 117,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Thế giới xuống thì trong nước sớm muộn cũng xuống, chỉ chậm hơn một nhịp.",
+   "visual": "bảng điện tử thế giới tụt số, ít giây sau bảng LED trong tiệm tụt theo",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 118,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nên trước khi mua, nhìn cả giá thế giới và các khoản chênh.",
+   "visual": "Quân đeo kính lúp của Cường, soi kỹ hai trạm thu phí",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 119,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Đừng chỉ nhìn hàng người dài trước tiệm vàng.",
+   "visual": "Cường kéo rèm che tấm ảnh hàng người xếp hàng hồi tháng một",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 120,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Tóm lại là thế này.",
+   "visual": "vỉa hè trước tiệm vàng lúc chiều tà, Quân đứng giữa ba món đạo cụ quen thuộc",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 121,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Một, vàng tăng khi người ta sợ và khi lãi suất thấp.",
+   "visual": "đám mây sợ hãi và cái van vặn xuống hiện cạnh thỏi vàng đang lớn lên",
+   "onscreen": "1. SỢ + LÃI THẤP → VÀNG TĂNG",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 122,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Hai, vàng rơi khi lãi suất quay lại.",
+   "visual": "cái van vặn lên, Ông Đô La phồng cơ bắp, thỏi vàng teo lại",
+   "onscreen": "2. LÃI CAO → VÀNG GIẢM",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 123,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ông Fed vặn một cái là vàng xẹp.",
+   "visual": "Cường giả làm động tác vặn van giữa không trung, thỏi vàng bên cạnh xẹp theo",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 124,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Ba, chiến tranh không tự động làm vàng tăng giá.",
+   "visual": "hàng domino đổ lần cuối, dừng ngay trước chân Quân",
+   "onscreen": "3. CHIẾN TRANH ≠ VÀNG TĂNG",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 125,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Và nói cho rõ, video này giải thích cơ chế thôi, không phải lời khuyên mua hay bán vàng.",
+   "visual": "Cường giơ tấm biển KHÔNG PHẢI LỜI KHUYÊN ĐẦU TƯ, nghiêm túc hiếm hoi",
+   "onscreen": "KHÔNG PHẢI LỜI KHUYÊN ĐẦU TƯ",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 126,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Thấy hay thì đăng ký kênh để xem các tập sau nhé.",
+   "visual": "Quân kéo một sợi dây, tấm băng rôn ĐĂNG KÝ KÊNH thả xuống từ mái hiên",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 127,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "tiem-vang",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Còn ai đang ôm vàng từ tháng một thì cứ bình tĩnh. Vàng chỉ đang đi nghỉ dưỡng thôi.",
+   "visual": "thỏi vàng nằm võng giữa hai cột đèn, đeo kính râm, uống nước dừa",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  }
+ ]
+}
