@@ -12,7 +12,7 @@ Mọi phần của một nhân vật dùng chung khung 400×600 và cùng gốc 
 | `mat` | `dan-chuyen`, `vui`, `ngac-nhien`, `nghiem-tuc` (Quân); `cuoi-khay`, `cuoi-lon`, `nghi-ngo`, `buc-boi` (Cường) | 4 mỗi người | **chỉ lông mày và mắt** (cả dấu ??? và dấu gân giận) |
 | `mieng-im` | cùng tên với `mat` | 4 mỗi người | miệng khi không nói của từng biểu cảm |
 | `mieng` | `A` `B` `C` `D` `E` `F` `G` `H` `X` | 9 mỗi người | hình miệng khi nói, theo bộ Rhubarb (bảng dưới) |
-| `phu-kien` | `ca-vat` (Quân); `khan`, `kinh-lup` (Cường) | | |
+| `phu-kien` | `no` (Quân); `khan`, `kinh-lup` (Cường) | | |
 | `chan-tay` | `thong-so.json` | 1 | không vẽ: ghi độ dày nét (6), toạ độ vai, hông, độ dài cánh tay, cẳng tay, đùi, cẳng chân để code dựng tay chân |
 
 Hình miệng theo Rhubarb:

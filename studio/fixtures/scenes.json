@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "id": "mau-vang",
+  "fps": 30,
+  "shots": [
+    {
+      "id": "xep-hang", "line": 1, "set": "tiem-vang",
+      "actors": [
+        {"id": "q", "role": "quan", "pos": "trai", "to": "giua", "pose": "moi", "action": "di"},
+        {"id": "khach", "role": "dam-dong", "pos": "phai", "pose": "dung"}
+      ],
+      "props": []
+    },
+    {
+      "id": "bang-gia", "line": 2, "set": "tiem-vang",
+      "camera": "day-vao", "focus": "gia",
+      "actors": [{"id": "q", "role": "quan", "pos": "giua", "pose": "chi"}],
+      "props": [{
+        "id": "gia", "type": "bang-led", "pos": {"x": 0.68, "y": 0.32},
+        "text": "SJC ~190 TRIỆU/LƯỢNG", "params": {"dinh_dang": "SJC ~{n} TRIỆU/LƯỢNG"},
+        "animation": {"kind": "dem-so", "from": 180, "to": 190, "end": 0.8}
+      }]
+    },
+    {
+      "id": "vao-san", "line": 9, "set": "san-giao-dich",
+      "title_card": "Thứ Sáu, 30/01/2026", "transition": "quet",
+      "actors": [{"id": "khach", "role": "thuong-nhan", "pos": "trai", "pose": "gio-tay"}],
+      "props": [{"id": "coc", "type": "coc", "pos": {"x": 0.3, "y": 0.55}}]
+    },
+    {
+      "id": "dau-sang-xang", "line": 56, "set": "cay-xang",
+      "actors": [{"id": "c", "role": "cuong", "pos": "phai", "pose": "chong-hong"}],
+      "props": [{
+        "id": "day", "type": "domino", "pos": {"x": 0.4, "y": 0.7},
+        "params": {"nhan": ["DẦU", "XĂNG"]}, "animation": {"kind": "do"}
+      }]
+    },
+    {
+      "id": "van-lai-suat", "line": 62, "weight": 2, "set": "phong-fed",
+      "camera": "day-vao", "focus": "van",
+      "actors": [{"id": "fed", "role": "ong-fed", "pos": "trai", "pose": "chi"}],
+      "props": [{
+        "id": "van", "type": "van-dong-ho", "pos": {"x": 0.62, "y": 0.48},
+        "text": "16/09: LÃI SUẤT 3,75–4%", "animation": {"kind": "quay-kim", "from": 0.3, "to": 0.8}
+      }]
+    },
+    {
+      "id": "doi-chieu", "line": 62, "set": "phong-fed",
+      "actors": [{"id": "fed", "role": "ong-fed", "pos": "trai", "pose": "khoanh-tay"}],
+      "props": [{"id": "van", "type": "van-dong-ho", "pos": "phai", "params": {"kim": 0.8}}],
+      "split": {
+        "set": "tiem-vang",
+        "actors": [{"id": "c", "role": "cuong", "pos": "giua", "pose": "cam-kinh-lup"}],
+        "props": []
+      }
+    }
+  ]
+}

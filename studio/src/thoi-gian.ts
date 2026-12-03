@@ -2,7 +2,7 @@
 // cùng công thức với viet-kich-ban/scripts/kiem_tra.py.
 export type Line = {
   i: number; scene: string; speaker: "quan" | "cuong"; expression: string;
-  text: string; visual: string | null; onscreen: string | null; sources: string[];
+  text: string; sub?: string | null; visual: string | null; onscreen: string | null; sources: string[];
 };
 export type KichBan = { title: string; lines: Line[] };
 
@@ -13,12 +13,14 @@ const SYLLABLES_PER_MIN = 200;
 export const GAP_SEC = 0.35;
 const MIN_LINE_SEC = 1.6;
 
+export const stripDialogueTags = (text: string) => text.replace(/\[(cười|thở dài)\]/g, " ");
+
 export const syllables = (t: string) =>
-  t.replace(/\[(cười|thở dài)\]/g, " ").replace(/[^\p{L}\p{N}\s-]/gu, " ").split(/[\s-]+/).filter(Boolean).length;
+  stripDialogueTags(t).replace(/[^\p{L}\p{N}\s-]/gu, " ").split(/[\s-]+/).filter(Boolean).length;
 
 export type Timed = Line & { from: number; dur: number };
 
-export function timeLines(kb: KichBan): { timed: Timed[]; total: number } {
+export function timeLines<T extends Pick<Line, "text">>(kb: { lines: T[] }): { timed: (T & { from: number; dur: number })[]; total: number } {
   let t = INTRO_SEC * FPS;
   const timed = kb.lines.map((l) => {
     const speak = Math.max(MIN_LINE_SEC, (syllables(l.text) / SYLLABLES_PER_MIN) * 60);

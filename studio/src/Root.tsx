@@ -1,5 +1,11 @@
 import React from "react";
 import { Composition } from "remotion";
+import { SceneVideo, type SceneVideoProps } from "./scenes/SceneVideo";
+import { SceneCatalog } from "./scenes/SceneCatalog";
+import { checkScenes } from "./scenes/schema";
+import { shotTimes } from "./timing";
+import sceneFixture from "../fixtures/scenes.json";
+import scriptFixture from "../fixtures/kich_ban.json";
 import { Animatic } from "./Animatic";
 import { FPS, KichBan, timeLines } from "./thoi-gian";
 
@@ -12,7 +18,11 @@ const MAU: KichBan = {
   ],
 };
 
+const fixture = checkScenes(scriptFixture, sceneFixture);
+const sceneDefaults: SceneVideoProps = { kichBan: fixture.kichBan!, scenes: fixture.scenes! };
+
 export const Root: React.FC = () => (
+  <>
   <Composition
     id="Animatic"
     component={Animatic}
@@ -23,4 +33,9 @@ export const Root: React.FC = () => (
     defaultProps={MAU}
     calculateMetadata={({ props }) => ({ durationInFrames: timeLines(props).total })}
   />
+  <Composition id="SceneVideo" component={SceneVideo} width={1280} height={720} fps={FPS}
+    durationInFrames={300} defaultProps={sceneDefaults}
+    calculateMetadata={({ props }) => ({ durationInFrames: shotTimes(props.kichBan, props.scenes, props.timeline).total })} />
+  <Composition id="SceneCatalog" component={SceneCatalog} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  </>
 );
