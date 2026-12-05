@@ -1,0 +1,259 @@
+{
+ "title": "Thử nghiệm: Một ly cà phê đi qua những đâu?",
+ "cast": [
+  {
+   "id": "nong-dan",
+   "name": "Bác nông dân",
+   "desc": "nón lá, áo nâu, gùi tre sau lưng"
+  },
+  {
+   "id": "tai-xe",
+   "name": "Tài xế xe tải",
+   "desc": "mũ lưỡi trai, áo phản quang cam"
+  },
+  {
+   "id": "barista",
+   "name": "Cô pha chế",
+   "desc": "tạp dề xanh, tóc buộc cao"
+  }
+ ],
+ "sets": [
+  {
+   "id": "nong-trai",
+   "name": "Nông trại cà phê",
+   "desc": "đồi dốc trồng cây cà phê thành hàng, trời xanh, mái nhà kho gỗ"
+  },
+  {
+   "id": "nha-may",
+   "name": "Xưởng rang",
+   "desc": "lò rang tròn lớn, băng chuyền, bao tải xếp chồng"
+  },
+  {
+   "id": "cang-bien",
+   "name": "Cảng biển",
+   "desc": "cần cẩu, container nhiều màu, tàu hàng neo"
+  },
+  {
+   "id": "quan-ca-phe",
+   "name": "Quán cà phê",
+   "desc": "quầy gỗ, máy pha, bảng menu phấn, cửa kính"
+  },
+  {
+   "id": "ban-do",
+   "name": "Bản đồ",
+   "desc": "bản đồ thế giới phẳng, đường đi nét đứt"
+  }
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "scene": "Mở đầu",
+   "title_card": "Một ly cà phê đi qua những đâu?",
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Sáng nào bạn cũng uống một ly cà phê.",
+   "sub": null,
+   "visual": "Quân ngồi ở quầy, cầm ly cà phê bốc khói, cô pha chế lau máy pha phía sau",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 2,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Nhưng ông có biết nó đã đi bao xa không?",
+   "sub": null,
+   "visual": "Cường ghé vào khung từ bên phải, soi kính lúp vào ly cà phê của Quân",
+   "onscreen": null,
+   "camera": "cận",
+   "sources": []
+  },
+  {
+   "i": 3,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Xa lắm à?",
+   "sub": null,
+   "visual": "bản đồ thế giới mở ra, một chấm sáng nhấp nháy ở vùng trồng cà phê",
+   "onscreen": "HÀNH TRÌNH MỘT LY CÀ PHÊ",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 4,
+   "scene": "Trên đồi",
+   "title_card": "Chặng một: nông trại",
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Mọi thứ bắt đầu từ những quả cà phê chín đỏ trên đồi.",
+   "sub": null,
+   "visual": "bác nông dân đi dọc hàng cây, hái quả đỏ bỏ vào gùi",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 5,
+   "scene": "Trên đồi",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Hái bằng tay hết à?",
+   "sub": null,
+   "visual": "Cường đứng cạnh hàng cây, khoanh tay nhìn bác nông dân hái",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 6,
+   "scene": "Trên đồi",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Ở đồi dốc thì phần lớn vẫn hái tay, vì máy khó leo.",
+   "sub": null,
+   "visual": "một chiếc máy gặt nhỏ trượt xuống dốc, bác nông dân lắc đầu",
+   "onscreen": "ĐỒI DỐC = HÁI TAY",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 7,
+   "scene": "Rang",
+   "title_card": "Chặng hai: xưởng rang",
+   "set": "nha-may",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Hạt được phơi khô, rồi chở tới xưởng rang.",
+   "sub": null,
+   "visual": "bao tải chạy trên băng chuyền vào lò rang tròn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 8,
+   "scene": "Rang",
+   "title_card": null,
+   "set": "nha-may",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Đoạn này thơm nhất phim!",
+   "sub": null,
+   "visual": "Cường hít hà trước lò rang, khói thơm bay thành hình trái tim",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 9,
+   "scene": "Rang",
+   "title_card": null,
+   "set": "nha-may",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Rang càng lâu, hạt càng sẫm màu và vị càng đắng.",
+   "sub": null,
+   "visual": "thanh trượt màu hạt chạy từ nâu nhạt sang gần đen, kim đồng hồ quay",
+   "onscreen": "NHẠT → ĐẬM",
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 10,
+   "scene": "Lên tàu",
+   "title_card": "Chặng ba: cảng biển",
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Rồi cà phê được đóng thùng, đưa ra cảng.",
+   "sub": null,
+   "visual": "tài xế lái xe tải vào cảng, cần cẩu nhấc container lên tàu",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 11,
+   "scene": "Lên tàu",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Lại phải chờ tàu à?",
+   "sub": null,
+   "visual": "Cường ngồi trên container, nhìn đồng hồ, chân rung rung",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 12,
+   "scene": "Lên tàu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Một chuyến tàu có thể mất nhiều tuần mới cập bến.",
+   "sub": null,
+   "visual": "con tàu nhỏ trượt dọc đường nét đứt trên bản đồ, lịch lật từng trang",
+   "onscreen": null,
+   "camera": "lia phải",
+   "sources": []
+  },
+  {
+   "i": 13,
+   "scene": "Tới tay",
+   "title_card": "Chặng cuối: quán cà phê",
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Cuối cùng, hạt mới tới quán và được xay ra.",
+   "sub": null,
+   "visual": "cô pha chế đổ hạt vào máy xay, bột cà phê rơi xuống",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 14,
+   "scene": "Tới tay",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Đi vòng quanh thế giới chỉ để vào cái ly này.",
+   "sub": null,
+   "visual": "Cường giơ ly cà phê lên ngang mặt, ly sáng lấp lánh",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 15,
+   "scene": "Tới tay",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nên lần sau uống cà phê, nhớ là nó đã đi một chặng rất dài.",
+   "sub": null,
+   "visual": "Quân và Cường cụng ly, đường nét đứt trên bản đồ hiện mờ phía sau",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": []
+  }
+ ]
+}
