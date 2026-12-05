@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { SceneVideo, type SceneVideoProps } from "./scenes/SceneVideo";
 import { SceneCatalog } from "./scenes/SceneCatalog";
+import { BlockCatalog, CastLibraryCatalog, PropLibraryCatalog } from "./scenes/LibraryCatalog";
 import { checkScenes } from "./scenes/schema";
 import { shotTimes } from "./timing";
 import sceneFixture from "../fixtures/scenes.json";
@@ -37,5 +38,8 @@ export const Root: React.FC = () => (
     durationInFrames={300} defaultProps={sceneDefaults}
     calculateMetadata={({ props }) => ({ durationInFrames: shotTimes(props.kichBan, props.scenes, props.timeline).total })} />
   <Composition id="SceneCatalog" component={SceneCatalog} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="BlockCatalog" component={BlockCatalog} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="PropLibraryCatalog" component={PropLibraryCatalog} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="CastLibraryCatalog" component={CastLibraryCatalog} width={1280} height={720} fps={FPS} durationInFrames={1} />
   </>
 );

@@ -1,6 +1,8 @@
 
 import React from "react";
 import { MARK_POINTS, SET_IDS, type Mark } from "#scenes/catalog";
+import { stageMark, type SetRecipe } from "#scenes/library";
+import { BlockSet } from "./blocks";
 import type { Pos } from "#scenes/schema";
 import { Bank, FedRoom, GasStation, GoldShop, GoldVault, Strait, TradingFloor } from "./artwork";
 
@@ -25,20 +27,21 @@ function getSet(id: string): SetDefinition {
   return SET_REGISTRY[id as SetId];
 }
 
-export function resolveStagePoint(id: string, pos: Pos) {
+export function resolveStagePoint(id: string, pos: Pos, recipe?: SetRecipe) {
+  if (recipe) return typeof pos === "string" ? stageMark(pos, recipe) : pos;
   const { marks } = getSet(id);
   return typeof pos === "string" ? marks[pos] : pos;
 }
 
-export function SetBackground({ id, Artwork, width = 1280, height = 720 }: {
+export function SetBackground({ id, Artwork, recipe, width = 1280, height = 720 }: {
+  recipe?: SetRecipe;
   id: string;
   Artwork?: SetArtwork;
   width?: number;
   height?: number;
 }) {
-  const set = getSet(id);
-  const Drawing = Artwork ?? set.Artwork;
+  const Drawing = recipe ? undefined : Artwork ?? getSet(id).Artwork;
   return <g data-set={id} transform={`scale(${width / 1280} ${height / 720})`} stroke="#1a1a1a" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
-    <Drawing />
+    {recipe ? <BlockSet recipe={recipe} /> : Drawing && <Drawing />}
   </g>;
 }

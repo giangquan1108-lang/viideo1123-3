@@ -20,6 +20,15 @@ export function Cup({ prop }: DrawingProps) {
   </>;
 }
 
+export function Phone({ prop }: DrawingProps) {
+  return <>
+    <rect x="-32" y="-53" width="64" height="106" rx="10" fill="#2c3041" />
+    <rect x="-24" y="-39" width="48" height="73" rx="3" fill="#b7d4e7" strokeWidth="2" />
+    <path d="M-9 43H9" stroke="#eee" strokeWidth="4" />
+    <Label y={3} width={42} size={12}>{prop.text}</Label>
+  </>;
+}
+
 export function Forklift({ prop }: DrawingProps) {
   return <>
     <path d="M-136 48V-2L-114 -38H-46L-22 -9H24V56H-136Z" fill="#eda24c" />

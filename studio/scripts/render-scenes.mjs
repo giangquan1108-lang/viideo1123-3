@@ -6,7 +6,7 @@ import { checkScenes } from "#scenes/schema";
 import { TimelineSchema, shotTimes } from "../src/timing.ts";
 
 import { musicChanges, soundCues } from "#scenes/audio-cues";
-import { generateAudio } from "./synthesize-audio.mjs";
+import { generateAudio } from "./papercut-audio.mjs";
 import { mixAudio, muxAudio } from "./mix-audio.mjs";
 
 const require = createRequire(import.meta.url);
@@ -30,7 +30,7 @@ function frameInterval(options, total) {
   return { first, last };
 }
 
-function main() {
+async function main() {
   const started = performance.now();
   const [scriptPath, scenePath, outputPath, ...args] = process.argv.slice(2);
   if (!scriptPath || !scenePath || !outputPath || outputPath.startsWith("--") || extname(outputPath).toLowerCase() !== ".mp4") {
@@ -62,7 +62,7 @@ function main() {
   const timeline = timelinePaths.length ? TimelineSchema.parse(readJson(timelinePaths[0].slice("--timeline=".length))) : undefined;
   const { total, lines, shots } = shotTimes(kichBan, scenes, timeline);
   const { first, last } = frameInterval(options, total);
-  const cues = soundCues(shots);
+  const cues = soundCues(shots, kichBan);
   const changes = musicChanges(kichBan, lines);
   console.log(`${scenes.shots.length} shot / ${kichBan.lines.length} dòng / ${total} frame`);
 
@@ -73,7 +73,11 @@ function main() {
     const props = join(temp, "props.json");
     const video = join(temp, "video.mp4");
     const final = join(temp, "final.mp4");
-    const sources = generateAudio(join(temp, "am-thanh"), { synthesizeMusic: !musicFile });
+    const sources = await generateAudio(join(temp, "am-thanh"), {
+      kinds: [...new Set(cues.map(({ kind }) => kind))],
+      synthesizeMusic: !musicFile,
+      browserExecutable: options.find((option) => option.startsWith("--browser-executable="))?.slice("--browser-executable=".length),
+    });
     const { audio, musicLevels } = mixAudio({ temp, first, last, total, cues, changes, musicFile, ...sources });
     writeFileSync(props, JSON.stringify({ kichBan, scenes, timeline }));
     const cli = join(dirname(require.resolve("@remotion/cli/package.json")), "remotion-cli.js");
@@ -101,7 +105,7 @@ function main() {
 }
 
 try {
-  main();
+  await main();
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

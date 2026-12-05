@@ -16,6 +16,7 @@ function readJson(path: string): unknown {
 }
 const result = checkScenes(readJson(files[0]), readJson(files[1]));
 for (const error of result.errors) console.error(error);
+for (const warning of result.warnings) console.warn(warning);
 if (result.errors.length) {
   console.error(`${result.errors.length} lỗi`);
   process.exitCode = 1;

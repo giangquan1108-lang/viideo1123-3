@@ -13,9 +13,9 @@ it("aligns animation onset, falling actors, a sweep and chapter cues to the shot
   const chapter = schedule.shots.find(({ shot }) => shot.title_card)!;
   const cueList = soundCues(schedule.shots);
   expect(cueList).toEqual(expect.arrayContaining([
-    expect.objectContaining({ kind: "riser", frame: chapter.from - 23, shot: chapter.shot.id }),
-    expect.objectContaining({ kind: "stinger", frame: chapter.from, shot: chapter.shot.id }),
-    expect.objectContaining({ kind: "vuot", frame: chapter.from, shot: chapter.shot.id, source: "transition" }),
+    expect.objectContaining({ kind: "soft-swell", frame: chapter.from - 23, shot: chapter.shot.id }),
+    expect.objectContaining({ kind: "gong", frame: chapter.from, shot: chapter.shot.id }),
+    expect.objectContaining({ kind: "whoosh", frame: chapter.from, shot: chapter.shot.id, source: "transition" }),
   ]));
   const shot = ShotSchema.parse({
     ...base.shot,
@@ -26,8 +26,8 @@ it("aligns animation onset, falling actors, a sweep and chapter cues to the shot
     ] },
   });
   expect(soundCues([{ ...base, shot, from: 20, dur: 41 }])).toMatchObject([
-    { kind: "ting", frame: 30, seconds: 1, source: "prop", shot: shot.id },
-    { kind: "thich", frame: 40, source: "actor" },
+    { kind: "count", frame: 30, seconds: 1, source: "prop", shot: shot.id },
+    { kind: "hit", frame: 40, source: "actor" },
   ]);
 });
 

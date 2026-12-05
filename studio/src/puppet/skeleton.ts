@@ -1,3 +1,4 @@
+import { footOffset, solveLimb, type Gait, type Joint } from "./ik";
 import { QUAN_NECK_Y } from "../nhan-vat";
 // Khung xương người que: góc khớp theo dáng, nội suy, chu kỳ đi bộ.
 // Toạ độ cục bộ của khung 400x600 (giống component "Dáng chuẩn" trong Figma), chân chạm đất ở y≈552.
@@ -47,36 +48,33 @@ export function blendAngles(a: ArmAngles, b: ArmAngles, t: number): ArmAngles {
 }
 
 /** Điểm khớp của hai tay. */
-export function arms(body: Body, ang: ArmAngles) {
+export function arms(body: Body, ang: ArmAngles, targets: Partial<Record<"l" | "r", Joint>> = {}) {
   const le = pt(body.shoulder, body.upper, ang.l[0]);
   const lh = pt(le, body.fore, ang.l[1]);
   const re = pt(body.shoulder, body.upper, ang.r[0]);
   const rh = pt(re, body.fore, ang.r[1]);
-  return { l: [body.shoulder, le, lh] as [number, number][], r: [body.shoulder, re, rh] as [number, number][] };
+  return {
+    l: targets.l ? solveLimb(body.shoulder, targets.l, body.upper, body.fore, -1) : [body.shoulder, le, lh],
+    r: targets.r ? solveLimb(body.shoulder, targets.r, body.upper, body.fore, 1) : [body.shoulder, re, rh],
+  };
 }
 
-/**
- * Hai chân: đứng yên thì dang nhẹ; đi bộ thì đưa chân theo chu kỳ (phase tính bằng vòng),
- * đầu gối gập ở chân đang bước. Trả về [hông, gối, cổ chân, mũi bàn chân] cho mỗi chân.
- */
-export function legs(body: Body, walkPhase: number | null, envelope = 1) {
+export function legs(body: Body, gait: Gait | null) {
   const half = body.leg / 2;
-  const leg = (base: number, swing: number, bend: number, footDir: number) => {
-    const thigh = base + swing;
-    const knee = pt(body.hip, half, thigh);
-    const ankle = pt(knee, half, thigh + bend);
-    const toe = pt(ankle, 26, footDir);
-    return [body.hip, knee, ankle, toe] as [number, number][];
+  // Mốc neo cố định giúp chuyển động chân bên kia không kéo chân trụ lên khỏi sàn.
+  const ground = gait ? body.hip[1] + 138 - Math.abs(gait.stepY) / 4 : pt(body.hip, body.leg, 77)[1] + 26 * Math.sin(rad(8));
+  const leg = (side: -1 | 1): Joint[] => {
+    if (!gait) {
+      const angle = 90 - side * 13;
+      const ankle = pt(body.hip, body.leg, angle);
+      return [body.hip, pt(body.hip, half, angle), ankle, pt(ankle, 26, side < 0 ? 172 : 8)];
+    }
+    const offset = footOffset(gait, side < 0 ? 0 : 0.5);
+    const ankle: Joint = [body.hip[0] + offset.x + side * 13, ground + offset.y];
+    const chain = solveLimb(body.hip, ankle, half, half, -1);
+    return [...chain, [chain[2][0] + 24, chain[2][1]]];
   };
-  if (walkPhase === null || envelope === 0) {
-    return { l: leg(103, 0, 0, 172), r: leg(77, 0, 0, 8) };
-  }
-  const s = Math.sin(walkPhase * 2 * Math.PI) * envelope;
-  const swing = 20 * s;
-  return {
-    l: leg(103 - 6 * envelope, swing, s > 0 ? 18 * s : 0, 172),
-    r: leg(77 + 6 * envelope, -swing, s < 0 ? -18 * s : 0, 8),
-  };
+  return { l: leg(-1), r: leg(1), ground };
 }
 
 export const poly = (p: [number, number][]) => p.map(([x, y], k) => `${k ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`).join(" ");

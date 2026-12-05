@@ -140,7 +140,15 @@ export function Domino({ prop, motion }: DrawingProps) {
   const fallen = numberParam(prop, "da_do", 0);
   const count = motion.kind === "do" ? motion.value(fallen, names.length) : fallen;
   const step = Math.min(74, 340 / names.length);
+  const left = -step * names.length / 2 - 27;
+  const right = step * names.length / 2 + 79;
   return <>
+    {prop.params?.de_noi === true && <g data-support="floating-deck">
+      <path d={`M${left - 13} 100q28 7 58 0M${right - 49} 100q35 7 66 0`} stroke="#d6f2f5" strokeWidth="5" />
+      <path d={`M${left} 54H${right}L${right - 32} 89H${left + 25}Z`} fill="#a87251" />
+      <path d={`M${left} 55l15-9H${right - 19}l19 9v13H${left}Z`} fill="#e0b07a" />
+      <path d={`M${left + 25} 77H${right - 25}`} stroke="#6f4e45" strokeWidth="4" />
+    </g>}
     <path d={`M${-step * names.length / 2 - 16} 54 H${step * names.length / 2 + 75}`} stroke="#b4a389" strokeWidth="4" />
     {names.map((label, i) => <g key={i}
       transform={`translate(${(i - (names.length - 1) / 2) * step} 48) rotate(${clamp(count - i) ** 2 * 81}) scale(${Math.min(1, step / 64)})`}>

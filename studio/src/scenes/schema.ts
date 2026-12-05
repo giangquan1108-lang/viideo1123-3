@@ -4,6 +4,7 @@ import { z, type ZodError } from "zod";
 import { ACTIONS, ANIMATIONS, CAMERAS, FACINGS, LEAD_ROLES, MARKS, POSES, PROP_TYPES, SET_IDS, TRANSITIONS } from "#scenes/catalog";
 
 import { SFX } from "#scenes/audio-catalog";
+import { lookup, SetRecipeSchema, stageMark, SupportSchema, WardrobeSchema } from "#scenes/library";
 
 const Id = z.string().regex(/\S/, "không được rỗng");
 const Unit = z.number().finite().min(0, "phải trong 0..1").max(1, "phải trong 0..1");
@@ -54,12 +55,20 @@ export const PropSchema = z
     text: z.string().optional(),
     params: z.record(JsonValueSchema).optional(),
     animation: AnimationSchema.optional(),
+    support: SupportSchema.optional(),
+    fallback: z.string().trim().min(1).max(80).optional(),
+    hold: z.object({
+      actor: Id,
+      hand: z.enum(["l", "r"]).default("r"),
+      target: PointSchema.optional(),
+    }).strict().optional(),
   })
   .strict();
 export type Prop = z.infer<typeof PropSchema>;
 
 const StageFields = {
   set: Id,
+  layout: SetRecipeSchema.optional(),
   actors: z.array(ActorSchema),
   props: z.array(PropSchema),
 };
@@ -73,8 +82,22 @@ export const ShotSchema = z
     weight: z.number().finite().positive().default(1),
     ...StageFields,
     camera: z.enum(CAMERAS).default("toan"),
+    camera_params: z.object({
+      strength: Unit.optional(),
+      delay_frames: z.number().int().min(0).max(90).optional(),
+      direction: z.enum(["left", "right"]).optional(),
+      label: Id.max(48).optional(),
+      freeze_at: Unit.optional(),
+      hold_frames: z.number().int().min(1).max(120).optional(),
+    }).strict().optional(),
     focus: z.union([Id, PointSchema]).optional(),
     transition: z.enum(TRANSITIONS).default("cat"),
+    transition_params: z.object({
+      frames: z.number().int().min(2).max(30).optional(),
+      direction: z.enum(["left", "right"]).optional(),
+      accent: z.string().regex(/^#[0-9a-f]{6}$/i).optional(),
+      label: Id.max(20).optional(),
+    }).strict().optional(),
     title_card: Id.optional(),
     split: StageSchema.optional(),
     sfx: z.object({
@@ -95,7 +118,10 @@ export const ScenesSchema = z
     id: Id,
     fps: z.literal(30),
     shots: z.array(ShotSchema).min(1, "cần ít nhất một shot"),
+    set_presets: z.record(SetRecipeSchema).optional(),
+    cast_presets: z.record(WardrobeSchema).optional(),
     thieu_tai_nguyen: z.array(MissingAssetSchema).optional(),
+    subtitle_keywords: z.array(Id.max(80)).max(100).optional(),
   })
   .strict();
 export type Scenes = z.infer<typeof ScenesSchema>;
@@ -163,9 +189,18 @@ export function checkScenes(kbRaw: unknown, scRaw: unknown, opts: { strict?: boo
   const scriptSets = new Set(kb.sets.map((set) => set.id));
   const registeredSets = new Set<string>(SET_IDS);
 
+  for (const id of Object.keys(sc.set_presets ?? {})) {
+    if (!scriptSets.has(id) || registeredSets.has(id)) errors.push(`set_presets.${id}: cần id bối cảnh mới đã khai báo trong kịch bản`);
+  }
+  for (const id of Object.keys(sc.cast_presets ?? {})) {
+    if (!roles.has(id) || LEAD_ROLES.some((lead) => lead === id)) errors.push(`cast_presets.${id}: cần id vai phụ đã khai báo trong kịch bản`);
+  }
+
   function checkStage(stage: Stage, at: string) {
+    const recipe = stage.layout ?? lookup(sc.set_presets, stage.set);
     if (!scriptSets.has(stage.set)) errors.push(`${at}.set: "${stage.set}" chưa khai báo trong kịch bản`);
-    if (!registeredSets.has(stage.set)) errors.push(`${at}.set: "${stage.set}" chưa có trong danh mục`);
+    if (!recipe && !registeredSets.has(stage.set)) errors.push(`${at}.set: "${stage.set}" chưa có trong danh mục`);
+    if (stage.layout && registeredSets.has(stage.set)) errors.push(`${at}.layout: giữ artwork của preset vàng`);
     const ids = new Set<string>();
     function register(id: string, path: string) {
       if (ids.has(id)) errors.push(`${path}.id: "${id}" bị trùng trong cùng khung`);
@@ -179,12 +214,32 @@ export function checkScenes(kbRaw: unknown, scRaw: unknown, opts: { strict?: boo
         errors.push(`${path}.pose: cam-kinh-lup là dáng của Cường`);
       }
     });
+    const occupied = new Set<string>();
     stage.props.forEach((prop, index) => {
       const path = `${at}.props.${index}`;
       register(prop.id, path);
-      if (!Object.prototype.hasOwnProperty.call(PROP_TYPES, prop.type)) {
-        const issues = opts.strict === false ? warnings : errors;
-        issues.push(`${path}.type: đạo cụ "${prop.id}" loại "${prop.type}" chưa có trong danh mục`);
+      if (prop.hold) {
+        const { actor, hand } = prop.hold;
+        const holder = stage.actors.find((entry) => entry.id === actor);
+        if (!holder || holder.role === "dam-dong") errors.push(`${path}.hold.actor: chọn một diễn viên trong cùng khung`);
+        const slot = JSON.stringify([actor, hand]);
+        if (occupied.has(slot)) errors.push(`${path}.hold.hand: một tay chỉ cầm một đạo cụ`);
+        occupied.add(slot);
+      }
+      if (!lookup(PROP_TYPES, prop.type)) {
+        const issues = opts.strict === false || prop.fallback !== undefined ? warnings : errors;
+        issues.push(`${path}.type: đạo cụ "${prop.id}" loại "${prop.type}" chưa có trong danh mục; dùng nhãn "${prop.fallback ?? prop.type}"`);
+      }
+      if (!prop.hold && recipe && !prop.support) {
+        errors.push(`${path}.support: khai báo mặt đỡ, trạng thái bay/nổi hoặc lớp đồ họa`);
+      }
+      if (prop.support?.kind === "floor" || prop.support?.kind === "surface") {
+        const expected = prop.support.kind === "floor" ? stageMark("giua", recipe).y : prop.support.y;
+        const detached = [prop.pos, prop.to].some((pos) => pos !== undefined &&
+          Math.abs((typeof pos === "string" ? stageMark(pos, recipe).y : pos.y) - expected) > 0.002);
+        if (detached || prop.animation?.kind === "bay" || prop.animation?.kind === "roi") {
+          errors.push(`${path}.support: tọa độ và chuyển động phải bám mặt đỡ`);
+        }
       }
     });
     return ids;

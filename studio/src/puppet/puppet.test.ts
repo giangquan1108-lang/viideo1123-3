@@ -43,8 +43,8 @@ describe("con rối", () => {
     expect([start.x, middle.x, end.x]).toEqual([0.8, 0.51, expect.closeTo(0.22)]);
     expect(end.y).toBeCloseTo(0.86);
     expect(middle.turn).toBe(-1);
-    expect(legs(BODY_QUAN, middle.walkPhase, middle.strideEnvelope)).not.toEqual(legs(BODY_QUAN, null));
-    expect(legs(BODY_QUAN, end.walkPhase, end.strideEnvelope)).toEqual(legs(BODY_QUAN, null));
+    expect(legs(BODY_QUAN, middle.gait)).not.toEqual(legs(BODY_QUAN, null));
+    expect(end.gait?.phase).toBe(Math.round(end.gait!.phase));
   });
 
   it("hỗ trợ vào/ra không đích, nhảy, ngã, run và vỗ tay", () => {

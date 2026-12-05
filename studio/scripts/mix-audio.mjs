@@ -2,7 +2,7 @@ import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { FPS } from "../src/timing.ts";
-import { RATE, writeWave } from "./synthesize-audio.mjs";
+import { RATE, writeWave } from "./wave.mjs";
 import { musicLoop } from "./music-loop.mjs";
 
 const SAMPLES_PER_FRAME = RATE / FPS;
@@ -65,7 +65,7 @@ function cueWindows(cues, effects, duration) {
     const samples = effects.get(cue.kind);
     const end = Math.min(start + samples.length, duration);
     if (start >= end) continue;
-    const layer = { start, end, samples, gain: CUE_GAIN[cue.kind] };
+    const layer = { start, end, samples, gain: (CUE_GAIN[cue.kind] ?? 0.55) };
     const previous = windows.at(-1);
     if (previous && start <= previous.end) {
       previous.end = Math.max(previous.end, end);
@@ -144,7 +144,7 @@ export function mixAudio({ temp, first, last, total = last + 1, cues, changes, e
     for (let t = Math.max(start, begin); t < Math.min(end, start + samples.length); t++) {
       const i = (t - begin) * 2;
       const fade = Math.min(1, (end - t - 1) / 240);
-      const value = samples[t - start] * CUE_GAIN[cue.kind] * fade;
+      const value = samples[t - start] * (CUE_GAIN[cue.kind] ?? 0.55) * fade;
       output[i] += value;
       output[i + 1] += value;
     }

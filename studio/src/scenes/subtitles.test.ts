@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
 import { lineTimes } from "../timing";
 import { KichBanSchema } from "./schema";
-import { subtitleCues, subtitleRows } from "./subtitles";
+import { subtitleCues, subtitleRows, subtitleRuns } from "./subtitles";
 
 const time = { i: 9, from: 12, dur: 125, talkEnd: 130 };
 
@@ -57,4 +57,15 @@ it("wraps single unbroken strings without dropping characters or emitting empty 
   expect(subtitleRows(text).join("")).toBe(text);
   expect(subtitleCues({ text }, { ...time, talkEnd: time.from + 2 })).toHaveLength(2);
   expect(subtitleCues({ text }, { ...time, talkEnd: time.from })).toEqual([]);
+});
+
+it("tô màu phần trăm, tiền, tên riêng và từ khóa tùy chỉnh mà giữ từng ký tự", () => {
+  const row = "Fed, SJC: 9,5%, 100 USD/thùng và Phố Wall.";
+  const runs = subtitleRuns(row, ["phố wall", "SJC", "A+B"]);
+  expect(runs.map(({ text }) => text).join("")).toBe(row);
+  expect(runs.filter(({ highlight }) => highlight).map(({ text }) => text))
+    .toEqual(["Fed", "SJC", "9,5%", "100 USD/thùng", "Phố Wall"]);
+  expect(subtitleRuns("A+B và cộng đồng", ["A+B"]).filter(({ highlight }) => highlight).map(({ text }) => text)).toEqual(["A+B"]);
+  const [cue] = subtitleCues({ text: "TTS thô", sub: "SJC 9,5%" }, { from: 0, talkEnd: 30 });
+  expect(subtitleRuns(cue.rows[0]).filter(({ highlight }) => highlight).map(({ text }) => text)).toEqual(["SJC", "9,5%"]);
 });

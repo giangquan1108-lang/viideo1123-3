@@ -1,0 +1,431 @@
+{
+  "version": 2,
+  "id": "kien-chat-v3",
+  "fps": 30,
+  "subtitle_keywords": [
+    "Tin kiểm chứng"
+  ],
+  "shots": [
+    {
+      "id": "mau-buoc",
+      "line": 1,
+      "set": "tiem-vang",
+      "camera": "toan",
+      "actors": [
+        {
+          "id": "q",
+          "role": "quan",
+          "pose": "dung",
+          "pos": {
+            "x": 0.16,
+            "y": 0.84
+          },
+          "action": "di",
+          "to": {
+            "x": 0.44,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "giay",
+          "type": "to-giay",
+          "pos": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": 0.68,
+          "hold": {
+            "actor": "q",
+            "hand": "r",
+            "target": {
+              "x": 0.67,
+              "y": 0.49
+            }
+          },
+          "text": "BẢN TIN"
+        },
+        {
+          "id": "vang",
+          "type": "thoi-vang",
+          "pos": {
+            "x": 0.73,
+            "y": 0.54
+          },
+          "text": "SJC",
+          "animation": {
+            "kind": "bat-ra",
+            "start": 0.22,
+            "end": 0.5
+          }
+        }
+      ],
+      "sfx": {
+        "cues": [
+          {
+            "kind": "coin",
+            "start": 0.23
+          }
+        ]
+      }
+    },
+    {
+      "id": "mau-snap",
+      "line": 2,
+      "set": "san-giao-dich",
+      "camera": "snap-zoom",
+      "actors": [
+        {
+          "id": "c",
+          "role": "cuong",
+          "pose": "cam-kinh-lup",
+          "pos": {
+            "x": 0.42,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "kinh",
+          "type": "kinh-lup",
+          "pos": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": 0.54,
+          "hold": {
+            "actor": "c",
+            "hand": "r",
+            "target": {
+              "x": 0.69,
+              "y": 0.45
+            }
+          }
+        }
+      ],
+      "focus": "c",
+      "camera_params": {
+        "strength": 0.68,
+        "delay_frames": 15
+      },
+      "transition": "whip",
+      "transition_params": {
+        "frames": 17
+      },
+      "sfx": {
+        "cues": [
+          {
+            "kind": "scratch",
+            "start": 0.44
+          }
+        ]
+      }
+    },
+    {
+      "id": "mau-pull",
+      "line": 3,
+      "set": "ngan-hang",
+      "camera": "pull-back",
+      "actors": [
+        {
+          "id": "c",
+          "role": "cuong",
+          "pose": "moi",
+          "pos": {
+            "x": 0.32,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "kinh",
+          "type": "kinh-lup",
+          "pos": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": 0.54,
+          "hold": {
+            "actor": "c",
+            "hand": "r",
+            "target": {
+              "x": 0.72,
+              "y": 0.43
+            }
+          }
+        },
+        {
+          "id": "so",
+          "type": "so-tiet-kiem",
+          "pos": {
+            "x": 0.68,
+            "y": 0.56
+          },
+          "animation": {
+            "kind": "moc",
+            "start": 0.23,
+            "end": 0.8
+          }
+        }
+      ],
+      "focus": {
+        "x": 0.5,
+        "y": 0.52
+      },
+      "transition": "zoom-through",
+      "transition_params": {
+        "frames": 18
+      },
+      "sfx": {
+        "cues": [
+          {
+            "kind": "coin",
+            "start": 0.52
+          }
+        ]
+      }
+    },
+    {
+      "id": "mau-handheld",
+      "line": 4,
+      "set": "phong-fed",
+      "camera": "handheld",
+      "actors": [
+        {
+          "id": "c",
+          "role": "cuong",
+          "pose": "gio-tay",
+          "pos": {
+            "x": 0.4,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "kinh",
+          "type": "kinh-lup",
+          "pos": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": 0.54,
+          "hold": {
+            "actor": "c",
+            "hand": "r",
+            "target": {
+              "x": 0.65,
+              "y": 0.33
+            }
+          }
+        },
+        {
+          "id": "bong",
+          "type": "bong-bay",
+          "pos": {
+            "x": 0.72,
+            "y": 0.5
+          },
+          "text": "GIÁ",
+          "animation": {
+            "kind": "xep",
+            "start": 0.32,
+            "end": 0.74
+          }
+        }
+      ],
+      "transition": "stamp-cut",
+      "transition_params": {
+        "frames": 20,
+        "label": "SỤT GIÁ"
+      },
+      "sfx": {
+        "cues": [
+          {
+            "kind": "gulp",
+            "start": 0.67
+          }
+        ]
+      }
+    },
+    {
+      "id": "mau-dutch",
+      "line": 5,
+      "set": "kho-vang",
+      "camera": "dutch-tilt",
+      "actors": [
+        {
+          "id": "q",
+          "role": "quan",
+          "pose": "chi",
+          "pos": {
+            "x": 0.42,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "dt",
+          "type": "dien-thoai",
+          "pos": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": 0.77,
+          "hold": {
+            "actor": "q",
+            "hand": "r",
+            "target": {
+              "x": 0.7,
+              "y": 0.42
+            }
+          }
+        },
+        {
+          "id": "dom",
+          "type": "domino",
+          "pos": {
+            "x": 0.68,
+            "y": 0.59
+          },
+          "params": {
+            "nhan": [
+              "FED",
+              "USD",
+              "VÀNG"
+            ]
+          },
+          "animation": {
+            "kind": "do",
+            "start": 0.3,
+            "end": 0.9
+          }
+        }
+      ],
+      "transition": "page-turn",
+      "transition_params": {
+        "frames": 18
+      },
+      "sfx": {
+        "cues": [
+          {
+            "kind": "drop",
+            "start": 0.64
+          }
+        ]
+      }
+    },
+    {
+      "id": "mau-freeze",
+      "line": 6,
+      "set": "tiem-vang",
+      "camera": "freeze-frame",
+      "actors": [
+        {
+          "id": "c",
+          "role": "cuong",
+          "pose": "nhun-vai",
+          "pos": {
+            "x": 0.52,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "co",
+          "type": "coc",
+          "pos": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": 0.69,
+          "hold": {
+            "actor": "c",
+            "hand": "l",
+            "target": {
+              "x": 0.28,
+              "y": 0.46
+            }
+          }
+        }
+      ],
+      "focus": "c",
+      "camera_params": {
+        "label": "KHOAN ĐÃ!",
+        "freeze_at": 0.34,
+        "hold_frames": 30
+      },
+      "sfx": {
+        "cues": [
+          {
+            "kind": "gong",
+            "start": 0.34
+          },
+          {
+            "kind": "buzz",
+            "start": 0.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "mau-crab",
+      "line": 7,
+      "set": "san-giao-dich",
+      "camera": "crab-track",
+      "actors": [
+        {
+          "id": "q",
+          "role": "quan",
+          "pose": "dung",
+          "pos": {
+            "x": 0.37,
+            "y": 0.84
+          },
+          "action": "di",
+          "to": {
+            "x": 0.66,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "id": "nhan",
+          "type": "bien-hieu",
+          "pos": {
+            "x": 0.55,
+            "y": 0.44
+          },
+          "text": "TIN KIỂM CHỨNG",
+          "animation": {
+            "kind": "bat-ra",
+            "start": 0.12,
+            "end": 0.37
+          }
+        }
+      ],
+      "focus": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "sfx": {
+        "cues": [
+          {
+            "kind": "slide",
+            "start": 0.13
+          },
+          {
+            "kind": "hit",
+            "start": 0.58
+          }
+        ]
+      }
+    }
+  ]
+}
