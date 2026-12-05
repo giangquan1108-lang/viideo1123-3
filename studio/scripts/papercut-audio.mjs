@@ -23,12 +23,14 @@ function pcm(wav, mono) {
   return samples;
 }
 
-export async function generateAudio(folder, { kinds, synthesizeMusic, browserExecutable }) {
+export async function generateAudio(folder, { kinds, synthesizeMusic, browserExecutable, softwareGl }) {
   mkdirSync(folder, { recursive: true });
   const effects = new Map();
   const music = new Map();
   if (!synthesizeMusic && kinds.length === 0) return { effects, music };
-  const browser = await openBrowser("chrome", { browserExecutable, logLevel: "error" });
+  const browser = await openBrowser("chrome", {
+    browserExecutable, logLevel: "error", chromiumOptions: softwareGl ? { gl: "swangle" } : undefined,
+  });
   try {
     const page = await browser.newPage({
       context: () => null, logLevel: "error", indent: false, pageIndex: 0, onBrowserLog: null, onLog: () => {},

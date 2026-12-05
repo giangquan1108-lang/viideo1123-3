@@ -9,7 +9,8 @@ Ytubi/
     scenes.json                                                       (bước 2)
     review/<shot-id>/*.png  review/frames.json                        (still QA, bước 2)
     xuat/video.mp4  xuat/video.cues.json                              (bước 4; mp4 không vào git)
-    [dự kiến] am_thanh/  timeline.json  lipsync/  words.json          (PHASE-002b)
+    am_thanh/  timeline.json                      giọng đọc PHASE-002b
+    [dự kiến] lipsync/  words.json
   assets/nhac/                   file nhạc người dùng chọn (không vào git)
   studio/                        dự án Remotion: src/ (scenes, puppet, sets, props), audio-lib/, scripts/, fixtures/, third_party/
   vendor/tham-khao/              repo tham khảo, chỉ đọc (không vào git)
@@ -23,14 +24,14 @@ Ytubi/
 
 Do `viet-kich-ban/scripts/kiem_tra.py --json` tạo ra. Đầu file có `title`, `cast` (vai phụ), `sets` (bối cảnh) và `lines`. Mỗi dòng có `i`, `scene`, `title_card`, `set`, `speaker` (`quan` hoặc `cuong`), `expression`, `text`, `visual`, `onscreen`, `camera` và `sources`.
 
-## `timeline.json` (tuỳ chọn, có khi làm giọng đọc ở PHASE-002b)
+## `timeline.json` (tuỳ chọn, do công cụ tạo giọng ghi)
 
 ```json
-{"sample_rate": 48000, "duration": 612.4, "audio": "am_thanh/giong.wav",
- "lines": [{"i": 1, "speaker": "quan", "start": 0.0, "end": 4.21, "file": "am_thanh/dong_001.wav"}]}
+{"sample_rate": 48000, "duration": 10.21, "audio": "am_thanh/giong.wav",
+ "lines": [{"i": 1, "speaker": "quan", "start": 3.0, "end": 7.21, "file": "am_thanh/dong_001.wav"}]}
 ```
 
-Thời gian tính bằng giây trong `giong.wav`. Các dòng không chồng lên nhau và giữ đúng thứ tự `i`.
+Thời gian tính bằng giây trong `giong.wav`. Các dòng không chồng lên nhau và giữ đúng thứ tự `i`. `audio` và `file` là đường dẫn tương đối theo thư mục chứa timeline. File giọng ghép gồm 3 s đầu, 0,35 s giữa các WAV dòng, 3 s cuối. Phụ đề dùng `sub` khi có, nếu trống dùng `text` của kịch bản.
 
 ## `lipsync/dong_###.json` (dự kiến, PHASE-002b)
 
@@ -144,7 +145,11 @@ npm run render:scenes -- "<thu-muc>/kich_ban.json" "<thu-muc>/scenes.json" out/v
 npm run render:scenes -- "<thu-muc>/kich_ban.json" "<thu-muc>/scenes.json" out/video.mp4 --nhac "<duong-dan>/bai nhac.mp3"
 ```
 
-Bỏ `--timeline` để ước lượng bằng công thức của Animatic. Nếu truyền timeline, `start` và `end` là giây tuyệt đối từ đầu bản thu. Mỗi dòng phải xuất hiện đúng một lần theo thứ tự kịch bản và các khoảng nói không được chồng nhau. Lệnh xuất H.264 1280×720 ở 30 fps, AAC stereo 48 kHz và phụ đề in trên hình. Cần có FFmpeg trên PATH. Các WAV gốc được tổng hợp mỗi lần render bằng Web Audio ngoại tuyến trong Chrome của Remotion qua `studio/scripts/papercut-audio.mjs`. Hai preset papercut làm nhạc mặc định. Truyền `--nhac <file>` để lặp nhạc file có fade chéo, mức RMS trước chuẩn hóa thấp hơn hiệu ứng 20 dB trên cửa sổ có cue. Có thể thêm `--frames=0-59` để render trích đoạn (hai đầu tính theo frame, bao gồm cả frame cuối), hoặc `--concurrency=6` để chọn số luồng dựng.
+Bỏ `--timeline` để ước lượng bằng công thức của Animatic. Mỗi dòng timeline phải xuất hiện đúng một lần theo thứ tự kịch bản. Timeline chỉ có mốc thời gian vẫn dùng được. Khi có `audio`, render báo lỗi nếu thiếu file hoặc file ngắn hơn `duration` (hoặc `end` của dòng cuối khi không có `duration`). Lệnh xuất H.264 1280×720 ở 30 fps, AAC stereo 48 kHz và phụ đề in trên hình. Cần có FFmpeg trên PATH. Hiệu ứng và nền papercut được tổng hợp bằng Web Audio ngoại tuyến trong Chrome qua `studio/scripts/papercut-audio.mjs`. Truyền `--nhac <file>` để lặp nhạc file có fade chéo. `--frames=0-59` chọn trích đoạn, bao gồm cả frame cuối. Dùng `--concurrency=3` khi render thử và `--gl=swangle` để dùng đồ họa phần mềm.
+
+Khi có giọng, nhạc file hoặc nền papercut nhắm tới RMS thấp hơn giọng 24 dB trong phần có lời và 18 dB trong phần không lời. Hiệu ứng nhắm tới 8 dB dưới giọng trong cửa sổ có cue và không lời. Mixer chuyển mức từ từ và hạ hiệu ứng tối đa 4 dB khi có lời. Video không có giọng giữ nhạc file thấp hơn hiệu ứng 26 dB theo RMS trên cửa sổ có cue.
+
+`<out>.cues.json` ghi RMS sau gain và trước chuẩn hóa. `speech.voiceRmsDbfs` đo trên phần có lời của đoạn render. Nếu đoạn không có lời, `speech.voiceReferenceScope` ghi `full-timeline` khi dùng được RMS giọng của toàn timeline. `speech.music` và `speech.effects` ghi riêng `withSpeechRmsDbfs` và `withoutSpeechRmsDbfs`. RMS hiệu ứng chỉ tính trên hợp các cửa sổ có cue. Giá trị `null` biểu thị cửa sổ thiếu mẫu có mức âm đo được. `speech.effects.speechDuckDb` đo độ hạ của cùng tín hiệu hiệu ứng trong cửa sổ có lời.
 
 `check:scenes` yêu cầu `fallback` với loại đạo cụ chưa đăng ký. Render dựng khung nét đứt với nhãn đã khai hoặc id loại trong bản thử, rồi in cảnh báo kèm shot. Các mục `thieu_tai_nguyen` được in kèm id shot và giữ cách dựng tạm đã khai báo trong shot.
 
