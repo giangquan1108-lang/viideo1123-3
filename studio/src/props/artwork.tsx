@@ -3,7 +3,7 @@ import React from "react";
 import type { Prop } from "#scenes/schema";
 import { clamp, labels, numberParam, stringParam, type PropAnimation } from "./motion";
 
-export type DrawingProps = { prop: Prop; motion: PropAnimation };
+export type DrawingProps = { prop: Prop; motion: PropAnimation; frame?: number };
 const ink = "#1a1a1a";
 const gold = "#ffc850";
 const purple = "#805cc4";

@@ -27,7 +27,7 @@ export type AnimationKind = (typeof ANIMATIONS)[number];
 
 /** Id bối cảnh dùng chung với registry của studio/src/sets. */
 export const SET_IDS = [
-  "tiem-vang", "san-giao-dich", "kho-vang", "phong-fed", "eo-bien", "cay-xang", "ngan-hang",
+  "tiem-vang", "san-giao-dich", "kho-vang", "phong-fed", "eo-bien", "cay-xang", "ngan-hang", "vuon-ca-phe",
 ] as const;
 
 /** Loại đạo cụ và các khóa params dành cho registry của studio/src/props. */
@@ -76,6 +76,7 @@ export const PROP_TYPES: Record<string, { mo_ta: string; params: string }> = {
   cay: { mo_ta: "cây", params: "qua: boolean; mau" },
   hoi: { mo_ta: "khói hoặc hơi", params: "hinh: luon|tron|tim; mau" },
   icon: { mo_ta: "icon Tabler", params: "ten, mau, net, nen" },
+  hinh: { mo_ta: "hình có khối từ motionsketch", params: "ten: tên hình trong src/motionsketch/library; bang_mau?: light|night|pastel|..." },
 };
 
 /** Toạ độ chuẩn hoá của mốc đứng (chân diễn viên / tâm đạo cụ). */

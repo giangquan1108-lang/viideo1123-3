@@ -6,6 +6,7 @@ import { Balloon, Chart, Cloud, Domino, Gold, Led, Safe, SavingsBook, Sign, Valv
 import { Boom, Calendar, Cup, Fog, Forklift, ForkRoad, Hammock, Magnifier, Motorcycle, Pallet, Paper, Phone, Pump, Tanker, Tape, Tollbooth } from "./objects";
 import { samplePropAnimation, type Point } from "./motion";
 import { PARAMETRIC_PROPS } from "./parametric";
+import { Sketch } from "./sketch";
 
 export { samplePropAnimation } from "./motion";
 
@@ -38,6 +39,7 @@ export const PROP_REGISTRY: Record<string, React.ComponentType<DrawingProps>> = 
   "kinh-lup": Magnifier,
   "thuoc-day": Tape,
   ...PARAMETRIC_PROPS,
+  hinh: Sketch,
 };
 
 function getDrawing(type: string) {
@@ -74,7 +76,7 @@ export function HeldProp({ prop, progress, frame }: { prop: Prop; progress: numb
   const scale = prop.scale * motion.size;
   return <g data-prop={prop.type} transform={`rotate(${angle}) scale(${scale}) translate(${-x} ${-y})`}
     fill="none" strokeWidth={6 + boil(prop.id, frame, 0.65)}>
-    <Drawing prop={prop} motion={motion} />
+    <Drawing prop={prop} motion={motion} frame={frame} />
   </g>;
 }
 
@@ -94,6 +96,6 @@ export function SceneProp({ prop, from, to, progress, width = 1280, height = 720
   const drift = frame === 0 ? 0 : boil(prop.id, frame) * ratio;
   return <g data-prop={prop.type} transform={`translate(${motion.x * width + motion.dx * ratio + drift} ${motion.y * height + motion.dy * ratio}) rotate(${motion.rotation}) scale(${scale})`}
     stroke="#1a1a1a" strokeWidth={6 + drift} strokeLinecap="round" strokeLinejoin="round" fill="none" fontFamily="Arial, sans-serif">
-    <Drawing prop={prop} motion={motion} />
+    <Drawing prop={prop} motion={motion} frame={frame} />
   </g>;
 }

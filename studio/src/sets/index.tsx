@@ -4,6 +4,7 @@ import { MARK_POINTS, SET_IDS, type Mark } from "#scenes/catalog";
 import { stageMark, type SetRecipe } from "#scenes/library";
 import { BlockSet } from "./blocks";
 import type { Pos } from "#scenes/schema";
+import { CoffeeFarm } from "./coffee-farm";
 import { Bank, FedRoom, GasStation, GoldShop, GoldVault, Strait, TradingFloor } from "./artwork";
 
 export type SetId = (typeof SET_IDS)[number];
@@ -18,6 +19,7 @@ export const SET_REGISTRY: Record<SetId, SetDefinition> = {
   "eo-bien": { Artwork: Strait, marks: MARK_POINTS },
   "cay-xang": { Artwork: GasStation, marks: MARK_POINTS },
   "ngan-hang": { Artwork: Bank, marks: MARK_POINTS },
+  "vuon-ca-phe": { Artwork: CoffeeFarm, marks: MARK_POINTS },
 };
 
 function getSet(id: string): SetDefinition {
