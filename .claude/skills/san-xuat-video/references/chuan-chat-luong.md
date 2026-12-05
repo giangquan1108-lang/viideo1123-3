@@ -1,44 +1,44 @@
 # Chuẩn chất lượng
 
-Mỗi ngưỡng có cách kiểm tra. Ngưỡng nào có lệnh kiểm tự động thì lệnh đó phải trả về lỗi khi không đạt.
+Mỗi ngưỡng ghi rõ cách kiểm **hiện tại**. Dòng đánh dấu *(dự kiến)* là ngưỡng cho giai đoạn sau, chưa có công cụ: chưa áp dụng, không tự làm công cụ tạm.
 
 ## Nội dung
 | Ngưỡng | Kiểm bằng |
 |---|---|
-| Mọi con số và nhận định dữ kiện đều có mã nguồn F.. trong `nghien_cuu.md` | `viet-kich-ban/scripts/kiem_tra.py` + soát tay ở bước 1 |
-| Số trên màn hình trùng với kịch bản hoặc nguồn | `ytubi canh-kiem` |
-| Cảnh có số liệu hiện dòng "Nguồn: …" | `ytubi canh-kiem` |
+| Mọi con số và nhận định dữ kiện đều có mã nguồn F../C.. trong `nghien_cuu.md` | `viet-kich-ban/scripts/kiem_tra.py` + soát tay ở bước 1 |
+| Số trên màn hình (chữ trong cảnh, đạo cụ, phụ đề) trùng với kịch bản và nguồn | soát tay `scenes.json` + still ở bước 2 |
+| Dòng có số hoặc phiên âm có `> phụ đề:` dạng viết | `kiem_tra.py` (cảnh báo) |
 | Đúng ranh giới nội dung trong `viet-kich-ban/references/giong-van.md` | cổng duyệt 1 và 2 |
 
 ## Âm thanh
 | Ngưỡng | Kiểm bằng |
 |---|---|
-| Giọng: −14 LUFS tích hợp (sai lệch ±1), đỉnh thật ≤ −1 dBTP | ffmpeg `ebur128` trong `ytubi giong` và `ytubi xuat` |
-| Không dòng nào bị cắt chữ đầu hoặc cuối; khoảng lặng đầu và cuối mỗi dòng ≤ 0,15 giây | `ytubi giong` |
-| Nghỉ giữa hai dòng 0,35 giây; giữa hai cảnh 0,6 giây | `timeline.json` |
-| Nhạc nền nằm dưới giọng khoảng 18 dB khi có người nói, tự nâng lên giữa các cảnh | `ytubi xuat` |
-| Âm thanh 48 kHz, AAC 320 kbps | ffprobe trong `ytubi xuat` |
+| Mix cuối −14 LUFS tích hợp (±1), true peak ≤ −1 dBTP | `ffmpeg -i video.mp4 -af ebur128=peak=true -f null -` ở bước 5 |
+| AAC 48 kHz stereo | `ffprobe` ở bước 5 |
+| Nhạc thấp hơn hiệu ứng khoảng 20 dB; hiệu ứng không chồng quá 3 cue trong 300 ms | do `render:scenes` bảo đảm; nghe thử ở cổng duyệt 3 |
+| Hiệu ứng hợp nghĩa, không lặp một tiếng tới mức gây mệt (xem số cue theo loại trong `<out>.cues.json`) | soát `cues.json` + nghe thử |
+| *(dự kiến)* Giọng: không cắt chữ, khoảng lặng đầu/cuối dòng ≤ 0,15 s, nghỉ 0,35 s giữa dòng; nhạc hạ dưới giọng khi có người nói | công cụ giọng PHASE-002b |
 
 ## Hình
 | Ngưỡng | Kiểm bằng |
 |---|---|
-| 2560×1440, 30 fps, H.264, yuv420p, CRF 18 | ffprobe trong `ytubi xuat` |
-| Nhép môi lệch tối đa 1 khung hình (33 ms) | Rhubarb + soát ở cổng duyệt 2 |
-| Không khung hình nào đứng yên quá 10 giây; trung bình có một thay đổi mỗi 5–8 giây | `ytubi canh-kiem` |
-| Nét nhân vật và biểu tượng đồng nhất 6px (theo khung gốc); chỉ dùng màu trong bảng màu kênh | `ytubi tai-nguyen` soát màu và nét |
-| Lề an toàn 5% mỗi cạnh; không chữ hay hình quan trọng nào nằm ở góc dưới phải (nơi YouTube đặt thẻ cuối) | mẫu cảnh trong `studio/` |
-| Font Be Vietnam Pro, chữ trên màn hình tối thiểu 48px ở 1440p | mẫu cảnh |
+| 1280×720, 30 fps, H.264 | `ffprobe` ở bước 5 |
+| Không khung hình đứng yên quá 10 giây; thay đổi hình mỗi khoảng 2–5 giây | đọc `scenes.json` + `kiem_tra.py` (giây mỗi khung) |
+| Đạo cụ đứng trên sàn/đế/tay hoặc khai rõ là bay/nổi | `check:scenes` + bảng chấm dưới |
+| Nét đồng nhất, chỉ dùng màu bảng màu kênh, không logo thương hiệu, không vẽ người thật | thư viện studio + still ở bước 2 |
+| Lề an toàn 5% mỗi cạnh; không chữ hay hình quan trọng ở góc dưới phải (thẻ cuối YouTube) | still ở bước 2 và 5 |
+| *(dự kiến)* 2560×1440, CRF 18; nhép môi lệch ≤ 1 khung hình | PHASE-003 / PHASE-002b |
 
 ## Phụ đề và thumbnail
 | Ngưỡng | Kiểm bằng |
 |---|---|
-| Phụ đề tối đa 2 dòng, 42 ký tự mỗi dòng, hiện 1–6 giây, chữ trùng kịch bản (kể cả tên riêng viết đúng chính tả gốc) | `ytubi xuat` |
-| Thumbnail 1280×720, dưới 2 MB, tối đa 4 chữ, có mặt nhân vật biểu cảm mạnh | `ytubi xuat` |
+| Phụ đề in trên hình: tối đa 2 dòng, khoảng 42 ký tự mỗi dòng, chữ trùng `sub` (hoặc `text`), tô từ khoá, không đè thẻ chương | still ở bước 2 và 5 |
+| *(dự kiến)* File `.srt`; thumbnail 1280×720, dưới 2 MB, tối đa 4 chữ, mặt nhân vật biểu cảm mạnh | PHASE-003 |
 
 ## Cổng duyệt của người dùng
-1. **Dàn ý:** đúng chủ đề, góc nhìn hay, đúng ranh giới nội dung.
-2. **Bản nháp:** xem contact sheet và nghe cả bài. Chỉ khi người dùng đồng ý mới xuất bản cuối.
-
+1. **Dàn ý:** đúng chủ đề, góc kể hay, đúng ranh giới nội dung.
+2. **Kịch bản:** lời thoại, khung hình, phụ đề dạng viết.
+3. **Video:** xem và nghe trọn bản render. Chỉ coi là xong khi người dùng đồng ý.
 ## Bảng chấm shot SceneVideo 720p
 
 Tham khảo stix, `references/qc-rubric.md`. Chấm từng shot bằng bốn mốc 0%, 33%, 67% và 100%. Khi hành động hoặc chuyển cảnh nằm giữa các mốc, xem thêm frame ở giữa nhịp đó hoặc đoạn MP4. Mỗi tiêu chí chấm ĐẠT hoặc TRƯỢT. Một shot đạt khi mọi tiêu chí áp dụng đều đạt.

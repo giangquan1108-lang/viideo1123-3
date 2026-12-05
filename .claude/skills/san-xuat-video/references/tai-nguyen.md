@@ -1,5 +1,7 @@
 # Tài nguyên cho video
 
+> **Trạng thái 06/12/2026:** tài liệu này mô tả đồng bộ tài nguyên từ Figma ở PHASE-004, chưa làm. Hiện mọi hình (nhân vật, bối cảnh ghép từ khối, đạo cụ tham số, icon Tabler) nằm trong thư viện code `studio/`; xem `dung-canh.md`. Thiết kế Quân/Cường trong code phải khớp Figma (Quân: đầu tròn, kính tròn, nơ bướm hổ phách `figma/quan_no.svg`, cổ ngắn).
+
 Figma quản lý tài nguyên vẽ riêng. `ytubi tai-nguyen` xuất mọi node có tên đúng mẫu `<nhóm>/<loại>/<tên>` thành `assets/<nhóm>/<loại>/<tên>.svg`, rồi cập nhật `assets/index.json`. Node đặt tên sai mẫu sẽ bị bỏ qua và bị báo lại.
 
 ## Thư viện SVG của studio

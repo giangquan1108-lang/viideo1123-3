@@ -1,41 +1,39 @@
 # Bộ công cụ
 
-Mọi lệnh chạy từ thư mục gốc dự án. Python dùng `.venv` (3.11, tạo bằng uv).
+Python dùng `.venv` (3.11, tạo bằng uv) ở gốc dự án. Lệnh `npm` chạy trong `studio/`.
 
-| Việc | Công cụ | Ghi chú cài đặt |
+## Đang dùng
+
+| Việc | Công cụ | Ghi chú |
 |---|---|---|
-| Chọn chủ đề | vidIQ (MCP), Google Trends | vidIQ cần cấp quyền qua `/mcp` |
-| Tìm hiểu, viết kịch bản | Claude Code + skill `viet-kich-ban`, `deep-research` | có sẵn |
-| Giọng đọc | VieNeu-TTS v3 Turbo (`vieneu` 3.8.5) + LoRA riêng | torch 2.8.0+cu128, transformers 4.57.6 (khoá phiên bản, không nâng) |
-| Fine-tune giọng | `finetune/train_voice.ps1` | đầu ra `finetune/output/<quan|cuong>/merged` |
-| Xử lý âm thanh | ffmpeg ≥ 7 (`loudnorm`, `ebur128`, `silenceremove`) | `winget install Gyan.FFmpeg` |
-| Nhép môi | Rhubarb Lip Sync 1.13 (`--recognizer phonetic`, `--extendedShapes GHX`) | tải bản Windows từ GitHub DanielSWolf/rhubarb-lip-sync, giải nén vào `tools/rhubarb/` |
-| Mốc từng từ | faster-whisper, mô hình `large-v3`, `word_timestamps=True`, `language="vi"` | `uv pip install faster-whisper` |
-| Lên cảnh | Claude Code, skill này, gọi tự động bằng `claude -p` | có sẵn |
-| Hoạt hình và dựng | Remotion 4 (React + TypeScript), Node.js 20 LTS | `winget install OpenJS.NodeJS.LTS`; dự án Remotion nằm ở `studio/` |
-| Biểu đồ | d3-scale, d3-shape (vẽ SVG trong Remotion) | npm |
-| Bản đồ | d3-geo + world-atlas (TopoJSON, mã nước ISO) | npm |
-| Kiểm tra khuôn dữ liệu | zod (phía Remotion) và JSON Schema (phía Python) | npm / pip |
-| Tài nguyên hình | Figma (file "Nhân vật – Quân dấm & Cường tỏy", key `z0NizJT1tRSONfeLUCmVmD`) + Figma REST API để xuất SVG | mã truy cập để trong biến môi trường `FIGMA_TOKEN`, người dùng tự tạo; không ghi vào file, không in ra |
-| Font | Be Vietnam Pro | Google Fonts, đóng gói trong `studio/` |
-| Nhạc và hiệu ứng âm thanh | Epidemic Sound (trả phí) hoặc YouTube Audio Library (miễn phí) | lưu ở `assets/nhac/`, `assets/sfx/`, kèm `GIAY_PHEP.md` ghi nguồn và giấy phép từng file |
-| Xuất video | Remotion CLI (`npx remotion render`) | H.264, CRF 18 |
-| Điều phối | CLI Python `ytubi` (gói ở `pipeline/ytubi/`), gọi bằng `python -m ytubi <lệnh>` | xây theo roadmap |
+| Chọn chủ đề | vidIQ (MCP), Google Trends | vidIQ cần cấp quyền kết nối |
+| Nghiên cứu, viết kịch bản | Claude Code + skill `viet-kich-ban` (`scripts/kiem_tra.py` kiểm và xuất `kich_ban.json`) | có sẵn |
+| Dàn cảnh | Claude viết `scenes.json` theo `dung-canh.md` | tay; tự sinh ở PHASE-003 |
+| Kiểm `scenes.json` | `npm run check:scenes -- <kich_ban.json> <scenes.json>` | khuôn zod, đối chiếu dòng, điểm tựa đạo cụ |
+| Still để chấm QA | `node scripts/qa-stills.mjs <kich_ban.json> <scenes.json> <thư mục> <shot-id>...` | 4 mốc mỗi shot + `frames.json` |
+| Dựng và xuất | `npm run render:scenes -- <kich_ban.json> <scenes.json> <out.mp4> [--nhac <file>] [--timeline=<file>] [--frames=a-b] [--concurrency=n]` | Remotion 4.0.548, React 19.1, TypeScript strict; 720p30 H.264 + AAC; ghi thêm `<out>.cues.json` |
+| Hiệu ứng âm thanh và nền nhạc mặc định | `studio/audio-lib/` (79 hiệu ứng, nền nhạc; từ papercut-explainer, MIT) | render offline bằng Chrome của Remotion |
+| Icon | Tabler (MIT), tập con trong `studio/third_party/tabler/` | |
+| Nhạc file | người dùng đặt trong `assets/nhac/` | không vào git; người dùng tự đảm bảo giấy phép |
+| Đo âm lượng, thông số | ffmpeg / ffprobe ≥ 7 (`ebur128`) | `winget install Gyan.FFmpeg` |
+| Kiểm code studio | `npx tsc -p .`, `npx vitest run` | |
+| Thiết kế nhân vật | Figma, file key `z0NizJT1tRSONfeLUCmVmD` (component Quân `1:2`, Cường `1:31`) | sửa qua trình duyệt tích hợp khi Figma MCP hết lượt; thiết kế trong code ở `studio/src/nhan-vat.tsx` phải khớp |
 
-## Lệnh của CLI `ytubi`
+## Dự kiến (chưa có, không tự làm tạm)
 
-| Lệnh | Việc |
-|---|---|
-| `ytubi tai-nguyen` | đồng bộ SVG từ Figma về `assets/`, cập nhật `assets/index.json` |
-| `ytubi giong <id> [--dong i]` | đọc TTS, xử lý âm thanh, tạo `timeline.json` |
-| `ytubi nhep-moi <id>` | chạy Rhubarb cho từng dòng |
-| `ytubi tu <id>` | mốc từng từ bằng faster-whisper |
-| `ytubi canh-kiem <id>` | kiểm tra `scenes.json` |
-| `ytubi nhap <id>` | bản nháp 720p và contact sheet |
-| `ytubi xuat <id>` | bản cuối, phụ đề, thumbnail, kiểm tra cuối |
-| `ytubi build <id>` | chạy liền từ giọng tới bản nháp, dừng ở cổng duyệt 2 |
+| Việc | Công cụ dự kiến | Giai đoạn |
+|---|---|---|
+| Giọng đọc | VieNeu-TTS v3 Turbo (`vieneu` 3.8.5) + LoRA riêng (`finetune/train_voice.ps1`); torch 2.8.0+cu128, transformers 4.57.6 khoá phiên bản | PHASE-002b, cần thu Bộ B |
+| Nhép môi | Rhubarb Lip Sync 1.13 (`--recognizer phonetic`, `--extendedShapes GHX`) | PHASE-002b |
+| Mốc từng từ, cue theo từ | faster-whisper `large-v3`, `word_timestamps=True`, `language="vi"` | PHASE-002b |
+| Tự sinh `scenes.json`, 1440p, `.srt`, thumbnail, kiểm tra cuối tự động | `claude -p` + script xuất | PHASE-003 |
+| Đồng bộ SVG từ Figma | Figma REST API, mã trong biến môi trường `FIGMA_TOKEN` (người dùng tự tạo, không ghi file, không in ra) | PHASE-004 |
+
+## Repo tham khảo
+
+`vendor/tham-khao/` (không vào git): papercut-explainer, claude-stickman-shorts, weilanx-claude-videos, stix (MIT) và đánh giá ở `DANH_GIA.md`. Chỉ đọc để học kỹ thuật; không chạy script trong đó; không chép code GPL.
 
 ## Phần cứng
 
-- RTX 3050 laptop: đủ cho TTS (đỉnh khoảng 2,3 GB VRAM khi fine-tune) và faster-whisper large-v3 (chạy float16 hoặc int8_float16).
-- Xuất bằng Remotion dùng CPU: video 10 phút ở 1440p mất khoảng 20–40 phút.
+- RTX 3050 laptop: đủ cho TTS và faster-whisper large-v3 (float16 hoặc int8_float16).
+- Render 720p bằng CPU: video 8 phút mất khoảng 6–7 phút (concurrency 6).

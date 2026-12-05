@@ -1,21 +1,22 @@
 """Kiểm tra môi trường sản xuất video và (tuỳ chọn) tiến độ một video.
 
-    python kiem_tra_moi_truong.py [<id>]
+    python kiem_tra_moi_truong.py [<id> | <đường dẫn thư mục video>]
 
 Chỉ kiểm tra sự tồn tại, không chạy gì nặng và không in giá trị bí mật.
 """
 from __future__ import annotations
 
-import os
+import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
-SITE = ROOT / ".venv" / "Lib" / "site-packages"
+STUDIO = ROOT / "studio"
+AUDIO_EXT = {".mp3", ".wav", ".m4a", ".ogg", ".flac", ".aac"}
 
-# (tên, hàm kiểm tra -> (ok, ghi chú), giai đoạn roadmap xây/cung cấp nó, bước dùng nó)
+
 def _cmd(name: str, args: list[str]) -> tuple[bool, str]:
     exe = shutil.which(name)
     if not exe:
@@ -32,60 +33,54 @@ def _path(p: Path, note: str = "") -> tuple[bool, str]:
     return p.exists(), (note or str(p.relative_to(ROOT)))
 
 
-def _pkg(name: str) -> tuple[bool, str]:
-    hits = list(SITE.glob(f"{name}-*.dist-info")) if SITE.exists() else []
-    return bool(hits), hits[0].name.removesuffix(".dist-info") if hits else "chưa cài trong .venv"
-
-
-def _env(name: str) -> tuple[bool, str]:
-    return bool(os.environ.get(name)), "đã đặt" if os.environ.get(name) else "chưa đặt"
-
-
-def _remotion() -> tuple[bool, str]:
-    pj = ROOT / "studio" / "package.json"
+def _npm_script(name: str) -> tuple[bool, str]:
+    pj = STUDIO / "package.json"
     if not pj.exists():
         return False, "chưa có studio/package.json"
-    return ("remotion" in pj.read_text(encoding="utf-8")), "studio/"
+    scripts = json.loads(pj.read_text(encoding="utf-8")).get("scripts", {})
+    return name in scripts, f"npm run {name}"
 
 
+def _music() -> tuple[bool, str]:
+    d = ROOT / "assets" / "nhac"
+    files = [p.name for p in d.glob("*") if p.suffix.lower() in AUDIO_EXT] if d.exists() else []
+    return bool(files), (", ".join(files[:3]) if files else "trống, sẽ dùng nền nhạc mặc định")
+
+
+# (tên, hàm kiểm tra, cách khắc phục, bắt buộc?)
 CHECKS = [
-    ("Python .venv",            lambda: _path(ROOT / ".venv" / "Scripts" / "python.exe"), "có sẵn", 1),
-    ("vieneu (TTS)",            lambda: _pkg("vieneu"), "có sẵn", 2),
-    ("Giọng LoRA quan",         lambda: _path(ROOT / "finetune/output/quan/merged"), "thu Bộ B + train_voice.ps1", 2),
-    ("Giọng LoRA cuong",        lambda: _path(ROOT / "finetune/output/cuong/merged"), "thu Bộ B + train_voice.ps1", 2),
-    ("ffmpeg",                  lambda: _cmd("ffmpeg", ["-version"]), "GĐ1 (cài)", 2),
-    ("ffprobe",                 lambda: _cmd("ffprobe", ["-version"]), "GĐ1 (cài)", 2),
-    ("CLI ytubi",               lambda: _path(ROOT / "pipeline/ytubi/__main__.py"), "GĐ1", 2),
-    ("Rhubarb Lip Sync",        lambda: _path(ROOT / "tools/rhubarb/rhubarb.exe"), "GĐ2 (cài)", 3),
-    ("faster-whisper",          lambda: _pkg("faster_whisper"), "GĐ1 (cài)", 3),
-    ("Node.js",                 lambda: _cmd("node", ["--version"]), "GĐ2 (cài)", 5),
-    ("Dự án Remotion",          _remotion, "GĐ2", 5),
-    ("FIGMA_TOKEN",             lambda: _env("FIGMA_TOKEN"), "người dùng tự tạo", 5),
-    ("assets/index.json",       lambda: _path(ROOT / "assets/index.json"), "GĐ2 (ytubi tai-nguyen)", 5),
-    ("Mẫu cảnh",                lambda: _path(ROOT / "studio/src/canh"), "GĐ3", 5),
-    # Chỉ cần cho `ytubi build` tự chạy Bước 4; thiếu thì làm Bước 4 ngay trong phiên Claude.
-    ("Claude Code CLI",         lambda: _cmd("claude", ["--version"]), "GĐ4 (npm i -g @anthropic-ai/claude-code)", 99),
+    ("Python .venv",        lambda: _path(ROOT / ".venv" / "Scripts" / "python.exe"), "uv venv", True),
+    ("Node.js",             lambda: _cmd("node", ["--version"]), "winget install OpenJS.NodeJS.LTS", True),
+    ("ffmpeg",              lambda: _cmd("ffmpeg", ["-version"]), "winget install Gyan.FFmpeg", True),
+    ("ffprobe",             lambda: _cmd("ffprobe", ["-version"]), "đi kèm ffmpeg", True),
+    ("studio/node_modules", lambda: _path(STUDIO / "node_modules"), "npm install trong studio/", True),
+    ("render:scenes",       lambda: _npm_script("render:scenes"), "thư viện studio chưa merge", True),
+    ("check:scenes",        lambda: _npm_script("check:scenes"), "thư viện studio chưa merge", True),
+    ("audio-lib",           lambda: _path(STUDIO / "audio-lib"), "thư viện studio chưa merge", True),
+    ("Nhạc trong assets/nhac", _music, "tuỳ chọn: người dùng chọn bài", False),
+    # Dự kiến, chưa dùng trong quy trình hiện tại:
+    ("[dự kiến] Giọng LoRA quan",  lambda: _path(ROOT / "finetune/output/quan/merged"), "PHASE-002b", False),
+    ("[dự kiến] Giọng LoRA cuong", lambda: _path(ROOT / "finetune/output/cuong/merged"), "PHASE-002b", False),
+    ("[dự kiến] FIGMA_TOKEN",      lambda: (False, "PHASE-004"), "PHASE-004", False),
 ]
 
 STEPS = [  # (bước, tên, file đầu ra phải có)
-    (1, "Kịch bản", ["kich_ban.md", "kich_ban.json", "mo_ta.md"]),
-    (2, "Giọng đọc", ["am_thanh/giong.wav", "timeline.json"]),
-    (3, "Nhép môi + mốc từ", ["lipsync", "words.json"]),
-    (4, "Lên cảnh", ["scenes.json"]),
-    (5, "Bản nháp", ["review/nhap.mp4", "review/contact_sheet.png"]),
-    (6, "Xuất bản cuối", ["xuat/video.mp4", "xuat/phu_de.srt", "xuat/thumbnail.png"]),
+    (1, "Kịch bản", ["nghien_cuu.md", "dan_y.md", "kich_ban.md", "kich_ban.json", "mo_ta.md"]),
+    (2, "Dàn cảnh", ["scenes.json"]),
+    (4, "Render", ["xuat/video.mp4"]),
 ]
 
 
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
-    missing_by_step: dict[int, list[str]] = {}
+    blocking = []
     print("MÔI TRƯỜNG")
-    for name, fn, phase, step in CHECKS:
+    for name, fn, fix, required in CHECKS:
         ok, note = fn()
-        print(f"  {'✓' if ok else '✗'} {name:<20} {note}" + ("" if ok else f"   → {phase}"))
-        if not ok:
-            missing_by_step.setdefault(step, []).append(name)
+        mark = "✓" if ok else ("✗" if required else "·")
+        print(f"  {mark} {name:<28} {note}" + ("" if ok else f"   → {fix}"))
+        if required and not ok:
+            blocking.append(name)
 
     if len(sys.argv) > 1:
         arg = sys.argv[1].strip()
@@ -102,15 +97,16 @@ def main() -> int:
         for n, title, outs in STEPS:
             have = [o for o in outs if (d / o).exists()]
             done = len(have) == len(outs)
-            print(f"  {'✓' if done else '·'} Bước {n} {title:<20} {len(have)}/{len(outs)}")
+            print(f"  {'✓' if done else '·'} Bước {n} {title:<10} {len(have)}/{len(outs)}"
+                  + ("" if done else f"  thiếu: {', '.join(o for o in outs if o not in have)}"))
             if not done and next_step is None:
                 next_step = n
         if next_step is None:
-            print("  → Đã xuất xong, còn Bước 7: bàn giao")
+            print("  → Đã render. Bước 5 (kiểm tra, cổng duyệt 3) rồi Bước 6 (bàn giao)")
         else:
-            blockers = [m for s, ms in missing_by_step.items() if s <= next_step for m in ms]
-            print(f"  → Bước tiếp theo: {next_step}"
-                  + (f" (đang thiếu: {', '.join(blockers)})" if blockers else ""))
+            hint = " (Bước 3 chọn nhạc trước khi render)" if next_step == 4 else ""
+            print(f"  → Bước tiếp theo: {next_step}{hint}"
+                  + (f"; môi trường đang thiếu: {', '.join(blocking)}" if blocking else ""))
     return 0
 
 

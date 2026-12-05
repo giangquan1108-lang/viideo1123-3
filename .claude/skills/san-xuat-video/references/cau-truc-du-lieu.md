@@ -6,17 +6,15 @@
 Ytubi/
   kich_ban/<id>/                 một video
     nghien_cuu.md  dan_y.md  kich_ban.md  kich_ban.json  mo_ta.md    (bước 1)
-    am_thanh/dong_###.wav  am_thanh/giong.wav  timeline.json          (bước 2)
-    lipsync/dong_###.json  words.json                                 (bước 3)
-    scenes.json                                                       (bước 4)
-    review/nhap.mp4  review/contact_sheet.png                         (bước 5)
-    xuat/video.mp4  xuat/phu_de.srt  xuat/thumbnail.png               (bước 6)
-  assets/                        SVG xuất từ Figma + nhạc + sfx, có index.json
-  studio/                        dự án Remotion
-  pipeline/ytubi/                CLI Python
-  finetune/                      dữ liệu và kết quả fine-tune giọng
-  giong/                         bản thu gốc của hai người
-  tools/rhubarb/                 Rhubarb Lip Sync
+    scenes.json                                                       (bước 2)
+    review/<shot-id>/*.png  review/frames.json                        (still QA, bước 2)
+    xuat/video.mp4  xuat/video.cues.json                              (bước 4; mp4 không vào git)
+    [dự kiến] am_thanh/  timeline.json  lipsync/  words.json          (PHASE-002b)
+  assets/nhac/                   file nhạc người dùng chọn (không vào git)
+  studio/                        dự án Remotion: src/ (scenes, puppet, sets, props), audio-lib/, scripts/, fixtures/, third_party/
+  vendor/tham-khao/              repo tham khảo, chỉ đọc (không vào git)
+  figma/                         SVG đối chiếu thiết kế (ví dụ quan_no.svg)
+  finetune/  giong/              dữ liệu giọng cho PHASE-002b (bản thu không vào git)
 ```
 
 `<id>` có dạng `yyyy-mm-dd-slug`, slug viết thường, không dấu, nối bằng gạch ngang. Ví dụ: `2026-12-05-gia-vang`.
@@ -25,7 +23,7 @@ Ytubi/
 
 Do `viet-kich-ban/scripts/kiem_tra.py --json` tạo ra. Đầu file có `title`, `cast` (vai phụ), `sets` (bối cảnh) và `lines`. Mỗi dòng có `i`, `scene`, `title_card`, `set`, `speaker` (`quan` hoặc `cuong`), `expression`, `text`, `visual`, `onscreen`, `camera` và `sources`.
 
-## `timeline.json` (bước 2)
+## `timeline.json` (tuỳ chọn, có khi làm giọng đọc ở PHASE-002b)
 
 ```json
 {"sample_rate": 48000, "duration": 612.4, "audio": "am_thanh/giong.wav",
@@ -34,11 +32,11 @@ Do `viet-kich-ban/scripts/kiem_tra.py --json` tạo ra. Đầu file có `title`,
 
 Thời gian tính bằng giây trong `giong.wav`. Các dòng không chồng lên nhau và giữ đúng thứ tự `i`.
 
-## `lipsync/dong_###.json` (bước 3)
+## `lipsync/dong_###.json` (dự kiến, PHASE-002b)
 
 Là đầu ra JSON gốc của Rhubarb: `mouthCues: [{start, end, value}]`, với `value` thuộc A–H hoặc X. Thời gian tính theo từng dòng. Khi dựng, cộng thêm `start` của dòng đó trong timeline.
 
-## `words.json` (bước 3)
+## `words.json` (dự kiến, PHASE-002b)
 
 ```json
 {"words": [{"i": 1, "word": "vàng", "start": 2.10, "end": 2.38}]}
@@ -46,7 +44,7 @@ Là đầu ra JSON gốc của Rhubarb: `mouthCues: [{start, end, value}]`, vớ
 
 Thời gian tuyệt đối trong `giong.wav`. Chữ phải khớp chữ trong `kich_ban.json`: lấy chữ từ kịch bản, chỉ lấy mốc thời gian từ whisper.
 
-## `scenes.json` v2 (bước 4)
+## `scenes.json` v2 (bước 2)
 
 Khuôn Zod dùng chung nằm ở [studio/src/scenes/schema.ts](../../../../studio/src/scenes/schema.ts). Cặp mẫu kiểm được bằng CLI nằm ở [kich_ban.json](../../../../studio/fixtures/kich_ban.json) và [scenes.json](../../../../studio/fixtures/scenes.json). Ví dụ gọn sau lấy shot dòng 2 từ cặp mẫu. Khi kiểm riêng ví dụ này, file kịch bản đầu vào chỉ giữ dòng `i: 2` và vẫn khai báo set `tiem-vang`.
 
