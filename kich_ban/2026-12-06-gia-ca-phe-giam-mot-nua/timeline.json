@@ -1,0 +1,770 @@
+{
+  "sample_rate": 48000,
+  "duration": 398.52,
+  "audio": "am_thanh/giong.wav",
+  "lines": [
+    {
+      "i": 1,
+      "speaker": "quan",
+      "start": 3.0,
+      "end": 6.59,
+      "file": "am_thanh/dong_001.wav"
+    },
+    {
+      "i": 2,
+      "speaker": "cuong",
+      "start": 6.94,
+      "end": 9.02,
+      "file": "am_thanh/dong_002.wav"
+    },
+    {
+      "i": 3,
+      "speaker": "quan",
+      "start": 9.37,
+      "end": 10.67,
+      "file": "am_thanh/dong_003.wav"
+    },
+    {
+      "i": 4,
+      "speaker": "cuong",
+      "start": 11.02,
+      "end": 13.61,
+      "file": "am_thanh/dong_004.wav"
+    },
+    {
+      "i": 5,
+      "speaker": "cuong",
+      "start": 13.96,
+      "end": 17.45,
+      "file": "am_thanh/dong_005.wav"
+    },
+    {
+      "i": 6,
+      "speaker": "quan",
+      "start": 17.8,
+      "end": 21.77,
+      "file": "am_thanh/dong_006.wav"
+    },
+    {
+      "i": 7,
+      "speaker": "cuong",
+      "start": 22.12,
+      "end": 24.4,
+      "file": "am_thanh/dong_007.wav"
+    },
+    {
+      "i": 8,
+      "speaker": "quan",
+      "start": 24.75,
+      "end": 27.4,
+      "file": "am_thanh/dong_008.wav"
+    },
+    {
+      "i": 9,
+      "speaker": "cuong",
+      "start": 27.75,
+      "end": 32.75,
+      "file": "am_thanh/dong_009.wav"
+    },
+    {
+      "i": 10,
+      "speaker": "cuong",
+      "start": 33.1,
+      "end": 36.23,
+      "file": "am_thanh/dong_010.wav"
+    },
+    {
+      "i": 11,
+      "speaker": "quan",
+      "start": 36.58,
+      "end": 39.29,
+      "file": "am_thanh/dong_011.wav"
+    },
+    {
+      "i": 12,
+      "speaker": "cuong",
+      "start": 39.64,
+      "end": 42.93,
+      "file": "am_thanh/dong_012.wav"
+    },
+    {
+      "i": 13,
+      "speaker": "quan",
+      "start": 43.28,
+      "end": 46.84,
+      "file": "am_thanh/dong_013.wav"
+    },
+    {
+      "i": 14,
+      "speaker": "cuong",
+      "start": 47.19,
+      "end": 49.37,
+      "file": "am_thanh/dong_014.wav"
+    },
+    {
+      "i": 15,
+      "speaker": "quan",
+      "start": 49.72,
+      "end": 51.4,
+      "file": "am_thanh/dong_015.wav"
+    },
+    {
+      "i": 16,
+      "speaker": "cuong",
+      "start": 51.75,
+      "end": 55.16,
+      "file": "am_thanh/dong_016.wav"
+    },
+    {
+      "i": 17,
+      "speaker": "quan",
+      "start": 55.51,
+      "end": 58.79,
+      "file": "am_thanh/dong_017.wav"
+    },
+    {
+      "i": 18,
+      "speaker": "quan",
+      "start": 59.14,
+      "end": 63.15,
+      "file": "am_thanh/dong_018.wav"
+    },
+    {
+      "i": 19,
+      "speaker": "cuong",
+      "start": 63.5,
+      "end": 67.2,
+      "file": "am_thanh/dong_019.wav"
+    },
+    {
+      "i": 20,
+      "speaker": "quan",
+      "start": 67.55,
+      "end": 70.31,
+      "file": "am_thanh/dong_020.wav"
+    },
+    {
+      "i": 21,
+      "speaker": "cuong",
+      "start": 70.66,
+      "end": 75.02,
+      "file": "am_thanh/dong_021.wav"
+    },
+    {
+      "i": 22,
+      "speaker": "quan",
+      "start": 75.37,
+      "end": 78.19,
+      "file": "am_thanh/dong_022.wav"
+    },
+    {
+      "i": 23,
+      "speaker": "cuong",
+      "start": 78.54,
+      "end": 82.77,
+      "file": "am_thanh/dong_023.wav"
+    },
+    {
+      "i": 24,
+      "speaker": "quan",
+      "start": 83.12,
+      "end": 85.7,
+      "file": "am_thanh/dong_024.wav"
+    },
+    {
+      "i": 25,
+      "speaker": "cuong",
+      "start": 86.05,
+      "end": 90.66,
+      "file": "am_thanh/dong_025.wav"
+    },
+    {
+      "i": 26,
+      "speaker": "cuong",
+      "start": 91.01,
+      "end": 93.26,
+      "file": "am_thanh/dong_026.wav"
+    },
+    {
+      "i": 27,
+      "speaker": "quan",
+      "start": 93.61,
+      "end": 96.58,
+      "file": "am_thanh/dong_027.wav"
+    },
+    {
+      "i": 28,
+      "speaker": "cuong",
+      "start": 96.93,
+      "end": 99.31,
+      "file": "am_thanh/dong_028.wav"
+    },
+    {
+      "i": 29,
+      "speaker": "quan",
+      "start": 99.66,
+      "end": 102.4,
+      "file": "am_thanh/dong_029.wav"
+    },
+    {
+      "i": 30,
+      "speaker": "cuong",
+      "start": 102.75,
+      "end": 106.49,
+      "file": "am_thanh/dong_030.wav"
+    },
+    {
+      "i": 31,
+      "speaker": "quan",
+      "start": 106.84,
+      "end": 109.19,
+      "file": "am_thanh/dong_031.wav"
+    },
+    {
+      "i": 32,
+      "speaker": "cuong",
+      "start": 109.54,
+      "end": 114.7,
+      "file": "am_thanh/dong_032.wav"
+    },
+    {
+      "i": 33,
+      "speaker": "quan",
+      "start": 115.05,
+      "end": 115.99,
+      "file": "am_thanh/dong_033.wav"
+    },
+    {
+      "i": 34,
+      "speaker": "quan",
+      "start": 116.34,
+      "end": 119.18,
+      "file": "am_thanh/dong_034.wav"
+    },
+    {
+      "i": 35,
+      "speaker": "cuong",
+      "start": 119.53,
+      "end": 122.62,
+      "file": "am_thanh/dong_035.wav"
+    },
+    {
+      "i": 36,
+      "speaker": "quan",
+      "start": 122.97,
+      "end": 125.56,
+      "file": "am_thanh/dong_036.wav"
+    },
+    {
+      "i": 37,
+      "speaker": "cuong",
+      "start": 125.91,
+      "end": 128.66,
+      "file": "am_thanh/dong_037.wav"
+    },
+    {
+      "i": 38,
+      "speaker": "quan",
+      "start": 129.01,
+      "end": 133.19,
+      "file": "am_thanh/dong_038.wav"
+    },
+    {
+      "i": 39,
+      "speaker": "cuong",
+      "start": 133.54,
+      "end": 136.85,
+      "file": "am_thanh/dong_039.wav"
+    },
+    {
+      "i": 40,
+      "speaker": "quan",
+      "start": 137.2,
+      "end": 138.89,
+      "file": "am_thanh/dong_040.wav"
+    },
+    {
+      "i": 41,
+      "speaker": "cuong",
+      "start": 139.24,
+      "end": 143.52,
+      "file": "am_thanh/dong_041.wav"
+    },
+    {
+      "i": 42,
+      "speaker": "cuong",
+      "start": 143.87,
+      "end": 146.54,
+      "file": "am_thanh/dong_042.wav"
+    },
+    {
+      "i": 43,
+      "speaker": "quan",
+      "start": 146.89,
+      "end": 149.64,
+      "file": "am_thanh/dong_043.wav"
+    },
+    {
+      "i": 44,
+      "speaker": "cuong",
+      "start": 149.99,
+      "end": 153.56,
+      "file": "am_thanh/dong_044.wav"
+    },
+    {
+      "i": 45,
+      "speaker": "quan",
+      "start": 153.91,
+      "end": 155.45,
+      "file": "am_thanh/dong_045.wav"
+    },
+    {
+      "i": 46,
+      "speaker": "cuong",
+      "start": 155.8,
+      "end": 159.92,
+      "file": "am_thanh/dong_046.wav"
+    },
+    {
+      "i": 47,
+      "speaker": "quan",
+      "start": 160.27,
+      "end": 166.0,
+      "file": "am_thanh/dong_047.wav"
+    },
+    {
+      "i": 48,
+      "speaker": "cuong",
+      "start": 166.35,
+      "end": 170.69,
+      "file": "am_thanh/dong_048.wav"
+    },
+    {
+      "i": 49,
+      "speaker": "quan",
+      "start": 171.04,
+      "end": 172.62,
+      "file": "am_thanh/dong_049.wav"
+    },
+    {
+      "i": 50,
+      "speaker": "cuong",
+      "start": 172.97,
+      "end": 176.45,
+      "file": "am_thanh/dong_050.wav"
+    },
+    {
+      "i": 51,
+      "speaker": "quan",
+      "start": 176.8,
+      "end": 182.56,
+      "file": "am_thanh/dong_051.wav"
+    },
+    {
+      "i": 52,
+      "speaker": "cuong",
+      "start": 182.91,
+      "end": 184.91,
+      "file": "am_thanh/dong_052.wav"
+    },
+    {
+      "i": 53,
+      "speaker": "quan",
+      "start": 185.26,
+      "end": 190.57,
+      "file": "am_thanh/dong_053.wav"
+    },
+    {
+      "i": 54,
+      "speaker": "cuong",
+      "start": 190.92,
+      "end": 193.24,
+      "file": "am_thanh/dong_054.wav"
+    },
+    {
+      "i": 55,
+      "speaker": "cuong",
+      "start": 193.59,
+      "end": 197.46,
+      "file": "am_thanh/dong_055.wav"
+    },
+    {
+      "i": 56,
+      "speaker": "quan",
+      "start": 197.81,
+      "end": 200.04,
+      "file": "am_thanh/dong_056.wav"
+    },
+    {
+      "i": 57,
+      "speaker": "cuong",
+      "start": 200.39,
+      "end": 204.01,
+      "file": "am_thanh/dong_057.wav"
+    },
+    {
+      "i": 58,
+      "speaker": "quan",
+      "start": 204.36,
+      "end": 206.55,
+      "file": "am_thanh/dong_058.wav"
+    },
+    {
+      "i": 59,
+      "speaker": "cuong",
+      "start": 206.9,
+      "end": 210.92,
+      "file": "am_thanh/dong_059.wav"
+    },
+    {
+      "i": 60,
+      "speaker": "quan",
+      "start": 211.27,
+      "end": 214.22,
+      "file": "am_thanh/dong_060.wav"
+    },
+    {
+      "i": 61,
+      "speaker": "cuong",
+      "start": 214.57,
+      "end": 217.17,
+      "file": "am_thanh/dong_061.wav"
+    },
+    {
+      "i": 62,
+      "speaker": "quan",
+      "start": 217.52,
+      "end": 218.82,
+      "file": "am_thanh/dong_062.wav"
+    },
+    {
+      "i": 63,
+      "speaker": "cuong",
+      "start": 219.17,
+      "end": 222.7,
+      "file": "am_thanh/dong_063.wav"
+    },
+    {
+      "i": 64,
+      "speaker": "quan",
+      "start": 223.05,
+      "end": 226.55,
+      "file": "am_thanh/dong_064.wav"
+    },
+    {
+      "i": 65,
+      "speaker": "cuong",
+      "start": 226.9,
+      "end": 230.91,
+      "file": "am_thanh/dong_065.wav"
+    },
+    {
+      "i": 66,
+      "speaker": "quan",
+      "start": 231.26,
+      "end": 234.8,
+      "file": "am_thanh/dong_066.wav"
+    },
+    {
+      "i": 67,
+      "speaker": "cuong",
+      "start": 235.15,
+      "end": 239.91,
+      "file": "am_thanh/dong_067.wav"
+    },
+    {
+      "i": 68,
+      "speaker": "quan",
+      "start": 240.26,
+      "end": 242.12,
+      "file": "am_thanh/dong_068.wav"
+    },
+    {
+      "i": 69,
+      "speaker": "cuong",
+      "start": 242.47,
+      "end": 246.4,
+      "file": "am_thanh/dong_069.wav"
+    },
+    {
+      "i": 70,
+      "speaker": "quan",
+      "start": 246.75,
+      "end": 249.66,
+      "file": "am_thanh/dong_070.wav"
+    },
+    {
+      "i": 71,
+      "speaker": "cuong",
+      "start": 250.01,
+      "end": 254.59,
+      "file": "am_thanh/dong_071.wav"
+    },
+    {
+      "i": 72,
+      "speaker": "quan",
+      "start": 254.94,
+      "end": 257.11,
+      "file": "am_thanh/dong_072.wav"
+    },
+    {
+      "i": 73,
+      "speaker": "cuong",
+      "start": 257.46,
+      "end": 260.6,
+      "file": "am_thanh/dong_073.wav"
+    },
+    {
+      "i": 74,
+      "speaker": "cuong",
+      "start": 260.95,
+      "end": 263.53,
+      "file": "am_thanh/dong_074.wav"
+    },
+    {
+      "i": 75,
+      "speaker": "quan",
+      "start": 263.88,
+      "end": 265.92,
+      "file": "am_thanh/dong_075.wav"
+    },
+    {
+      "i": 76,
+      "speaker": "cuong",
+      "start": 266.27,
+      "end": 267.8,
+      "file": "am_thanh/dong_076.wav"
+    },
+    {
+      "i": 77,
+      "speaker": "quan",
+      "start": 268.15,
+      "end": 273.04,
+      "file": "am_thanh/dong_077.wav"
+    },
+    {
+      "i": 78,
+      "speaker": "cuong",
+      "start": 273.39,
+      "end": 276.83,
+      "file": "am_thanh/dong_078.wav"
+    },
+    {
+      "i": 79,
+      "speaker": "quan",
+      "start": 277.18,
+      "end": 281.42,
+      "file": "am_thanh/dong_079.wav"
+    },
+    {
+      "i": 80,
+      "speaker": "cuong",
+      "start": 281.77,
+      "end": 286.08,
+      "file": "am_thanh/dong_080.wav"
+    },
+    {
+      "i": 81,
+      "speaker": "quan",
+      "start": 286.43,
+      "end": 290.3,
+      "file": "am_thanh/dong_081.wav"
+    },
+    {
+      "i": 82,
+      "speaker": "cuong",
+      "start": 290.65,
+      "end": 293.76,
+      "file": "am_thanh/dong_082.wav"
+    },
+    {
+      "i": 83,
+      "speaker": "cuong",
+      "start": 294.11,
+      "end": 297.2,
+      "file": "am_thanh/dong_083.wav"
+    },
+    {
+      "i": 84,
+      "speaker": "quan",
+      "start": 297.55,
+      "end": 300.72,
+      "file": "am_thanh/dong_084.wav"
+    },
+    {
+      "i": 85,
+      "speaker": "cuong",
+      "start": 301.07,
+      "end": 303.2,
+      "file": "am_thanh/dong_085.wav"
+    },
+    {
+      "i": 86,
+      "speaker": "quan",
+      "start": 303.55,
+      "end": 307.17,
+      "file": "am_thanh/dong_086.wav"
+    },
+    {
+      "i": 87,
+      "speaker": "cuong",
+      "start": 307.52,
+      "end": 312.02,
+      "file": "am_thanh/dong_087.wav"
+    },
+    {
+      "i": 88,
+      "speaker": "quan",
+      "start": 312.37,
+      "end": 314.16,
+      "file": "am_thanh/dong_088.wav"
+    },
+    {
+      "i": 89,
+      "speaker": "cuong",
+      "start": 314.51,
+      "end": 317.45,
+      "file": "am_thanh/dong_089.wav"
+    },
+    {
+      "i": 90,
+      "speaker": "quan",
+      "start": 317.8,
+      "end": 318.64,
+      "file": "am_thanh/dong_090.wav"
+    },
+    {
+      "i": 91,
+      "speaker": "cuong",
+      "start": 318.99,
+      "end": 325.11,
+      "file": "am_thanh/dong_091.wav"
+    },
+    {
+      "i": 92,
+      "speaker": "quan",
+      "start": 325.46,
+      "end": 329.96,
+      "file": "am_thanh/dong_092.wav"
+    },
+    {
+      "i": 93,
+      "speaker": "cuong",
+      "start": 330.31,
+      "end": 334.67,
+      "file": "am_thanh/dong_093.wav"
+    },
+    {
+      "i": 94,
+      "speaker": "quan",
+      "start": 335.02,
+      "end": 338.89,
+      "file": "am_thanh/dong_094.wav"
+    },
+    {
+      "i": 95,
+      "speaker": "cuong",
+      "start": 339.24,
+      "end": 341.73,
+      "file": "am_thanh/dong_095.wav"
+    },
+    {
+      "i": 96,
+      "speaker": "quan",
+      "start": 342.08,
+      "end": 345.94,
+      "file": "am_thanh/dong_096.wav"
+    },
+    {
+      "i": 97,
+      "speaker": "cuong",
+      "start": 346.29,
+      "end": 350.14,
+      "file": "am_thanh/dong_097.wav"
+    },
+    {
+      "i": 98,
+      "speaker": "quan",
+      "start": 350.49,
+      "end": 353.55,
+      "file": "am_thanh/dong_098.wav"
+    },
+    {
+      "i": 99,
+      "speaker": "cuong",
+      "start": 353.9,
+      "end": 359.08,
+      "file": "am_thanh/dong_099.wav"
+    },
+    {
+      "i": 100,
+      "speaker": "quan",
+      "start": 359.43,
+      "end": 363.32,
+      "file": "am_thanh/dong_100.wav"
+    },
+    {
+      "i": 101,
+      "speaker": "quan",
+      "start": 363.67,
+      "end": 365.35,
+      "file": "am_thanh/dong_101.wav"
+    },
+    {
+      "i": 102,
+      "speaker": "cuong",
+      "start": 365.7,
+      "end": 370.18,
+      "file": "am_thanh/dong_102.wav"
+    },
+    {
+      "i": 103,
+      "speaker": "quan",
+      "start": 370.53,
+      "end": 374.56,
+      "file": "am_thanh/dong_103.wav"
+    },
+    {
+      "i": 104,
+      "speaker": "cuong",
+      "start": 374.91,
+      "end": 377.66,
+      "file": "am_thanh/dong_104.wav"
+    },
+    {
+      "i": 105,
+      "speaker": "quan",
+      "start": 378.01,
+      "end": 379.99,
+      "file": "am_thanh/dong_105.wav"
+    },
+    {
+      "i": 106,
+      "speaker": "cuong",
+      "start": 380.34,
+      "end": 383.85,
+      "file": "am_thanh/dong_106.wav"
+    },
+    {
+      "i": 107,
+      "speaker": "quan",
+      "start": 384.2,
+      "end": 387.4,
+      "file": "am_thanh/dong_107.wav"
+    },
+    {
+      "i": 108,
+      "speaker": "cuong",
+      "start": 387.75,
+      "end": 392.43,
+      "file": "am_thanh/dong_108.wav"
+    },
+    {
+      "i": 109,
+      "speaker": "quan",
+      "start": 392.78,
+      "end": 395.52,
+      "file": "am_thanh/dong_109.wav"
+    }
+  ]
+}

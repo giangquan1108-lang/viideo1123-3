@@ -1,0 +1,7502 @@
+{
+ "version": 2,
+ "id": "gia-ca-phe-giam-mot-nua",
+ "fps": 30,
+ "set_presets": {
+  "quan-ca-phe": {
+   "frame": "trong-nha",
+   "floor": 0.86,
+   "blocks": [
+    {
+     "type": "tuong",
+     "x": 0,
+     "y": 0,
+     "width": 1,
+     "height": 0.69,
+     "color": "#f1dfc2",
+     "accent": "#a8886b"
+    },
+    {
+     "type": "san",
+     "x": 0,
+     "y": 0.69,
+     "width": 1,
+     "height": 0.31,
+     "color": "#c39972",
+     "accent": "#ab805e"
+    },
+    {
+     "type": "cua-so",
+     "x": 0.055,
+     "y": 0.15,
+     "width": 0.26,
+     "height": 0.38,
+     "color": "#a8d5db",
+     "accent": "#6f5a4f"
+    },
+    {
+     "type": "ke",
+     "x": 0.48,
+     "y": 0.14,
+     "width": 0.18,
+     "height": 0.23,
+     "color": "#9f7356",
+     "accent": "#edd1a1"
+    },
+    {
+     "type": "bang",
+     "x": 0.71,
+     "y": 0.15,
+     "width": 0.235,
+     "height": 0.24,
+     "color": "#396258",
+     "accent": "#a9caa5",
+     "label": "THỰC ĐƠN"
+    },
+    {
+     "type": "quay-ban",
+     "x": 0.655,
+     "y": 0.66,
+     "width": 0.32,
+     "height": 0.23,
+     "color": "#a67857",
+     "accent": "#d4a277"
+    },
+    {
+     "type": "may-tron",
+     "x": 0.76,
+     "y": 0.542,
+     "width": 0.155,
+     "height": 0.118,
+     "color": "#9cadab",
+     "accent": "#e0cbab"
+    },
+    {
+     "type": "quay-ban",
+     "x": 0.087,
+     "y": 0.693,
+     "width": 0.25,
+     "height": 0.18,
+     "color": "#b7815e",
+     "accent": "#d9ab77"
+    }
+   ]
+  },
+  "nong-trai": {
+   "frame": "doi",
+   "floor": 0.86,
+   "blocks": [
+    {
+     "type": "troi",
+     "x": 0,
+     "y": 0,
+     "width": 1,
+     "height": 0.6,
+     "color": "#c9e9ed",
+     "accent": "#f3cf7d"
+    },
+    {
+     "type": "doi",
+     "x": 0,
+     "y": 0.27,
+     "width": 1,
+     "height": 0.44,
+     "color": "#a9bf88",
+     "accent": "#8ca774"
+    },
+    {
+     "type": "doi",
+     "x": 0,
+     "y": 0.43,
+     "width": 1,
+     "height": 0.57,
+     "color": "#a6be78",
+     "accent": "#7d9d60"
+    },
+    {
+     "type": "nha-kho",
+     "x": 0.725,
+     "y": 0.38,
+     "width": 0.155,
+     "height": 0.207,
+     "color": "#b38962",
+     "accent": "#7d5b4b"
+    },
+    {
+     "type": "hang-cay",
+     "x": 0.051,
+     "y": 0.345,
+     "width": 0.36,
+     "height": 0.28,
+     "color": "#7fa66b",
+     "accent": "#d57e52"
+    },
+    {
+     "type": "hang-cay",
+     "x": 0.64,
+     "y": 0.49,
+     "width": 0.32,
+     "height": 0.26,
+     "color": "#698f58",
+     "accent": "#d97b56"
+    },
+    {
+     "type": "hang-cay",
+     "x": 0.04,
+     "y": 0.656,
+     "width": 0.42,
+     "height": 0.26,
+     "color": "#6b925a",
+     "accent": "#d47654"
+    },
+    {
+     "type": "hang-cay",
+     "x": 0.665,
+     "y": 0.708,
+     "width": 0.3,
+     "height": 0.24,
+     "color": "#628a52",
+     "accent": "#d47654"
+    }
+   ]
+  },
+  "cang-bien": {
+   "frame": "ben-cang",
+   "floor": 0.86,
+   "blocks": [
+    {
+     "type": "troi",
+     "x": 0,
+     "y": 0,
+     "width": 1,
+     "height": 0.53,
+     "color": "#cae5ed",
+     "accent": "#f5d293"
+    },
+    {
+     "type": "nuoc",
+     "x": 0,
+     "y": 0.427,
+     "width": 1,
+     "height": 0.573,
+     "color": "#84b9cc",
+     "accent": "#d8eef1"
+    },
+    {
+     "type": "can-cau",
+     "x": 0.55,
+     "y": 0.15,
+     "width": 0.34,
+     "height": 0.575,
+     "color": "#d9a647",
+     "accent": "#8a674a",
+     "cable": false
+    },
+    {
+     "type": "san",
+     "x": 0,
+     "y": 0.712,
+     "width": 0.65,
+     "height": 0.288,
+     "color": "#c4a88b",
+     "accent": "#a78c75"
+    },
+    {
+     "type": "container",
+     "x": 0.055,
+     "y": 0.588,
+     "width": 0.231,
+     "height": 0.126,
+     "color": "#bc725d",
+     "accent": "#91554e"
+    },
+    {
+     "type": "container",
+     "x": 0.107,
+     "y": 0.48,
+     "width": 0.207,
+     "height": 0.108,
+     "color": "#6d9395",
+     "accent": "#4e777d"
+    },
+    {
+     "type": "container",
+     "x": 0.33,
+     "y": 0.585,
+     "width": 0.205,
+     "height": 0.127,
+     "color": "#d3a057",
+     "accent": "#a46f51"
+    }
+   ]
+  },
+  "ban-do": {
+   "frame": "ban-do",
+   "blocks": [
+    {
+     "type": "nuoc",
+     "x": 0,
+     "y": 0,
+     "width": 1,
+     "height": 1,
+     "color": "#c0e1e7",
+     "accent": "#d3edf0"
+    },
+    {
+     "type": "ban-do-the-gioi",
+     "x": 0.071,
+     "y": 0.138,
+     "width": 0.858,
+     "height": 0.728,
+     "color": "#a5bf93",
+     "accent": "#6d907d"
+    }
+   ]
+  },
+  "san-phoi": {
+   "frame": "doi",
+   "floor": 0.86,
+   "blocks": [
+    {
+     "type": "troi",
+     "x": 0,
+     "y": 0,
+     "width": 1,
+     "height": 0.6,
+     "color": "#cfe8ee",
+     "accent": "#f3cf7d"
+    },
+    {
+     "type": "doi",
+     "x": 0,
+     "y": 0.3,
+     "width": 1,
+     "height": 0.4,
+     "color": "#a9bf88",
+     "accent": "#8ca774"
+    },
+    {
+     "type": "hang-cay",
+     "x": 0.02,
+     "y": 0.36,
+     "width": 0.36,
+     "height": 0.2,
+     "color": "#7fa66b",
+     "accent": "#d57e52"
+    },
+    {
+     "type": "nha-kho",
+     "x": 0.42,
+     "y": 0.34,
+     "width": 0.17,
+     "height": 0.24,
+     "color": "#a9805c",
+     "accent": "#6e4f3f"
+    },
+    {
+     "type": "san",
+     "x": 0,
+     "y": 0.62,
+     "width": 1,
+     "height": 0.38,
+     "color": "#9a5b3f",
+     "accent": "#7d4630"
+    }
+   ]
+  }
+ },
+ "cast_presets": {
+  "nong-dan": {
+   "hat": "non-la",
+   "shirt": "#986450",
+   "bag": "gui",
+   "label": "Nông dân"
+  },
+  "dai-ly": {
+   "shirt": "#d9d3c3",
+   "hand": "tai-lieu",
+   "label": "Đại lý"
+  },
+  "brazil": {
+   "hat": "luoi-trai",
+   "hatColor": "#2f8f4e",
+   "shirt": "#f2c230",
+   "label": "Brazil"
+  },
+  "chau-au": {
+   "hair": "buoc-cao",
+   "shirt": "#2c4f9e",
+   "hand": "tai-lieu",
+   "label": "Châu Âu"
+  },
+  "thuong-lai": {
+   "shirt": "#7d8590",
+   "label": "Thương lái"
+  }
+ },
+ "subtitle_keywords": [
+  "135.000",
+  "70.000",
+  "gần một nửa",
+  "thủ phạm",
+  "kỷ lục",
+  "được mùa",
+  "dư",
+  "18,5%",
+  "5,2%",
+  "châu Âu",
+  "giá cao"
+ ],
+ "thieu_tai_nguyen": [
+  {
+   "loai": "boi-canh",
+   "ten": "san-phoi-ca-phe",
+   "mo_ta": "sân phơi trải cà phê; đang dùng sàn màu nâu đỏ",
+   "dong": 1
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "ban-tinh",
+   "mo_ta": "bàn tính và cân bàn của đại lý; đang dùng cân hai đĩa",
+   "dong": 8
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "cong-quet",
+   "mo_ta": "cổng quét EUDR; đang dùng trạm thu phí",
+   "dong": 78
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "voi-thay-boi",
+   "mo_ta": "con voi và thầy bói; đang dùng bao tải ghi nhãn",
+   "dong": 44
+  }
+ ],
+ "shots": [
+  {
+   "id": "d001a",
+   "line": 1,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "to": {
+      "x": 0.38,
+      "y": 0.86
+     },
+     "action": "di"
+    }
+   ],
+   "props": [
+    {
+     "id": "tui",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "surface",
+      "y": 0.5
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.5,
+       "y": 0.42
+      }
+     },
+     "text": "1 KG"
+    },
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 60,
+      "to": 135,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "mo",
+   "focus": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "count",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d002a",
+   "line": 2,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "om-mat",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 135,
+      "to": 70,
+      "end": 0.8
+     }
+    },
+    {
+     "id": "so7",
+     "type": "nhan",
+     "pos": {
+      "x": 0.55,
+      "y": 0.55
+     },
+     "support": {
+      "kind": "air"
+     },
+     "text": "7",
+     "scale": 1.3,
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "to": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.2,
+      "end": 0.7
+     }
+    }
+   ],
+   "camera": "rung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "crack",
+      "start": 0.25
+     },
+     {
+      "kind": "thud",
+      "start": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "id": "d003a",
+   "line": 3,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "tui",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "surface",
+      "y": 0.5
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.47,
+       "y": 0.45
+      }
+     },
+     "animation": {
+      "kind": "xep",
+      "start": 0.2,
+      "end": 0.7,
+      "from": 1,
+      "to": 0.55
+     },
+     "text": "1 KG"
+    },
+    {
+     "id": "bong",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.55,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "air"
+     },
+     "text": "½",
+     "to": {
+      "x": 0.62,
+      "y": 0.08
+     },
+     "animation": {
+      "kind": "bay",
+      "start": 0.3,
+      "end": 0.95
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "squeak",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d004a",
+   "line": 4,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.62,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "03/2025 → 11/2026",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.6,
+    "y": 0.42
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "page-flip",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d005a",
+   "line": 5,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "kl",
+     "type": "kinh-lup",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "r",
+      "target": {
+       "x": 0.66,
+       "y": 0.55
+      }
+     }
+    },
+    {
+     "id": "tangvat",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.55,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "TANG VẬT"
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.62,
+    "y": 0.6
+   }
+  },
+  {
+   "id": "d006a",
+   "line": 6,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "dl",
+     "role": "dai-ly",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 88,
+      "to": 76,
+      "end": 0.8
+     }
+    },
+    {
+     "id": "giay",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "support": {
+      "kind": "air"
+     },
+     "text": "-2.000",
+     "to": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.3,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "page-turn",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "page-flip",
+      "start": 0.3
+     }
+    ]
+   },
+   "title_card": "Thứ Năm, 19/11/2026"
+  },
+  {
+   "id": "d007a",
+   "line": 7,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "dong-ho",
+     "type": "icon",
+     "pos": {
+      "x": 0.62,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "clock",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "cham-cong",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "8 PHIÊN LIỀN",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "dutch-tilt",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "ding",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d008a",
+   "line": 8,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    },
+    {
+     "id": "dl",
+     "role": "dai-ly",
+     "pos": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.52,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "lech": 0
+     }
+    },
+    {
+     "id": "tien",
+     "type": "tien-xu",
+     "pos": {
+      "x": 0.45,
+      "y": 0.55
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "loai": "to"
+     },
+     "text": "12.000",
+     "to": {
+      "x": 0.46,
+      "y": 0.7
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.2,
+      "end": 0.6
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.5,
+    "y": 0.65
+   }
+  },
+  {
+   "id": "d009a",
+   "line": 9,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "mt",
+     "type": "man-hinh",
+     "pos": {
+      "x": 0.62,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "loai": "man-hinh"
+     },
+     "text": "−12.000 × 1.000 KG"
+    },
+    {
+     "id": "chuc-trieu",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.66
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "MẤT CẢ CHỤC TRIỆU",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.6,
+    "y": 0.5
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "type",
+      "start": 0.1
+     },
+     {
+      "kind": "bonk",
+      "start": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "id": "d010a",
+   "line": 10,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "dong",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.1,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "moc",
+     "type": "nhan",
+     "pos": {
+      "x": 0.66,
+      "y": 0.36
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "ĐẮK LẮK 70.000",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stamp",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d011a",
+   "line": 11,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "text": "70.000 Đ/KG"
+    },
+    {
+     "id": "b-nd",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.36,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "camera_params": {
+    "strength": 0.15
+   }
+  },
+  {
+   "id": "d012a",
+   "line": 12,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "ban",
+     "type": "nhan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.4
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "BÁN",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "giu",
+     "type": "nhan",
+     "pos": {
+      "x": 0.7,
+      "y": 0.4
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "GIỮ",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.45,
+      "end": 0.7
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "pop",
+      "start": 0.15
+     },
+     {
+      "kind": "pop",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d013a",
+   "line": 13,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "dl",
+     "role": "dai-ly",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.36,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "lech": 0
+     }
+    },
+    {
+     "id": "vang",
+     "type": "nhan",
+     "pos": {
+      "x": 0.7,
+      "y": 0.4
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "CHỢ VẮNG",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d014a",
+   "line": 14,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "lech": 0
+     }
+    },
+    {
+     "id": "zz",
+     "type": "icon",
+     "pos": {
+      "x": 0.4,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "clock",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "nghi",
+     "type": "nhan",
+     "pos": {
+      "x": 0.42,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "CÂN NGHỈ PHÉP",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.42,
+    "y": 0.6
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "boing",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d015a",
+   "line": 15,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "moi",
+     "to": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "action": "di"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "diem": [
+       135,
+       130,
+       120,
+       98,
+       90,
+       76,
+       70
+      ],
+      "mau": "do",
+      "nhan": "CÀ PHÊ"
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "zoom-through",
+   "title_card": "Từ 135 nghìn xuống 70 nghìn: ai làm sập giá cà phê?"
+  },
+  {
+   "id": "d016a",
+   "line": 16,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "diem": [
+       135,
+       130,
+       120,
+       98,
+       90,
+       76,
+       70
+      ],
+      "mau": "do",
+      "nhan": "CÀ PHÊ"
+     }
+    },
+    {
+     "id": "kl",
+     "type": "kinh-lup",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "r",
+      "target": {
+       "x": 0.55,
+       "y": 0.4
+      }
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.55,
+    "y": 0.4
+   }
+  },
+  {
+   "id": "d017a",
+   "line": 17,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "dh",
+     "type": "dong-ho-do",
+     "pos": {
+      "x": 0.66,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "TUA LẠI",
+     "params": {
+      "mau": "#eabf7d"
+     },
+     "animation": {
+      "kind": "quay-kim",
+      "start": 0.1,
+      "end": 0.9,
+      "from": 0.9,
+      "to": 0.1
+     }
+    }
+   ],
+   "camera": "keo-ra",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "vhs-blip",
+      "start": 0.2
+     },
+     {
+      "kind": "whoosh",
+      "start": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "id": "d018a",
+   "line": 18,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 100,
+      "to": 135,
+      "end": 0.8
+     }
+    },
+    {
+     "id": "phao",
+     "type": "icon",
+     "pos": {
+      "x": 0.6,
+      "y": 0.18
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "sparkles",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "transition": "page-turn",
+   "focus": {
+    "x": 0.7,
+    "y": 0.3
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "cheer",
+      "start": 0.5
+     }
+    ]
+   },
+   "title_card": "Thứ Tư, 05/03/2025"
+  },
+  {
+   "id": "d019a",
+   "line": 19,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "xm",
+     "type": "xe-may",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9
+    },
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.3,
+      "y": 0.24
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "text": "135.000 Đ/KG"
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "ding",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d020a",
+   "line": 20,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "dh",
+     "type": "dong-ho-do",
+     "pos": {
+      "x": 0.62,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "GIÁ",
+     "params": {
+      "mau": "#eabf7d"
+     },
+     "animation": {
+      "kind": "quay-kim",
+      "start": 0.1,
+      "end": 0.6,
+      "from": 0.6,
+      "to": 0.95
+     }
+    },
+    {
+     "id": "lan2",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.7
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "LẦN 2: 20/03/2025",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d021a",
+   "line": 21,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "anh",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.62,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.4,
+     "text": "TRƯỚC 2023: 40–50 NGHÌN"
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.62,
+    "y": 0.42
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "page-flip",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d022a",
+   "line": 22,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "cot",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "GIÁ CÀ PHÊ",
+     "params": {
+      "kieu": "cot",
+      "diem": [
+       45,
+       90,
+       135
+      ],
+      "mau": "#a0603e"
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.1,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "pop3",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d023a",
+   "line": 23,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    },
+    {
+     "id": "tl",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "kho",
+     "type": "icon",
+     "pos": {
+      "x": 0.33,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "droplet",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "rong",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "RỖNG"
+    }
+   ],
+   "camera": "trung",
+   "transition": "whip"
+  },
+  {
+   "id": "d024a",
+   "line": 24,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "moi"
+    },
+    {
+     "id": "tl",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "hang",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.56,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "CÀ PHÊ"
+    },
+    {
+     "id": "tien",
+     "type": "tien-xu",
+     "pos": {
+      "x": 0.7,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "loai": "to"
+     },
+     "to": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "animation": {
+      "kind": "bay",
+      "start": 0.2,
+      "end": 0.7
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "whip",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "coin",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d025a",
+   "line": 25,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "cay-con",
+     "type": "cay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "qua": false
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.1,
+      "end": 0.6
+     }
+    },
+    {
+     "id": "bc",
+     "type": "nhan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "BẰNG CHỨNG",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.55,
+      "end": 0.75
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.6,
+    "y": 0.65
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "sticky-flap",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d026a",
+   "line": 26,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chong-hong"
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.3,
+     "text": "GIÁ CÀ PHÊ",
+     "params": {
+      "kieu": "duong",
+      "diem": [
+       45,
+       70,
+       135,
+       130,
+       97,
+       70
+      ],
+      "mau": "#a0603e"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    }
+   ],
+   "camera": "lia-phai",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "whoosh",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d027a",
+   "line": 27,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 135,
+      "to": 97,
+      "end": 0.8
+     }
+    },
+    {
+     "id": "t8",
+     "type": "nhan",
+     "pos": {
+      "x": 0.76,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "08/2026",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d028a",
+   "line": 28,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "om-mat",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 97,
+      "to": 70,
+      "end": 0.8
+     }
+    },
+    {
+     "id": "t11",
+     "type": "nhan",
+     "pos": {
+      "x": 0.76,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "11/2026",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "rung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "crack",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d029a",
+   "line": 29,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "diem": [
+       4044,
+       3800,
+       3600,
+       3228,
+       3019,
+       2798
+      ],
+      "mau": "do",
+      "nhan": "ROBUSTA LUÂN ĐÔN"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "transition": "whip",
+   "focus": "man"
+  },
+  {
+   "id": "d030a",
+   "line": 30,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tl",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "led-ld",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "params": {
+      "dinh_dang": "{n} USD/TẤN"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 3800,
+      "to": 3019,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "type",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d031a",
+   "line": 31,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tl",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "led-ld",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "text": "2.798 USD/TẤN"
+    },
+    {
+     "id": "giay",
+     "type": "man-hinh",
+     "pos": {
+      "x": 0.45,
+      "y": 0.55
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "loai": "dien-thoai"
+     },
+     "to": {
+      "x": 0.48,
+      "y": 0.84
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.2,
+      "end": 0.6
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.62,
+    "y": 0.3
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "crack",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d032a",
+   "line": 32,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "bc",
+     "type": "tai-lieu",
+     "pos": {
+      "x": 0.42,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "r",
+      "target": {
+       "x": 0.44,
+       "y": 0.5
+      }
+     }
+    },
+    {
+     "id": "bd",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.68,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "GIÁ THẾ GIỚI",
+     "params": {
+      "kieu": "duong",
+      "diem": [
+       100,
+       92,
+       85,
+       80,
+       75
+      ],
+      "mau": "#b0483a"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    },
+    {
+     "id": "p25",
+     "type": "nhan",
+     "pos": {
+      "x": 0.68,
+      "y": 0.68
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "7 THÁNG: −25%",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d033a",
+   "line": 33,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chong-hong"
+    }
+   ],
+   "props": [
+    {
+     "id": "ho-so",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.62,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "NGHI PHẠM: ? ? ?",
+     "params": {
+      "mau": "#f1e3c2"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.62,
+    "y": 0.35
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "rope-tap",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d034a",
+   "line": 34,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    },
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "pin",
+     "type": "icon",
+     "pos": {
+      "x": 0.36,
+      "y": 0.6
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "ten": "map-pin",
+      "mau": "#ac594b",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "phong",
+      "start": 0.1,
+      "end": 0.5,
+      "from": 0.7,
+      "to": 1
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "transition": "page-turn",
+   "focus": {
+    "x": 0.4,
+    "y": 0.6
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "ding",
+      "start": 0.3
+     }
+    ]
+   },
+   "title_card": "Brazil được mùa"
+  },
+  {
+   "id": "d035a",
+   "line": 35,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "moi"
+    },
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "tron",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "CÀ PHÊ THẾ GIỚI",
+     "params": {
+      "kieu": "tron",
+      "diem": [
+       40,
+       60
+      ],
+      "mau": "#e0b13c"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.4
+     }
+    },
+    {
+     "id": "br40",
+     "type": "nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "BRAZIL ≈ 40%",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d036a",
+   "line": 36,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.45,
+      "y": 0.25
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "nhan": "MẤT MÙA"
+     }
+    },
+    {
+     "id": "cay-heo",
+     "type": "cay",
+     "pos": {
+      "x": 0.65,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.8,
+     "params": {
+      "qua": false,
+      "mau": "#9a8f5e"
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "crackle",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d037a",
+   "line": 37,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "vo-tay",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "cay",
+     "type": "cay",
+     "pos": {
+      "x": 0.65,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.95,
+     "params": {
+      "qua": true
+     }
+    },
+    {
+     "id": "mua",
+     "type": "icon",
+     "pos": {
+      "x": 0.5,
+      "y": 0.25
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "droplet",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "arabica",
+     "type": "nhan",
+     "pos": {
+      "x": 0.65,
+      "y": 0.4
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "ARABICA HỒI SINH",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.55,
+    "y": 0.55
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "sparkle",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d038a",
+   "line": 38,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chong-hong",
+     "to": {
+      "x": 0.38,
+      "y": 0.86
+     },
+     "action": "di"
+    }
+   ],
+   "props": [
+    {
+     "id": "xe",
+     "type": "xe",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.1,
+     "params": {
+      "loai": "tai",
+      "mau": "#3d8a4d"
+     },
+     "text": "71,9 TRIỆU BAO"
+    }
+   ],
+   "camera": "pull-back",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "squeak",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d039a",
+   "line": 39,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.8,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "60 KG"
+    },
+    {
+     "id": "b2",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.65,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.0,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "+9 TRIỆU BAO"
+    }
+   ],
+   "camera": "dutch-tilt"
+  },
+  {
+   "id": "d040a",
+   "line": 40,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "thuoc",
+     "type": "thuoc-day",
+     "pos": {
+      "x": 0.62,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     }
+    },
+    {
+     "id": "chong",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.1,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "unroll",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d041a",
+   "line": 41,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "type": "nhan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "USDA 71,9",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    },
+    {
+     "id": "t2",
+     "type": "nhan",
+     "pos": {
+      "x": 0.7,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "CONAB 67,6",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "pop",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d042a",
+   "line": 42,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "type": "nhan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "USDA 71,9",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    },
+    {
+     "id": "t2",
+     "type": "nhan",
+     "pos": {
+      "x": 0.7,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "CONAB 67,6",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    },
+    {
+     "id": "t3",
+     "type": "nhan",
+     "pos": {
+      "x": 0.58,
+      "y": 0.18
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.15,
+     "text": "TƯ NHÂN ~75",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "pop",
+      "start": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "id": "d043a",
+   "line": 43,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "c2",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "to",
+     "type": "nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "VỤ MÙA RẤT TO",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d044a",
+   "line": 44,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "voi",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "CON VOI"
+    },
+    {
+     "id": "kl",
+     "type": "kinh-lup",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "r",
+      "target": {
+       "x": 0.45,
+       "y": 0.6
+      }
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.55,
+    "y": 0.6
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "boing",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d045a",
+   "line": 45,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "to": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "action": "di"
+    }
+   ],
+   "props": [
+    {
+     "id": "cay1",
+     "type": "cay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.2,
+     "params": {
+      "qua": true
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "transition": "page-turn",
+   "title_card": "Việt Nam cũng được mùa"
+  },
+  {
+   "id": "d046a",
+   "line": 46,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "cay1",
+     "type": "cay",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.2,
+     "params": {
+      "qua": true
+     }
+    },
+    {
+     "id": "vn",
+     "type": "nhan",
+     "pos": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "VIỆT NAM 32,5 TRIỆU BAO",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "drip",
+      "start": 0.3
+     },
+     {
+      "kind": "drip",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d047a",
+   "line": 47,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "bt",
+     "type": "tai-lieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.47,
+       "y": 0.5
+      }
+     }
+    },
+    {
+     "id": "vicofa",
+     "type": "nhan",
+     "pos": {
+      "x": 0.66,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "2,2 TRIỆU TẤN (+5%)",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.55,
+    "y": 0.45
+   }
+  },
+  {
+   "id": "d048a",
+   "line": 48,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tron",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.65,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "NGUỒN CUNG",
+     "params": {
+      "kieu": "tron",
+      "diem": [
+       18,
+       82
+      ],
+      "mau": "#b5472f"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.4
+     }
+    },
+    {
+     "id": "vn18",
+     "type": "nhan",
+     "pos": {
+      "x": 0.65,
+      "y": 0.7
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "VIỆT NAM ≈ 18%",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d049a",
+   "line": 49,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "cay1",
+     "type": "cay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.1,
+     "params": {
+      "qua": true
+     }
+    },
+    {
+     "id": "hoi",
+     "type": "icon",
+     "pos": {
+      "x": 0.6,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "sparkles",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d050a",
+   "line": 50,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "xe",
+     "type": "xe",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9,
+     "params": {
+      "loai": "tai",
+      "mau": "#7a8f4e"
+     },
+     "text": "PHÂN BÓN",
+     "to": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "animation": {
+      "kind": "truot",
+      "start": 0.05,
+      "end": 0.5
+     }
+    },
+    {
+     "id": "pb",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "PHÂN"
+    }
+   ],
+   "camera": "crab-track",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "slide",
+      "start": 0.1
+     },
+     {
+      "kind": "thud",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d051a",
+   "line": 51,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "bc",
+     "type": "tai-lieu",
+     "pos": {
+      "x": 0.42,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.42,
+       "y": 0.5
+      }
+     }
+    },
+    {
+     "id": "cay1",
+     "type": "cay",
+     "pos": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.3,
+     "params": {
+      "qua": true
+     },
+     "animation": {
+      "kind": "phong",
+      "start": 0.2,
+      "end": 0.7,
+      "from": 0.9,
+      "to": 1.15
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.6,
+    "y": 0.6
+   }
+  },
+  {
+   "id": "d052a",
+   "line": 52,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "con0",
+     "type": "cay",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.55,
+     "params": {
+      "qua": false
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.1,
+      "end": 0.4
+     }
+    },
+    {
+     "id": "con1",
+     "type": "cay",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.55,
+     "params": {
+      "qua": false
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.22,
+      "end": 0.52
+     }
+    },
+    {
+     "id": "con2",
+     "type": "cay",
+     "pos": {
+      "x": 0.6499999999999999,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.55,
+     "params": {
+      "qua": false
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.33999999999999997,
+      "end": 0.64
+     }
+    },
+    {
+     "id": "con3",
+     "type": "cay",
+     "pos": {
+      "x": 0.7999999999999999,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.55,
+     "params": {
+      "qua": false
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.45999999999999996,
+      "end": 0.76
+     }
+    }
+   ],
+   "camera": "pull-back",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "pop",
+      "start": 0.15
+     },
+     {
+      "kind": "pop",
+      "start": 0.3
+     },
+     {
+      "kind": "pop",
+      "start": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "d053a",
+   "line": 53,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.18,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "m0",
+     "type": "icon",
+     "pos": {
+      "x": 0.36,
+      "y": 0.6
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "ten": "leaf",
+      "mau": "#4d7c3a",
+      "nen": "#e8f3d0"
+     },
+     "scale": 0.6,
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.3
+     }
+    },
+    {
+     "id": "m1",
+     "type": "icon",
+     "pos": {
+      "x": 0.74,
+      "y": 0.55
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "ten": "leaf",
+      "mau": "#4d7c3a",
+      "nen": "#e8f3d0"
+     },
+     "scale": 0.6,
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.2,
+      "end": 0.4
+     }
+    },
+    {
+     "id": "m2",
+     "type": "icon",
+     "pos": {
+      "x": 0.55,
+      "y": 0.62
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "ten": "leaf",
+      "mau": "#4d7c3a",
+      "nen": "#e8f3d0"
+     },
+     "scale": 0.6,
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.30000000000000004,
+      "end": 0.5
+     }
+    },
+    {
+     "id": "m3",
+     "type": "icon",
+     "pos": {
+      "x": 0.62,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "ten": "leaf",
+      "mau": "#4d7c3a",
+      "nen": "#e8f3d0"
+     },
+     "scale": 0.6,
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.4,
+      "end": 0.6000000000000001
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "pop3",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d054a",
+   "line": 54,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "trung",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.8,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "TRỨNG VỊT LỘN"
+    },
+    {
+     "id": "lai",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "LÃI!",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "whip",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "coin",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d055a",
+   "line": 55,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "t0",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "Ế"
+    },
+    {
+     "id": "t1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "Ế"
+    },
+    {
+     "id": "t2",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.74,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "Ế"
+    },
+    {
+     "id": "t3",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.86,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "Ế"
+    }
+   ],
+   "camera": "pull-back",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stack-topple",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d056a",
+   "line": 56,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "vong",
+     "type": "duong-net-dut",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.9,
+     "params": {
+      "diem": [
+       [
+        -120,
+        0
+       ],
+       [
+        0,
+        -90
+       ],
+       [
+        120,
+        0
+       ],
+       [
+        0,
+        90
+       ],
+       [
+        -120,
+        0
+       ]
+      ],
+      "vat": "cham",
+      "mau": "#a86453"
+     }
+    },
+    {
+     "id": "v1",
+     "type": "nhan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.78
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "text": "GIÁ CAO → TRỒNG THÊM → ĐƯỢC MÙA → GIÁ THẤP",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.6,
+    "y": 0.5
+   }
+  },
+  {
+   "id": "d057a",
+   "line": 57,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "vong",
+     "type": "duong-net-dut",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.9,
+     "params": {
+      "diem": [
+       [
+        -120,
+        0
+       ],
+       [
+        0,
+        -90
+       ],
+       [
+        120,
+        0
+       ],
+       [
+        0,
+        90
+       ],
+       [
+        -120,
+        0
+       ]
+      ],
+      "vat": "cham",
+      "mau": "#a86453"
+     }
+    },
+    {
+     "id": "tu",
+     "type": "nhan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.78
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "TỰ VẬN HÀNH",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "handheld"
+  },
+  {
+   "id": "d058a",
+   "line": 58,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.6,
+     "params": {
+      "lech": 0
+     },
+     "text": "CUNG ⚖ CẦU"
+    }
+   ],
+   "camera": "pull-back",
+   "transition": "page-turn",
+   "title_card": "Cả thế giới dư cà phê"
+  },
+  {
+   "id": "d059a",
+   "line": 59,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "chi"
+    },
+    {
+     "id": "br",
+     "role": "brazil",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "vo-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.6,
+     "params": {
+      "lech": 0.4
+     }
+    },
+    {
+     "id": "cung",
+     "type": "nhan",
+     "pos": {
+      "x": 0.36,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "SẢN LƯỢNG 189,7",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "thud",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d060a",
+   "line": 60,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.6,
+     "params": {
+      "lech": 0.4
+     }
+    },
+    {
+     "id": "cau",
+     "type": "nhan",
+     "pos": {
+      "x": 0.66,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "TIÊU THỤ 179,7",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "ly1",
+     "type": "ly",
+     "pos": {
+      "x": 0.66,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.6
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "gulp",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d061a",
+   "line": 61,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.6,
+     "params": {
+      "lech": 1
+     }
+    },
+    {
+     "id": "du",
+     "type": "nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.25
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "text": "DƯ ~10 TRIỆU BAO",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "rung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "thud",
+      "start": 0.3
+     },
+     {
+      "kind": "boing",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d062a",
+   "line": 62,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "nui",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 2.0,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "10 TRIỆU BAO"
+    }
+   ],
+   "camera": "pull-back"
+  },
+  {
+   "id": "d063a",
+   "line": 63,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tau",
+     "type": "duong-net-dut",
+     "pos": {
+      "x": 0.55,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "diem": [
+       [
+        -200,
+        40
+       ],
+       [
+        -60,
+        0
+       ],
+       [
+        80,
+        -30
+       ],
+       [
+        220,
+        -10
+       ]
+      ],
+      "vat": "hop",
+      "mau": "#aa544c"
+     }
+    },
+    {
+     "id": "tan",
+     "type": "nhan",
+     "pos": {
+      "x": 0.55,
+      "y": 0.72
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "≈ 600.000 TẤN",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "whoosh",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d064a",
+   "line": 64,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "mic",
+     "type": "dien-thoai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.42,
+       "y": 0.45
+      }
+     }
+    },
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.2,
+     "params": {
+      "lech": 0.8
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d065a",
+   "line": 65,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "dn",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "om-mat",
+     "action": "nga"
+    }
+   ],
+   "props": [
+    {
+     "id": "bn",
+     "type": "nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "BẤT NGỜ",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "dutch-tilt",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "splash",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d066a",
+   "line": 66,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "kho",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.3,
+     "params": {
+      "mo": true
+     }
+    },
+    {
+     "id": "tran1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "tran2",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.5,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.65,
+    "y": 0.6
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "door",
+      "start": 0.2
+     },
+     {
+      "kind": "stack-topple",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d067a",
+   "line": 67,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "tl",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "kho1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.8,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "KHO ĐẦY"
+    },
+    {
+     "id": "dh",
+     "type": "icon",
+     "pos": {
+      "x": 0.75,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "clock",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d068a",
+   "line": 68,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tau",
+     "type": "xe",
+     "pos": {
+      "x": 0.8,
+      "y": 0.75
+     },
+     "support": {
+      "kind": "float"
+     },
+     "scale": 1.3,
+     "params": {
+      "loai": "tau",
+      "mau": "#565e78"
+     },
+     "text": "CÀ PHÊ VN"
+    },
+    {
+     "id": "hang",
+     "type": "hop",
+     "pos": {
+      "x": 0.75,
+      "y": 0.6
+     },
+     "support": {
+      "kind": "air"
+     },
+     "scale": 0.5,
+     "params": {
+      "mau": "#d8b37e",
+      "day_treo": 0.22
+     },
+     "to": {
+      "x": 0.75,
+      "y": 0.5
+     },
+     "text": "CÀ PHÊ",
+     "animation": {
+      "kind": "truot",
+      "start": 0.2,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "transition": "page-turn",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "chain-clink",
+      "start": 0.4
+     }
+    ]
+   },
+   "title_card": "Bán nhiều hơn, thu về ít hơn"
+  },
+  {
+   "id": "d069a",
+   "line": 69,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "tau",
+     "type": "xe",
+     "pos": {
+      "x": 0.8,
+      "y": 0.75
+     },
+     "support": {
+      "kind": "float"
+     },
+     "scale": 1.3,
+     "params": {
+      "loai": "tau",
+      "mau": "#565e78"
+     },
+     "text": "1,56 TRIỆU TẤN"
+    },
+    {
+     "id": "10t",
+     "type": "nhan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "10 THÁNG 2026",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "pull-back"
+  },
+  {
+   "id": "d070a",
+   "line": 70,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "cot",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "LƯỢNG XUẤT",
+     "params": {
+      "kieu": "cot",
+      "diem": [
+       100,
+       118.5
+      ],
+      "mau": "#4f8a5b"
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.1,
+      "end": 0.6
+     }
+    },
+    {
+     "id": "luong",
+     "type": "nhan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.75
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "LƯỢNG +18,5%",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "ding",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d071a",
+   "line": 71,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "cot",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.48,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "TIỀN THU VỀ",
+     "params": {
+      "kieu": "cot",
+      "diem": [
+       100,
+       94.8
+      ],
+      "mau": "#b0483a"
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.1,
+      "end": 0.6
+     }
+    },
+    {
+     "id": "tien",
+     "type": "nhan",
+     "pos": {
+      "x": 0.7,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "TIỀN −5,2%",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "squash",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d072a",
+   "line": 72,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "mt",
+     "type": "man-hinh",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "loai": "dien-thoai"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.5,
+       "y": 0.48
+      }
+     }
+    },
+    {
+     "id": "khoi",
+     "type": "hoi",
+     "pos": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "hinh": "luon",
+      "mau": "#dddddd"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d073a",
+   "line": 73,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "tl",
+     "role": "thuong-lai",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tien",
+     "type": "tien-xu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "loai": "to"
+     },
+     "to": {
+      "x": 0.4,
+      "y": 0.5
+     },
+     "animation": {
+      "kind": "bay",
+      "start": 0.3,
+      "end": 0.7
+     }
+    },
+    {
+     "id": "rehon",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "MỖI TẤN RẺ ~1/5",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "coin",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d074a",
+   "line": 74,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "pl",
+     "type": "tai-lieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "l",
+      "target": {
+       "x": 0.55,
+       "y": 0.5
+      }
+     },
+     "text": "LƯƠNG"
+    },
+    {
+     "id": "dh",
+     "type": "icon",
+     "pos": {
+      "x": 0.72,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "clock",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "bonk",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d075a",
+   "line": 75,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tau",
+     "type": "xe",
+     "pos": {
+      "x": 0.8,
+      "y": 0.75
+     },
+     "support": {
+      "kind": "float"
+     },
+     "scale": 1.3,
+     "params": {
+      "loai": "tau",
+      "mau": "#565e78"
+     },
+     "text": "CÀ PHÊ VN"
+    },
+    {
+     "id": "tau2",
+     "type": "xe",
+     "pos": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "support": {
+      "kind": "float"
+     },
+     "scale": 0.9,
+     "params": {
+      "loai": "tau",
+      "mau": "#6d7f95"
+     }
+    }
+   ],
+   "camera": "crab-track"
+  },
+  {
+   "id": "d076a",
+   "line": 76,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "ce",
+     "role": "chau-au",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "chong-hong",
+     "to": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "action": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "dh",
+     "type": "icon",
+     "pos": {
+      "x": 0.6,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.8,
+     "params": {
+      "ten": "clock",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "rung",
+      "start": 0.1,
+      "end": 0.9
+     }
+    }
+   ],
+   "camera": "handheld",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "ring",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d077a",
+   "line": 77,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "ce",
+     "role": "chau-au",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "tau",
+     "type": "xe",
+     "pos": {
+      "x": 0.8,
+      "y": 0.75
+     },
+     "support": {
+      "kind": "float"
+     },
+     "scale": 1.3,
+     "params": {
+      "loai": "tau",
+      "mau": "#565e78"
+     },
+     "text": "+50% THÁNG 7"
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "thud",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d078a",
+   "line": 78,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "cong",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.2
+    },
+    {
+     "id": "bien",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "EUDR · SẮP MỞ",
+     "params": {
+      "mau": "#2c4f9e"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.6,
+    "y": 0.45
+   }
+  },
+  {
+   "id": "d079a",
+   "line": 79,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "ce",
+     "role": "chau-au",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.62,
+      "y": 0.42
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "30/12/2026",
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "cong",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.62,
+    "y": 0.42
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "scribble",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d080a",
+   "line": 80,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "ce",
+     "role": "chau-au",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "cong",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 1.0
+    },
+    {
+     "id": "dat",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "ĐẠT ✓"
+    },
+    {
+     "id": "loai",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "to": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "animation": {
+      "kind": "truot",
+      "start": 0.5,
+      "end": 0.85
+     },
+     "text": "THIẾU GIẤY"
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stamp",
+      "start": 0.3
+     },
+     {
+      "kind": "x",
+      "start": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "d081a",
+   "line": 81,
+   "set": "ban-do",
+   "actors": [
+    {
+     "id": "ce",
+     "role": "chau-au",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "mui",
+     "type": "duong-net-dut",
+     "pos": {
+      "x": 0.55,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "diem": [
+       [
+        180,
+        40
+       ],
+       [
+        60,
+        -40
+       ],
+       [
+        -60,
+        -110
+       ],
+       [
+        -150,
+        -120
+       ]
+      ],
+      "vat": "tau",
+      "mau": "#2c4f9e"
+     }
+    },
+    {
+     "id": "eu",
+     "type": "nhan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.28
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "EU > 40%",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "whip"
+  },
+  {
+   "id": "d082a",
+   "line": 82,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "ce",
+     "role": "chau-au",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "dung",
+     "to": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "action": "di"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "to": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "action": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "bdo",
+     "type": "tai-lieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "r",
+      "target": {
+       "x": 0.6,
+       "y": 0.45
+      }
+     },
+     "text": "BẢN ĐỒ VƯỜN"
+    }
+   ],
+   "camera": "crab-track",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "whoosh",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d083a",
+   "line": 83,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "chong-hong"
+    }
+   ],
+   "props": [
+    {
+     "id": "tru",
+     "type": "tru-xang",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "dinh_dang": "{n}.000"
+     },
+     "text": "TRƯỚC GIỜ TĂNG"
+    },
+    {
+     "id": "xm1",
+     "type": "xe-may",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.8
+    },
+    {
+     "id": "xm2",
+     "type": "xe-may",
+     "pos": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.8
+    }
+   ],
+   "camera": "pull-back",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "ring",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d084a",
+   "line": 84,
+   "set": "cang-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "tru",
+     "type": "tru-xang",
+     "pos": {
+      "x": 0.65,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     }
+    },
+    {
+     "id": "vang",
+     "type": "nhan",
+     "pos": {
+      "x": 0.65,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "VẮNG KHÁCH",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d085a",
+   "line": 85,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "phoi0",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "phoi1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "phoi2",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.74,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "phoi3",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.86,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "pull-back",
+   "transition": "whip",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "salt-rustle",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d086a",
+   "line": 86,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.68,
+      "y": 0.4
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "15/11 → 31/12"
+    },
+    {
+     "id": "b1",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    },
+    {
+     "id": "b2",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d087a",
+   "line": 87,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "dl",
+     "role": "dai-ly",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "xe1",
+     "type": "xe",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "loai": "tai",
+      "mau": "#af9258"
+     }
+    },
+    {
+     "id": "xe2",
+     "type": "xe",
+     "pos": {
+      "x": 0.38,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "loai": "tai",
+      "mau": "#8f7a58"
+     }
+    },
+    {
+     "id": "ha",
+     "type": "nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "700.000 HA CÙNG CHÍN",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "crab-track",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "slide",
+      "start": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d088a",
+   "line": 88,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    },
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "dung",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}.000 Đ/KG"
+     },
+     "text": "70.000 Đ/KG"
+    }
+   ],
+   "camera": "trung",
+   "transition": "page-turn"
+  },
+  {
+   "id": "d089a",
+   "line": 89,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "lech": -0.2
+     }
+    },
+    {
+     "id": "tuoi",
+     "type": "nhan",
+     "pos": {
+      "x": 0.55,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "TƯƠI 16.000 Đ/KG",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.55,
+    "y": 0.55
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "tick",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d090a",
+   "line": 90,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "chong-hong"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.65,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "lech": -0.2
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.6,
+    "y": 0.65
+   }
+  },
+  {
+   "id": "d091a",
+   "line": 91,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "q-tuoi",
+     "type": "cay",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "qua": true
+     }
+    },
+    {
+     "id": "mui",
+     "type": "mui-ten",
+     "pos": {
+      "x": 0.55,
+      "y": 0.65
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "huong": "phai",
+      "mau": "#dda66b"
+     }
+    },
+    {
+     "id": "nhan",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.45,
+     "params": {
+      "mau": "#c6a27c"
+     },
+     "text": "NHÂN"
+    }
+   ],
+   "camera": "crab-track",
+   "weight": 1.0
+  },
+  {
+   "id": "d092a",
+   "line": 92,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "cot",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "NGHÌN Đ/KG",
+     "params": {
+      "kieu": "cot",
+      "diem": [
+       45,
+       70
+      ],
+      "mau": "#a0603e"
+     },
+     "animation": {
+      "kind": "moc",
+      "start": 0.1,
+      "end": 0.6
+     }
+    },
+    {
+     "id": "so",
+     "type": "nhan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.78
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "TRƯỚC 2023 → NAY",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d093a",
+   "line": 93,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "xm",
+     "type": "xe-may",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9,
+     "to": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "animation": {
+      "kind": "truot",
+      "start": 0.3,
+      "end": 0.9
+     }
+    },
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.76,
+      "y": 0.26
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "params": {
+      "dinh_dang": "{n}"
+     },
+     "text": "135 → 70"
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "slide",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d094a",
+   "line": 94,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "nd",
+     "role": "nong-dan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "con0",
+     "type": "cay",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.5,
+     "params": {
+      "qua": false
+     }
+    },
+    {
+     "id": "con2",
+     "type": "cay",
+     "pos": {
+      "x": 0.56,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.5,
+     "params": {
+      "qua": false
+     }
+    },
+    {
+     "id": "con3",
+     "type": "cay",
+     "pos": {
+      "x": 0.74,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.5,
+     "params": {
+      "qua": false
+     }
+    },
+    {
+     "id": "no",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.45,
+      "y": 0.4
+     },
+     "support": {
+      "kind": "air"
+     },
+     "text": "SỔ NỢ",
+     "params": {
+      "tien": 0
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "whip"
+  },
+  {
+   "id": "d095a",
+   "line": 95,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "cau",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "air"
+     },
+     "text": "?",
+     "params": {
+      "co": 1.2
+     }
+    },
+    {
+     "id": "sm",
+     "type": "suong-mu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     }
+    }
+   ],
+   "camera": "can",
+   "focus": {
+    "x": 0.6,
+    "y": 0.45
+   }
+  },
+  {
+   "id": "d096a",
+   "line": 96,
+   "set": "san-phoi",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "type": "bieu-do",
+     "pos": {
+      "x": 0.62,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "DỰ BÁO",
+     "params": {
+      "kieu": "duong",
+      "diem": [
+       70,
+       72,
+       71,
+       73,
+       72
+      ],
+      "mau": "#7a7a7a"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    },
+    {
+     "id": "kho",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "TĂNG MẠNH? RẤT KHÓ",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d097a",
+   "line": 97,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "nang",
+     "type": "icon",
+     "pos": {
+      "x": 0.7,
+      "y": 0.18
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.2,
+     "params": {
+      "ten": "sparkles",
+      "mau": "#7a5a45",
+      "nen": "#ffe4ad"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "en",
+     "type": "nhan",
+     "pos": {
+      "x": 0.6,
+      "y": 0.38
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "EL NIÑO 2027?",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    },
+    {
+     "id": "cay",
+     "type": "cay",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.9,
+     "params": {
+      "qua": false,
+      "mau": "#9a8f5e"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "transition": "whip",
+   "focus": {
+    "x": 0.6,
+    "y": 0.4
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "fire-flare",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d098a",
+   "line": 98,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "can",
+     "type": "can",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "params": {
+      "lech": -0.6
+     }
+    },
+    {
+     "id": "nguoc",
+     "type": "nhan",
+     "pos": {
+      "x": 0.62,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.0,
+     "text": "CUNG THIẾU → GIÁ LÊN?",
+     "params": {
+      "mau": "#f4ddaa"
+     }
+    }
+   ],
+   "camera": "trung",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "squeak",
+      "start": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "d099a",
+   "line": 99,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "dh",
+     "type": "dong-ho-do",
+     "pos": {
+      "x": 0.65,
+      "y": 0.45
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "MÙA",
+     "params": {
+      "mau": "#eabf7d"
+     },
+     "animation": {
+      "kind": "quay-kim",
+      "start": 0.05,
+      "end": 0.95,
+      "from": 0.1,
+      "to": 0.9
+     }
+    }
+   ],
+   "camera": "dutch-tilt",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "whip",
+      "start": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "d100a",
+   "line": 100,
+   "set": "nong-trai",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "bien",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.65,
+      "y": 0.38
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "KHÔNG PHẢI LỜI KHUYÊN ĐẦU TƯ",
+     "params": {
+      "mau": "#f1e3c2"
+     }
+    },
+    {
+     "id": "dong",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d101a",
+   "line": 101,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "ly",
+     "type": "ly",
+     "pos": {
+      "x": 0.21,
+      "y": 0.694
+     },
+     "support": {
+      "kind": "surface",
+      "y": 0.694
+     },
+     "scale": 0.7
+    },
+    {
+     "id": "ho-so",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "3 NGHI PHẠM",
+     "params": {
+      "mau": "#f1e3c2"
+     }
+    }
+   ],
+   "camera": "trung",
+   "transition": "mo"
+  },
+  {
+   "id": "d102a",
+   "line": 102,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "n1",
+     "type": "nhan",
+     "pos": {
+      "x": 0.65,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "① CUNG VƯỢT CẦU",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "b",
+     "type": "bao-tai",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.7,
+     "params": {
+      "mau": "#c6a27c"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.62,
+    "y": 0.4
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stamp",
+      "start": 0.15
+     }
+    ]
+   }
+  },
+  {
+   "id": "d103a",
+   "line": 103,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "n2",
+     "type": "nhan",
+     "pos": {
+      "x": 0.65,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "② GIÁ CAO → TRỒNG THÊM",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "cay",
+     "type": "cay",
+     "pos": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "qua": false
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.62,
+    "y": 0.4
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stamp",
+      "start": 0.15
+     }
+    ]
+   }
+  },
+  {
+   "id": "d104a",
+   "line": 104,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "n3",
+     "type": "nhan",
+     "pos": {
+      "x": 0.65,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.1,
+     "text": "③ BÁN NHIỀU, THU ÍT",
+     "params": {
+      "mau": "#f4ddaa"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.1,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "tien",
+     "type": "tien-xu",
+     "pos": {
+      "x": 0.62,
+      "y": 0.55
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "loai": "to"
+     },
+     "animation": {
+      "kind": "xep",
+      "start": 0.3,
+      "end": 0.8,
+      "from": 1,
+      "to": 0.5
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.62,
+    "y": 0.4
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stamp",
+      "start": 0.15
+     }
+    ]
+   }
+  },
+  {
+   "id": "d105a",
+   "line": 105,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "vong",
+     "type": "duong-net-dut",
+     "pos": {
+      "x": 0.65,
+      "y": 0.35
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 0.7,
+     "params": {
+      "diem": [
+       [
+        -120,
+        0
+       ],
+       [
+        0,
+        -80
+       ],
+       [
+        120,
+        0
+       ],
+       [
+        0,
+        80
+       ],
+       [
+        -120,
+        0
+       ]
+      ],
+      "vat": "cham",
+      "mau": "#a86453"
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d106a",
+   "line": 106,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "ho-so",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.65,
+      "y": 0.33
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "ĐÃ PHÁ ÁN: GIÁ 135.000",
+     "params": {
+      "mau": "#e7c27a"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.4,
+      "end": 0.6
+     }
+    }
+   ],
+   "camera": "snap-zoom",
+   "focus": {
+    "x": 0.65,
+    "y": 0.35
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "stamp",
+      "start": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "d107a",
+   "line": 107,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "cup-q",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "scale": 1.05,
+     "params": {
+      "mau": "#f1cd83"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.58,
+       "y": 0.47
+      }
+     }
+    },
+    {
+     "id": "tim",
+     "type": "hoi",
+     "pos": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "support": {
+      "kind": "air"
+     },
+     "params": {
+      "hinh": "tim",
+      "mau": "#f4b996"
+     },
+     "animation": {
+      "kind": "bat-ra",
+      "start": 0.3,
+      "end": 0.6
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "sfx": {
+    "cues": [
+     {
+      "kind": "gulp",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d108a",
+   "line": 108,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "lyc0",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "support": {
+      "kind": "floor"
+     },
+     "scale": 0.6,
+     "params": {
+      "khoi": false,
+      "mau": "#c0d8c4"
+     }
+    },
+    {
+     "id": "lyc1",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.77
+     },
+     "support": {
+      "kind": "air"
+     },
+     "scale": 0.6,
+     "params": {
+      "khoi": false,
+      "mau": "#c0d8c4"
+     }
+    },
+    {
+     "id": "lyc2",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.6799999999999999
+     },
+     "support": {
+      "kind": "air"
+     },
+     "scale": 0.6,
+     "params": {
+      "khoi": false,
+      "mau": "#c0d8c4"
+     }
+    },
+    {
+     "id": "lyc3",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.59
+     },
+     "support": {
+      "kind": "air"
+     },
+     "scale": 0.6,
+     "params": {
+      "khoi": false,
+      "mau": "#c0d8c4"
+     }
+    },
+    {
+     "id": "lyc4",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "air"
+     },
+     "scale": 0.6,
+     "params": {
+      "khoi": false,
+      "mau": "#c0d8c4"
+     }
+    }
+   ],
+   "camera": "keo-ra",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "clink",
+      "start": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "d109a",
+   "line": 109,
+   "set": "quan-ca-phe",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "moi",
+     "facing": "phai"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "moi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "cup-q",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "mau": "#efcd84"
+     },
+     "hold": {
+      "actor": "q",
+      "hand": "l",
+      "target": {
+       "x": 0.3,
+       "y": 0.49
+      }
+     }
+    },
+    {
+     "id": "cup-c",
+     "type": "ly",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "params": {
+      "mau": "#a9c9b1"
+     },
+     "hold": {
+      "actor": "c",
+      "hand": "l",
+      "target": {
+       "x": 0.3,
+       "y": 0.49
+      }
+     }
+    },
+    {
+     "id": "bang-ron",
+     "type": "bang-ron",
+     "pos": {
+      "x": 0.5,
+      "y": 0.2
+     },
+     "support": {
+      "kind": "graphic"
+     },
+     "text": "ĐĂNG KÝ KÊNH",
+     "animation": {
+      "kind": "mo",
+      "start": 0.2,
+      "end": 0.6
+     }
+    }
+   ],
+   "camera": "keo-ra",
+   "sfx": {
+    "cues": [
+     {
+      "kind": "clink",
+      "start": 0.25
+     },
+     {
+      "kind": "end-chime",
+      "start": 0.8
+     }
+    ]
+   }
+  }
+ ]
+}

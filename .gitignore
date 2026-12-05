@@ -22,7 +22,7 @@ vendor/
 *.wav
 kich_ban/*/am_thanh/
 kich_ban/*/lipsync/
-kich_ban/*/review/
+kich_ban/*/review*/
 kich_ban/*/xuat/
 
 # Bí mật

@@ -10,16 +10,19 @@ Tháng 1/2026 vàng lập đỉnh gần 5.600 USD/ounce, người Việt xếp h
 
 ⚠ Video chỉ giải thích cơ chế thị trường, không phải lời khuyên đầu tư.
 
-## Mốc thời gian (ước lượng, cập nhật theo timeline.json sau khi thu giọng)
+## Mốc thời gian (theo bản render 06/12/2026, thời lượng 8:10; cập nhật lại khi có giọng đọc)
 00:00 Mở đầu
-00:30 Ngày vàng sập: 30/01/2026
-01:20 Câu hỏi: chiến tranh mà vàng lại rơi?
-01:35 Tua lại: vì sao vàng tăng
-02:55 Nghịch lý chiến tranh
-05:00 Ai mua, ai bán
+00:33 Ngày vàng sập: 30/01/2026
+01:27 Câu hỏi: chiến tranh mà vàng lại rơi?
+01:45 Tua lại: vì sao vàng tăng
+03:03 Nghịch lý chiến tranh
+04:49 Ai mua, ai bán
 05:50 Tháng 11 và điều thị trường đang chờ
-06:40 Túi tiền người Việt
-07:35 Kết
+06:36 Túi tiền người Việt
+07:36 Kết
+
+## Nhạc
+Nhạc nền: "Beat Your Competition" – Vibe Tracks. (Kiểm tra trong YouTube Audio Library xem bài có yêu cầu ghi nguồn không; nếu không cần thì có thể bỏ dòng này.)
 
 ## Nguồn
 - Reuters qua Kitco (29/01/2026): https://www.kitco.com/news/off-the-wire/2026-01-29/gold-nears-5600-safe-haven-rush-intensifies-silver-blazes-past-120

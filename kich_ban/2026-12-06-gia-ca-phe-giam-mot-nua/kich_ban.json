@@ -1,0 +1,1734 @@
+{
+ "title": "Từ 135 nghìn xuống 70 nghìn: ai làm sập giá cà phê?",
+ "cast": [
+  {
+   "id": "nong-dan",
+   "name": "Bác nông dân",
+   "desc": "nón lá, áo nâu, gùi tre sau lưng"
+  },
+  {
+   "id": "dai-ly",
+   "name": "Chủ đại lý thu mua",
+   "desc": "kính lão, áo sơ mi kẻ, cầm bàn tính, đứng cạnh cái cân bàn"
+  },
+  {
+   "id": "brazil",
+   "name": "Anh Brazil",
+   "desc": "áo thể thao vàng viền xanh lá, đẩy xe cút kít chở bao cà phê"
+  },
+  {
+   "id": "chau-au",
+   "name": "Bà châu Âu",
+   "desc": "áo vest xanh dương có vòng sao vàng, cầm con dấu và tập giấy kiểm tra"
+  },
+  {
+   "id": "thuong-lai",
+   "name": "Thương lái quốc tế",
+   "desc": "áo vest xám, tai nghe điện thoại, cầm bảng giá điện tử nhỏ"
+  }
+ ],
+ "sets": [
+  {
+   "id": "san-phoi",
+   "name": "Sân phơi Tây Nguyên",
+   "desc": "sân xi măng trải cà phê nâu đỏ, nhà sàn gỗ, bảng giá đen của đại lý, đồi cà phê phía xa"
+  },
+  {
+   "id": "ban-do",
+   "name": "Bản đồ thế giới",
+   "desc": "bản đồ phẳng màu be, Brazil và Việt Nam tô đậm, đường tàu nét đứt"
+  },
+  {
+   "id": "nong-trai",
+   "name": "Đồi cà phê",
+   "desc": "hàng cây cà phê chín đỏ, cây con mới trồng, bao phân bón chất đống"
+  },
+  {
+   "id": "cang-bien",
+   "name": "Cảng biển",
+   "desc": "cần cẩu, container nhiều màu, tàu hàng neo, cổng kiểm tra có máy quét"
+  },
+  {
+   "id": "san-giao-dich",
+   "name": "Sàn giao dịch",
+   "desc": "bảng LED lớn hai cột Luân Đôn và Niu Oóc, thương nhân mặc vest"
+  },
+  {
+   "id": "quan-ca-phe",
+   "name": "Quán cà phê",
+   "desc": "quầy gỗ, ly phin nhỏ giọt, bảng menu phấn, cửa kính"
+  }
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Năm ngoái, một ký cà phê nhân bán được một trăm ba mươi lăm nghìn đồng.",
+   "sub": "Năm ngoái, một ký cà phê nhân bán được 135.000 đồng.",
+   "visual": "Quân đứng trên sân phơi, giơ cao một ký cà phê trong túi lưới; bảng giá đại lý sau lưng sáng rực",
+   "onscreen": "135.000 đ/kg",
+   "camera": null,
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 2,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Giờ thì chỉ còn khoảng bảy mươi nghìn.",
+   "sub": "Giờ thì chỉ còn khoảng 70.000.",
+   "visual": "bảng giá rơi từng chữ số xuống đất, Cường nhảy lên bắt hụt, ôm được mỗi số 7",
+   "onscreen": "70.000 đ/kg",
+   "camera": "rung",
+   "sources": [
+    "F2"
+   ]
+  },
+  {
+   "i": 3,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Tức là mất gần một nửa?",
+   "sub": null,
+   "visual": "Quân cầm túi cà phê, túi xẹp lép còn một nửa, nửa kia bay đi như bóng bay",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "i": 4,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Gần một nửa, và chỉ trong chưa đầy hai năm.",
+   "sub": null,
+   "visual": "Cường dựng tấm lịch, xé lia lịa từ tháng ba năm ngoái tới tháng mười một năm nay",
+   "onscreen": null,
+   "camera": "đẩy vào",
+   "sources": []
+  },
+  {
+   "i": 5,
+   "scene": "Mở đầu",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Hôm nay tôi với ông đi tìm xem ai cầm con dao cắt đôi cái túi này.",
+   "sub": null,
+   "visual": "Cường đeo găng tay điều tra, nhặt nửa túi cà phê bỏ vào túi đựng tang vật",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 6,
+   "scene": "Sự kiện mồi",
+   "title_card": "Thứ Năm, 19/11/2026",
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Chiều mười chín tháng mười một, giá cà phê Tây Nguyên giảm phiên thứ tám liên tiếp.",
+   "sub": "Chiều 19/11, giá cà phê Tây Nguyên giảm phiên thứ 8 liên tiếp.",
+   "visual": "đại lý lật bảng giá, mỗi lần lật số lại nhỏ hơn, tám tờ giấy rơi lả tả dưới chân",
+   "onscreen": "75.000 – 76.000 đ/kg",
+   "camera": null,
+   "sources": [
+    "F1"
+   ]
+  },
+  {
+   "i": 7,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Tám phiên liền, còn đều hơn tôi đi làm.",
+   "sub": null,
+   "visual": "Cường bấm thẻ chấm công, cái máy chấm công thè lưỡi chê",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 8,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Chỉ nửa tháng, mỗi ký mất hơn mười hai nghìn đồng.",
+   "sub": "Chỉ nửa tháng, mỗi ký mất hơn 12.000 đồng.",
+   "visual": "Quân đặt mười hai tờ một nghìn lên cân của đại lý, cân không nhúc nhích",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F1"
+   ]
+  },
+  {
+   "i": 9,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Mười hai nghìn một ký đấy. Nhà nào vài tấn thì mất cả chục triệu chỉ trong nửa tháng.",
+   "sub": "12.000 một ký đấy. Nhà nào vài tấn thì mất cả chục triệu chỉ trong nửa tháng.",
+   "visual": "Cường ngồi bấm máy tính, con số dài quá tràn ra khỏi màn hình, rơi xuống đất",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F1"
+   ]
+  },
+  {
+   "i": 10,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Một tuần sau, có nơi ở Đắk Lắk chạm mốc bảy mươi nghìn.",
+   "sub": "Một tuần sau, có nơi ở Đắk Lắk chạm mốc 70.000.",
+   "visual": "Cường cầm loa đứng trên đống cà phê, dưới chân là cột mốc cây số ghi 70",
+   "onscreen": "Đắk Lắk 70.000",
+   "camera": null,
+   "sources": [
+    "F2"
+   ]
+  },
+  {
+   "i": 11,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Nông dân đứng giữa sân phơi, không biết nên bán hay giữ.",
+   "sub": null,
+   "visual": "bác nông dân đứng giữa sân, tay trái cầm bao cà phê, tay phải cầm cái chổi cào, mắt nhìn bảng giá",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F22"
+   ]
+  },
+  {
+   "i": 12,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Bán ngay thì lấy lại vốn, phơi khô cất kho thì cược giá lên.",
+   "sub": null,
+   "visual": "Cường đóng vai trọng tài, giơ hai lá cờ: cờ \"BÁN\" và cờ \"GIỮ\"",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F22"
+   ]
+  },
+  {
+   "i": 13,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Một doanh nghiệp ở Đắk Lắk kể, nông dân chưa bán tháo, chợ trầm hẳn.",
+   "sub": null,
+   "visual": "đại lý ngồi ngáp bên cái cân trống, một chú ruồi bay vòng quanh",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F22"
+   ]
+  },
+  {
+   "i": 14,
+   "scene": "Sự kiện mồi",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ai cũng nghe ngóng, cái cân thì nghỉ phép.",
+   "sub": null,
+   "visual": "cái cân đội mũ nồi, đeo kính râm, nằm võng",
+   "onscreen": null,
+   "camera": "cận",
+   "sources": []
+  },
+  {
+   "i": 15,
+   "scene": "Câu hỏi",
+   "title_card": "Từ 135 nghìn xuống 70 nghìn: ai làm sập giá cà phê?",
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Chào các bạn, mình là Quân dấm.",
+   "sub": null,
+   "visual": "Quân bước ra trước bảng LED, chỉnh lại chiếc nơ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 16,
+   "scene": "Câu hỏi",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Còn tôi là Cường tỏy, hôm nay đi truy tìm thủ phạm.",
+   "sub": null,
+   "visual": "Cường đội mũ thám tử, cầm kính lúp soi vào bảng LED",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 17,
+   "scene": "Câu hỏi",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Ai đã làm giá cà phê rơi gần một nửa? Cùng tua lại nhé.",
+   "sub": null,
+   "visual": "Quân vặn một cái núm tua băng khổng lồ, kim đồng hồ quay ngược",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "i": 18,
+   "scene": "Tua lại",
+   "title_card": "Thứ Tư, 05/03/2025",
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Trưa năm tháng ba năm ngoái, giá cà phê Tây Nguyên chạm một trăm ba mươi lăm nghìn.",
+   "sub": "Trưa 5/3 năm ngoái, giá cà phê Tây Nguyên chạm 135.000.",
+   "visual": "bảng giá đại lý bắn pháo hoa, bác nông dân ôm đầu không tin nổi",
+   "onscreen": "135.000 đ/kg",
+   "camera": null,
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 19,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Cao nhất từ trước tới giờ. Nông dân đi chợ cũng thấy mình giàu.",
+   "sub": null,
+   "visual": "bác nông dân dắt xe máy mới, gùi tre được thay bằng balô xịn",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 20,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Hai tuần sau, giá lại chạm đúng mốc ấy thêm lần nữa.",
+   "sub": null,
+   "visual": "kim đồng hồ giá vọt lên đỉnh lần thứ hai, Quân giơ hai ngón tay",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F6"
+   ]
+  },
+  {
+   "i": 21,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Trước hai nghìn không trăm hai mươi ba, giá thường chỉ bốn mươi tới năm mươi nghìn thôi đấy.",
+   "sub": "Trước 2023, giá thường chỉ 40 tới 50 nghìn thôi đấy.",
+   "visual": "Cường giơ tấm ảnh cũ ố vàng: bảng giá ghi 40.000, bác nông dân trẻ hơn, gầy hơn",
+   "onscreen": "Trước 2023: 40–50 nghìn",
+   "camera": null,
+   "sources": [
+    "F5"
+   ]
+  },
+  {
+   "i": 22,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Tức là trong vài năm, giá lên gần gấp ba.",
+   "sub": null,
+   "visual": "ba cột bao cà phê xếp cạnh nhau, cột sau cao gấp đôi rồi gấp ba cột đầu",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F5",
+    "F6"
+   ]
+  },
+  {
+   "i": 23,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Hồi đó cả thế giới thiếu cà phê, vì Brazil mất mùa mấy năm liền.",
+   "sub": null,
+   "visual": "anh Brazil ngồi trên đống cây khô, giơ cái bao rỗng, mấy thương lái đứng chờ sốt ruột",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 24,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Thiếu hàng thì giá lên, ai có hàng thì người ấy lãi.",
+   "sub": null,
+   "visual": "bác nông dân đứng sau cái bàn chất cà phê, khách các nước chen nhau giơ tiền",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 25,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Mà ai thấy lãi thì sẽ trồng thêm. Nhớ chi tiết này nhé, lát nữa nó quay lại.",
+   "sub": null,
+   "visual": "Cường nháy mắt, cắm một cây cà phê con xuống chậu và dán nhãn \"BẰNG CHỨNG\"",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 26,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Thứ gì lên nhanh thế thì cũng dễ xuống nhanh.",
+   "sub": null,
+   "visual": "Cường ngồi trên toa tàu lượn, đường ray là đồ thị giá",
+   "onscreen": null,
+   "camera": "lia phải",
+   "sources": []
+  },
+  {
+   "i": 27,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Tháng tám năm nay, giá đã lùi về khoảng chín mươi bảy nghìn.",
+   "sub": "Tháng 8 năm nay, giá đã lùi về khoảng 97.000.",
+   "visual": "toa tàu lượn bắt đầu đổ dốc, bảng mốc ven đường ghi 97.000",
+   "onscreen": "08/2026: 97.000",
+   "camera": null,
+   "sources": [
+    "F4"
+   ]
+  },
+  {
+   "i": 28,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Rồi tháng mười một rơi tuột về bảy mươi nghìn.",
+   "sub": "Rồi tháng 11 rơi tuột về 70.000.",
+   "visual": "tàu lượn lao xuống vực, Cường hét, mũ thám tử bay mất",
+   "onscreen": null,
+   "camera": "rung",
+   "sources": [
+    "F2"
+   ]
+  },
+  {
+   "i": 29,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Trên sàn Luân Đôn, rô-bút-ta cũng tụt theo.",
+   "sub": "Trên sàn London, robusta cũng tụt theo.",
+   "visual": "cột Luân Đôn trên bảng LED đỏ rực, mũi tên chúc xuống",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F7"
+   ]
+  },
+  {
+   "i": 30,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "bực bội",
+   "text": "Ngày mười tám tháng mười một, còn ba nghìn không trăm mười chín đô một tấn.",
+   "sub": "Ngày 18/11, còn 3.019 USD một tấn.",
+   "visual": "thương lái quốc tế gõ bảng giá điện tử, mỗi lần gõ số lại nhỏ đi",
+   "onscreen": "ROBUSTA 3.019 USD/tấn",
+   "camera": null,
+   "sources": [
+    "F7"
+   ]
+  },
+  {
+   "i": 31,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Một tuần sau, xuống dưới hai nghìn tám.",
+   "sub": "Một tuần sau, xuống dưới 2.800.",
+   "visual": "thương lái làm rơi bảng giá, màn hình vỡ đôi đúng chỗ con số",
+   "onscreen": "2.798 USD/tấn",
+   "camera": null,
+   "sources": [
+    "F8"
+   ]
+  },
+  {
+   "i": 32,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Bộ Nông nghiệp Mỹ còn đếm: chỉ trong bảy tháng, giá cà phê thế giới giảm hai mươi lăm phần trăm.",
+   "sub": "Bộ Nông nghiệp Mỹ còn đếm: chỉ trong 7 tháng, giá cà phê thế giới giảm 25%.",
+   "visual": "Cường cầm báo cáo dày cộp, lật trang có biểu đồ đi xuống như cầu trượt",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 33,
+   "scene": "Tua lại",
+   "title_card": null,
+   "set": "san-giao-dich",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Vậy thủ phạm là ai?",
+   "sub": null,
+   "visual": "Quân dán ba tấm ảnh lên bảng điều tra, nối bằng chỉ đỏ, ba ô còn để dấu hỏi",
+   "onscreen": null,
+   "camera": "đẩy vào",
+   "sources": []
+  },
+  {
+   "i": 34,
+   "scene": "Thủ phạm số một",
+   "title_card": "Brazil được mùa",
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Nghi phạm đầu tiên ở bên kia trái đất: Brazil.",
+   "sub": null,
+   "visual": "bản đồ mở ra, Brazil sáng lên, anh Brazil vẫy tay từ Nam Mỹ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 35,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Brazil làm ra gần bốn mươi phần trăm cà phê thế giới.",
+   "sub": "Brazil làm ra gần 40% cà phê thế giới.",
+   "visual": "Cường cắt chiếc bánh tròn ghi \"cà phê thế giới\", anh Brazil ôm đi gần nửa cái",
+   "onscreen": "Brazil ≈ 40%",
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 36,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Mấy năm liền họ mất mùa vì thời tiết xấu.",
+   "sub": null,
+   "visual": "anh Brazil đứng dưới trời nắng hạn, cây cà phê héo rũ, mây đen kéo tới",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 37,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Năm năm mất mùa a-ra-bi-ca, năm nay trời thương.",
+   "sub": "Năm năm mất mùa arabica, năm nay trời thương.",
+   "visual": "mây tan, mưa đúng lúc, cây nở hoa trắng, anh Brazil nhảy múa",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 38,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Bộ Nông nghiệp Mỹ dự báo Brazil thu kỷ lục bảy mươi mốt phẩy chín triệu bao.",
+   "sub": "Bộ Nông nghiệp Mỹ dự báo Brazil thu kỷ lục 71,9 triệu bao.",
+   "visual": "anh Brazil đẩy xe cút kít chất bao cà phê cao chọc trời, bánh xe kêu cót két",
+   "onscreen": "71,9 triệu bao",
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 39,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Mỗi bao sáu mươi ký. Tăng gần chín triệu bao so với năm trước.",
+   "sub": "Mỗi bao 60 ký. Tăng gần 9 triệu bao so với năm trước.",
+   "visual": "Cường đứng trên đỉnh chồng bao, cắm cờ, chồng bao lắc lư",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 40,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Nhưng các bên có đếm giống nhau không?",
+   "sub": null,
+   "visual": "Quân cầm ba cái thước đo khác nhau, so chồng bao",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 41,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Không. Cơ quan nông nghiệp Brazil đoán thấp hơn, khoảng sáu mươi bảy phẩy sáu triệu.",
+   "sub": "Không. Cơ quan nông nghiệp Brazil đoán thấp hơn, khoảng 67,6 triệu.",
+   "visual": "ba ông thầy bói đứng quanh chồng bao, mỗi ông giơ một tấm bảng số khác nhau",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F11"
+   ]
+  },
+  {
+   "i": 42,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Còn vài hãng tư nhân đoán tận khoảng bảy mươi lăm triệu.",
+   "sub": "Còn vài hãng tư nhân đoán tận khoảng 75 triệu.",
+   "visual": "ông thầy bói thứ ba giơ bảng cao nhất, đứng lên ghế cho nổi",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F11"
+   ]
+  },
+  {
+   "i": 43,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Lệch nhau thế nào thì cũng là một vụ mùa rất to.",
+   "sub": null,
+   "visual": "Quân đứng giữa ba ông thầy bói, dang tay ôm cả chồng bao",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F11"
+   ]
+  },
+  {
+   "i": 44,
+   "scene": "Thủ phạm số một",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ba ông thầy bói xem voi, nhưng ông nào sờ cũng thấy con voi to.",
+   "sub": null,
+   "visual": "ba ông thầy bói bịt mắt sờ một chồng bao cà phê hình con voi, ông nào cũng dang rộng tay",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 45,
+   "scene": "Thủ phạm số hai",
+   "title_card": "Việt Nam cũng được mùa",
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Khoan, thế còn Việt Nam mình?",
+   "sub": null,
+   "visual": "Quân bước vào đồi cà phê chín đỏ, cây trĩu cành tới mức cong xuống đất",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 46,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Cũng được mùa nốt. Bộ Nông nghiệp Mỹ dự báo kỷ lục ba mươi hai phẩy năm triệu bao.",
+   "sub": "Cũng được mùa nốt. Bộ Nông nghiệp Mỹ dự báo kỷ lục 32,5 triệu bao.",
+   "visual": "bác nông dân hái không kịp, quả cà phê rụng lộp độp xuống nón lá",
+   "onscreen": "Việt Nam 32,5 triệu bao",
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 47,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Hiệp hội Cà phê Ca cao Việt Nam thì tính ra khoảng hai triệu hai trăm nghìn tấn, tăng hơn năm phần trăm.",
+   "sub": "Hiệp hội Cà phê Ca cao Việt Nam thì tính ra khoảng 2,2 triệu tấn, tăng hơn 5%.",
+   "visual": "Quân cầm bàn tính của đại lý, tính xong thì bàn tính nảy hạt lên trời",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F13"
+   ]
+  },
+  {
+   "i": 48,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Việt Nam chiếm khoảng mười tám phần trăm nguồn cung thế giới, gần hết là rô-bút-ta.",
+   "sub": "Việt Nam chiếm khoảng 18% nguồn cung thế giới, gần hết là robusta.",
+   "visual": "Cường chỉ vào bản đồ thu nhỏ trên tay, chấm Việt Nam phát sáng",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F13"
+   ]
+  },
+  {
+   "i": 49,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Sao lại được mùa đúng lúc thế?",
+   "sub": null,
+   "visual": "Quân gãi đầu nhìn cây cà phê, cây cà phê cũng gãi đầu nhìn lại",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 50,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Vì giá cao chứ sao. Giá cao thì có tiền mua phân bón.",
+   "sub": null,
+   "visual": "xe tải đổ bao phân bón xuống chân đồi, cây cà phê uống phân như uống nước tăng lực",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 51,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Báo cáo của Mỹ nói đúng như vậy: giá cao giúp người trồng đầu tư nhiều hơn để tăng năng suất.",
+   "sub": null,
+   "visual": "Quân đọc báo cáo, phía sau cây cà phê tập tạ, cơ bắp cuồn cuộn",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 52,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "cười lớn",
+   "text": "Rồi trồng thêm cả diện tích mới nữa.",
+   "sub": null,
+   "visual": "những cây con mọc lên khắp sườn đồi trống, phủ kín tới chân trời",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 53,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Một chuyên gia thị trường cũng nói: vài năm giá cao, nhiều nước mở rộng diện tích, chăm kỹ hơn.",
+   "sub": null,
+   "visual": "trên bản đồ, cây cà phê mọc lên ở nhiều nước cùng lúc như nấm sau mưa",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F15"
+   ]
+  },
+  {
+   "i": 54,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Nói cho dễ hiểu thì giống bán trứng vịt lộn.",
+   "sub": null,
+   "visual": "Cường đội nón, ngồi bên thúng trứng vịt lộn duy nhất trong xóm, khách xếp hàng dài",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 55,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Một nhà bán thấy lãi, cả xóm mở hàng. Đến tối thì trứng ế đầy rổ.",
+   "sub": null,
+   "visual": "cả xóm bày mười thúng trứng, khách chỉ còn một người, đứng ngơ ngác",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 56,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Giá cao hôm nay tự đẻ ra giá thấp ngày mai.",
+   "sub": null,
+   "visual": "Quân vẽ vòng tròn mũi tên trên bảng đen: giá cao, trồng thêm, được mùa, giá thấp",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F15"
+   ]
+  },
+  {
+   "i": 57,
+   "scene": "Thủ phạm số hai",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Thị trường chẳng cần ai phá. Nó tự làm, mà làm rất chăm chỉ.",
+   "sub": null,
+   "visual": "vòng tròn mũi tên trên bảng đen tự quay tít như bánh xe, Cường đứng xem, nhai hạt hướng dương",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 58,
+   "scene": "Cái cân cung cầu",
+   "title_card": "Cả thế giới dư cà phê",
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Gộp tất cả lại, ta có cái cân này.",
+   "sub": null,
+   "visual": "một cái cân hai đĩa khổng lồ dựng giữa bản đồ: đĩa trái chất bao cà phê, đĩa phải là đám người cầm ly",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 59,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Năm nay thế giới làm ra khoảng một trăm tám mươi chín phẩy bảy triệu bao. Kỷ lục.",
+   "sub": "Năm nay thế giới làm ra khoảng 189,7 triệu bao. Kỷ lục.",
+   "visual": "anh Brazil và bác nông dân thi nhau quăng bao lên đĩa trái",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 60,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Còn người uống thì khoảng một trăm bảy mươi chín phẩy bảy triệu bao.",
+   "sub": "Còn người uống thì khoảng 179,7 triệu bao.",
+   "visual": "đám người ở đĩa phải uống lấy uống để, mắt mở thao láo",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 61,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Uống cũng kỷ lục rồi, mà vẫn dư mười triệu bao.",
+   "sub": "Uống cũng kỷ lục rồi, mà vẫn dư 10 triệu bao.",
+   "visual": "đĩa trái chạm đất, đĩa phải bị hất tung, một người văng ly lên trời",
+   "onscreen": null,
+   "camera": "rung",
+   "sources": [
+    "C3"
+   ]
+  },
+  {
+   "i": 62,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Mười triệu bao là bao nhiêu?",
+   "sub": "10 triệu bao là bao nhiêu?",
+   "visual": "Quân nhìn lên chồng bao cao hơn núi, mũ rơi ra sau gáy",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "C3"
+   ]
+  },
+  {
+   "i": 63,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Khoảng sáu trăm nghìn tấn. Bằng mấy tháng xuất khẩu của cả Việt Nam.",
+   "sub": "Khoảng 600.000 tấn. Bằng mấy tháng xuất khẩu của cả Việt Nam.",
+   "visual": "Cường xếp chồng bao thành hàng container dài, đoàn tàu hàng kéo không hết",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "C3",
+    "F17"
+   ]
+  },
+  {
+   "i": 64,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Chủ tịch Hiệp hội Cà phê nói gọn: cung tăng mà cầu không theo kịp.",
+   "sub": null,
+   "visual": "Quân cầm micro phỏng vấn, đứng cạnh cái cân lệch hẳn sang một bên",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F14"
+   ]
+  },
+  {
+   "i": 65,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ông ấy còn bảo giảm thì đã đoán, nhưng giảm nhanh thế thì doanh nghiệp bất ngờ.",
+   "sub": null,
+   "visual": "một doanh nhân đang đứng trên tảng băng giá thì băng vỡ, rơi tõm xuống nước",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F14"
+   ]
+  },
+  {
+   "i": 66,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Hàng tồn trong kho thế giới cũng tăng năm thứ hai liên tiếp.",
+   "sub": null,
+   "visual": "cửa nhà kho bung ra, bao cà phê trào ra ngoài như bỏng ngô",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10"
+   ]
+  },
+  {
+   "i": 67,
+   "scene": "Cái cân cung cầu",
+   "title_card": null,
+   "set": "ban-do",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Theo tôi thì kho đầy, người mua chẳng việc gì phải vội. Cứ ngồi chờ giá xuống thêm.",
+   "sub": null,
+   "visual": "thương lái quốc tế ngả lưng trên ghế xếp trước kho, đội mũ rơm, quạt phe phẩy",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 68,
+   "scene": "Thủ phạm số ba",
+   "title_card": "Bán nhiều hơn, thu về ít hơn",
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Giờ xem chuyện bán hàng ra nước ngoài.",
+   "sub": null,
+   "visual": "cần cẩu nhấc container cà phê lên tàu, Quân đội mũ bảo hộ đứng chỉ huy",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 69,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Mười tháng năm nay, Việt Nam xuất một triệu năm trăm sáu mươi nghìn tấn.",
+   "sub": "Mười tháng năm nay, Việt Nam xuất 1,56 triệu tấn.",
+   "visual": "tàu hàng chất container cao tới mức chìm gần sát mép nước",
+   "onscreen": "1,56 triệu tấn",
+   "camera": null,
+   "sources": [
+    "F17"
+   ]
+  },
+  {
+   "i": 70,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Tăng mười tám phẩy năm phần trăm về lượng. Quá ổn!",
+   "sub": "Tăng 18,5% về lượng. Quá ổn!",
+   "visual": "Quân giơ ngón cái, cột bao hàng bên cạnh mọc cao vút",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F17"
+   ]
+  },
+  {
+   "i": 71,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ổn đâu. Tiền thu về giảm năm phẩy hai phần trăm, còn khoảng bảy tỉ đô la.",
+   "sub": "Ổn đâu. Tiền thu về giảm 5,2%, còn khoảng 7 tỷ USD.",
+   "visual": "bên cạnh cột bao hàng, cột tiền xẹp xuống như lốp xe bị đinh",
+   "onscreen": "Lượng +18,5% / Tiền −5,2%",
+   "camera": null,
+   "sources": [
+    "F17"
+   ]
+  },
+  {
+   "i": 72,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Bán nhiều hơn mà lại thu về ít hơn?",
+   "sub": null,
+   "visual": "Quân nhìn hai cột, một cao một thấp, tay cầm máy tính bỏ túi bốc khói",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 73,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Vì mỗi tấn bán ra rẻ hơn năm ngoái khoảng một phần năm.",
+   "sub": null,
+   "visual": "thương lái quốc tế trả tiền, đếm tờ tiền, cứ năm tờ thì rút lại một tờ",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "C4"
+   ]
+  },
+  {
+   "i": 74,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Nói vui thì như làm thêm ca mà lương lại bị trừ.",
+   "sub": null,
+   "visual": "Cường mặc đồ công nhân, ôm phong bì lương mỏng dính, đồng hồ chỉ nửa đêm",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 75,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Thế sao người ta vẫn mua nhiều thế?",
+   "sub": null,
+   "visual": "Quân chỉ vào hàng tàu nối đuôi nhau ra khơi",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 76,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Một phần vì châu Âu đang vội.",
+   "sub": null,
+   "visual": "bà châu Âu chạy hộc tốc ra cảng, tay ôm tập giấy, đồng hồ trên tay kêu reng reng",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 77,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Riêng tháng bảy, Việt Nam xuất gần một trăm năm mươi lăm nghìn tấn, tăng hơn năm mươi phần trăm.",
+   "sub": "Riêng tháng 7, Việt Nam xuất gần 155.000 tấn, tăng hơn 50%.",
+   "visual": "bà châu Âu khuân bao cà phê lên tàu, xếp đầy tới nóc",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F18"
+   ]
+  },
+  {
+   "i": 78,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Khách châu Âu mua dồn trước khi luật chống phá rừng của họ có hiệu lực.",
+   "sub": null,
+   "visual": "cánh cổng có máy quét dựng ở đầu cảng, treo biển \"SẮP MỞ\"",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F18"
+   ]
+  },
+  {
+   "i": 79,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Luật này áp cho doanh nghiệp lớn và vừa từ ngày ba mươi tháng mười hai năm nay.",
+   "sub": "Luật này áp cho doanh nghiệp lớn và vừa từ ngày 30/12 năm nay.",
+   "visual": "bà châu Âu đứng cạnh cổng quét, khoanh tròn ngày trên tờ lịch",
+   "onscreen": "30/12/2026",
+   "camera": null,
+   "sources": [
+    "F20"
+   ]
+  },
+  {
+   "i": 80,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Hàng phải chứng minh không trồng trên đất rừng mới phá. Không chứng minh được thì đứng ngoài cổng.",
+   "sub": null,
+   "visual": "bao cà phê đi qua máy quét, máy đóng dấu xanh \"ĐẠT\"; một bao không giấy tờ bị đẩy ra ngoài",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F20"
+   ]
+  },
+  {
+   "i": 81,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Châu Âu là thị trường lớn nhất, mua hơn bốn mươi phần trăm cà phê Việt Nam.",
+   "sub": "Châu Âu là thị trường lớn nhất, mua hơn 40% cà phê Việt Nam.",
+   "visual": "bản đồ nhỏ trên tay bà châu Âu, mũi tên dày nhất từ Việt Nam chỉ về châu Âu",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F18"
+   ]
+  },
+  {
+   "i": 82,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Khách to nhất mà đổi luật thì người bán phải chạy theo thôi.",
+   "sub": null,
+   "visual": "Cường cầm tấm bản đồ vườn có định vị, chạy lẽo đẽo theo sau bà châu Âu",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 83,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Nói cho dễ hiểu thì giống đi đổ xăng trước giờ tăng giá.",
+   "sub": null,
+   "visual": "hàng xe máy xếp dài trước cây xăng, Cường chen ở giữa, ôm can nhựa",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 84,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "cang-bien",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Theo mình, mua dồn trước thì sau đó có thể mua chậm lại.",
+   "sub": null,
+   "visual": "cây xăng vắng tanh sau giờ tăng giá, nhân viên ngồi lướt điện thoại",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 85,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Đúng lúc Việt Nam lại bước vào mùa thu hoạch.",
+   "sub": null,
+   "visual": "sân phơi mới trải thêm lớp cà phê thứ hai, thứ ba, chồng lên nhau",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 86,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Cao điểm thu hoạch kéo dài từ giữa tháng mười một tới hết tháng mười hai.",
+   "sub": "Cao điểm thu hoạch kéo dài từ giữa tháng 11 tới hết tháng 12.",
+   "visual": "bác nông dân cào cà phê, sân phơi kín không còn chỗ đặt chân",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F13"
+   ]
+  },
+  {
+   "i": 87,
+   "scene": "Thủ phạm số ba",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Hơn bảy trăm nghìn héc ta cùng chín một lúc. Ai cũng muốn bán thì dễ bị ép giá.",
+   "sub": "Hơn 700.000 ha cùng chín một lúc. Ai cũng muốn bán thì dễ bị ép giá.",
+   "visual": "hàng xe chở cà phê xếp hàng trước cửa đại lý, đại lý thong thả xoay bàn tính",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F13"
+   ]
+  },
+  {
+   "i": 88,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Vậy người trồng cà phê đang ở đâu?",
+   "sub": null,
+   "visual": "Quân ngồi xổm cạnh bác nông dân trên sân phơi, cả hai nhìn bảng giá",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 89,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Cà phê tươi mới hái giờ chỉ khoảng mười sáu nghìn một ký.",
+   "sub": "Cà phê tươi mới hái giờ chỉ khoảng 16.000 một ký.",
+   "visual": "bác nông dân cân một thúng quả đỏ, kim cân dừng ở mức thấp, bác thở dài",
+   "onscreen": "Cà phê tươi 16.000 đ/kg",
+   "camera": null,
+   "sources": [
+    "F2"
+   ]
+  },
+  {
+   "i": 90,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "ngạc nhiên",
+   "text": "Thấp vậy sao?",
+   "sub": null,
+   "visual": "Quân cúi sát nhìn kim cân, đẩy gọng kính lên",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 91,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Quả tươi còn nặng nước, phải phơi khô, xay vỏ mới ra cà phê nhân. Nên giá tươi bao giờ cũng thấp hơn nhiều.",
+   "sub": null,
+   "visual": "Cường đứng cạnh dây chuyền mini: quả đỏ vào lò phơi, ra hạt nhân bé xíu, cái cân chỉ còn một nhúm",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 92,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Nhưng nhìn xa hơn, bảy mươi nghìn vẫn cao hơn hẳn trước hai nghìn không trăm hai mươi ba.",
+   "sub": "Nhưng nhìn xa hơn, 70.000 vẫn cao hơn hẳn trước 2023.",
+   "visual": "Quân dựng lại tấm ảnh cũ 40.000 cạnh bảng giá mới 70.000, cột mới vẫn cao hơn",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "C2"
+   ]
+  },
+  {
+   "i": 93,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Đúng. Chỉ là ai đã quen một trăm ba mươi lăm thì bảy mươi nghe như bị cắt lương.",
+   "sub": "Đúng. Chỉ là ai đã quen 135 thì 70 nghe như bị cắt lương.",
+   "visual": "bác nông dân trả lại chiếc xe máy mới cho cửa hàng, dắt chiếc xe cũ về",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F6",
+    "F2"
+   ]
+  },
+  {
+   "i": 94,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Theo mình thì ai lỡ vay tiền mở rộng vườn lúc giá đỉnh sẽ càng khó.",
+   "sub": null,
+   "visual": "bác nông dân đứng giữa hàng cây con mới trồng, trên lưng gùi tre chất cuốn sổ nợ",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 95,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Còn chuyện bán hay giữ thì không ai đoán chắc được.",
+   "sub": null,
+   "visual": "Cường cầm quả cầu pha lê, trong quả cầu toàn sương mù",
+   "onscreen": null,
+   "camera": "cận",
+   "sources": []
+  },
+  {
+   "i": 96,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "san-phoi",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Một chuyên gia nói khả năng giá tăng mạnh như hai năm qua là rất khó.",
+   "sub": null,
+   "visual": "Quân cầm biểu đồ, mũi tên đi ngang lững thững",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F15"
+   ]
+  },
+  {
+   "i": 97,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "nghi ngờ",
+   "text": "Nhưng có dự báo về En Ni-nhô mạnh đầu năm sau, có thể làm hạn hán.",
+   "sub": "Nhưng có dự báo về El Niño mạnh đầu năm sau, có thể làm hạn hán.",
+   "visual": "mặt trời đeo kính râm xuất hiện trên đồi, đất nứt nẻ dưới chân cây cà phê",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F23"
+   ]
+  },
+  {
+   "i": 98,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Thời tiết mà xấu thì cung lại thiếu, giá lại có thể lên.",
+   "sub": null,
+   "visual": "cái cân cung cầu nhỏ trên tay Quân bắt đầu nghiêng ngược trở lại",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F23"
+   ]
+  },
+  {
+   "i": 99,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Cà phê là vậy. Hôm nay mất mùa, mai được mùa, chẳng mùa nào giống mùa nào.",
+   "sub": null,
+   "visual": "Cường quay chong chóng thời tiết, chong chóng quay tít rồi gãy",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 100,
+   "scene": "Túi tiền người Việt",
+   "title_card": null,
+   "set": "nong-trai",
+   "speaker": "quan",
+   "expression": "nghiêm túc",
+   "text": "Video này chỉ giải thích thị trường, không khuyên ai bán hay giữ đâu nhé.",
+   "sub": null,
+   "visual": "Quân giơ tấm biển nhỏ \"Không phải lời khuyên đầu tư\", đặt cạnh đống cà phê",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 101,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Tóm lại là có ba thủ phạm.",
+   "sub": null,
+   "visual": "Quân ngồi ở quầy quán, đặt ly phin xuống bàn, dựng ba tấm ảnh nghi phạm cạnh ly",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 102,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Một, Brazil và Việt Nam cùng được mùa, cả thế giới dư cà phê.",
+   "sub": null,
+   "visual": "Cường chỉ vào tấm ảnh anh Brazil và bác nông dân đứng cạnh chồng bao",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10",
+    "F14"
+   ]
+  },
+  {
+   "i": 103,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Hai, giá cao mấy năm trước khiến người ta trồng thêm, chăm kỹ hơn.",
+   "sub": null,
+   "visual": "tấm ảnh thứ hai: đồi cây con mọc kín, Quân gõ ngón tay lên đó",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10",
+    "F15"
+   ]
+  },
+  {
+   "i": 104,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ba, bán ra nhiều hơn nhưng mỗi tấn lại rẻ đi.",
+   "sub": null,
+   "visual": "tấm ảnh thứ ba: con tàu chở đầy hàng, bên cạnh là ví tiền xẹp lép",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F17"
+   ]
+  },
+  {
+   "i": 105,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "dẫn chuyện",
+   "text": "Không có ai cố tình làm sập giá cả.",
+   "sub": null,
+   "visual": "Quân gỡ chỉ đỏ trên bảng điều tra, ba tấm ảnh nối lại thành vòng tròn",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 106,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Đúng. Thủ phạm là chính cái giá cao năm ngoái. Vụ án khép lại.",
+   "sub": null,
+   "visual": "Cường đóng dấu \"ĐÃ PHÁ ÁN\" lên hồ sơ, tấm ảnh trong hồ sơ là bảng giá 135.000",
+   "onscreen": null,
+   "camera": null,
+   "sources": [
+    "F10",
+    "F15"
+   ]
+  },
+  {
+   "i": 107,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Nhưng dù giá lên hay xuống, sáng mai mình vẫn uống cà phê.",
+   "sub": null,
+   "visual": "Quân nhấp ngụm cà phê, khói bốc lên thành hình trái tim",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  },
+  {
+   "i": 108,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "cuong",
+   "expression": "cười khẩy",
+   "text": "Ông uống chậm thôi. Cả thế giới đang dư mười triệu bao, ông uống không xuể đâu.",
+   "sub": "Ông uống chậm thôi. Cả thế giới đang dư 10 triệu bao, ông uống không xuể đâu.",
+   "visual": "Cường đẩy tới trước mặt Quân một chồng ly cà phê cao tới trần nhà",
+   "onscreen": null,
+   "camera": "kéo ra",
+   "sources": [
+    "C3"
+   ]
+  },
+  {
+   "i": 109,
+   "scene": "Kết",
+   "title_card": null,
+   "set": "quan-ca-phe",
+   "speaker": "quan",
+   "expression": "vui",
+   "text": "Thấy hay thì đăng ký kênh nhé. Hẹn gặp lại các bạn!",
+   "sub": null,
+   "visual": "Quân và Cường cùng nâng ly, chồng ly đổ ầm xuống, cả hai cười",
+   "onscreen": null,
+   "camera": null,
+   "sources": []
+  }
+ ]
+}
