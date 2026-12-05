@@ -29,3 +29,6 @@ kich_ban/*/xuat/
 .env
 *.token
 .claude/settings.local.json
+
+# Nhạc có giấy phép của bên thứ ba: không đưa vào git
+assets/nhac/

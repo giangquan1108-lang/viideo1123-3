@@ -1,0 +1,5443 @@
+{
+ "version": 2,
+ "id": "2026-12-03-vang-len-dinh-roi-sau",
+ "fps": 30,
+ "shots": [
+  {
+   "id": "d001a",
+   "line": 1,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "kh1",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "kh2",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "kh3",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "kh4",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "kh5",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.86,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "text": "SJC 190 TRIỆU/LƯỢNG"
+    }
+   ],
+   "camera": "toan"
+  },
+  {
+   "id": "d002a",
+   "line": 2,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "params": {
+      "dinh_dang": "SJC ~{n} TRIỆU/LƯỢNG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 150,
+      "to": 190,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "gia"
+  },
+  {
+   "id": "d003a",
+   "line": 3,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "params": {
+      "dinh_dang": "SJC {n} TRIỆU/LƯỢNG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 190,
+      "to": 136,
+      "start": 0.2
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d004a",
+   "line": 4,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "om-mat"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "chong-hong"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "scale": 0.6
+    },
+    {
+     "id": "lo",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.25
+     },
+     "text": "−59 TRIỆU/LƯỢNG",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d005a",
+   "line": 5,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "om-mat"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 1.0,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "id": "d006a",
+   "line": 6,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "chi",
+     "facing": "phai",
+     "action": "nhay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d007a",
+   "line": 7,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "khoanh-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [],
+   "camera": "trung",
+   "focus": "c"
+  },
+  {
+   "id": "d008a",
+   "line": 8,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "scale": 0.7,
+     "animation": {
+      "kind": "xep"
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.22
+     },
+     "text": "THẤP NHẤT 14 THÁNG",
+     "animation": {
+      "kind": "xep",
+      "start": 0.4
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "vang"
+  },
+  {
+   "id": "d009a",
+   "line": 9,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tn1",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    },
+    {
+     "id": "tn2",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    },
+    {
+     "id": "tn3",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "params": {
+      "diem": [
+       5000,
+       5100,
+       5250,
+       5400,
+       5550,
+       5595
+      ],
+      "mau": "xanh",
+      "nhan": "VÀNG"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    }
+   ],
+   "transition": "quet",
+   "title_card": "Thứ Sáu, 30/01/2026"
+  },
+  {
+   "id": "d010a",
+   "line": 10,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "scale": 1.3,
+     "text": "ĐỈNH ~5.600 USD/OZ",
+     "params": {
+      "diem": [
+       5000,
+       5100,
+       5250,
+       5400,
+       5550,
+       5595
+      ],
+      "mau": "xanh"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "man"
+  },
+  {
+   "id": "d011a",
+   "line": 11,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tn1",
+     "role": "thuong-nhan",
+     "pos": "giua",
+     "pose": "gio-tay",
+     "action": "nhay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "coc1",
+     "type": "coc",
+     "pos": {
+      "x": 0.56,
+      "y": 0.5
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "tn1"
+  },
+  {
+   "id": "d012a",
+   "line": 12,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tn1",
+     "role": "thuong-nhan",
+     "pos": "giua",
+     "pose": "dung"
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "giay",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.55,
+      "y": 0.55
+     },
+     "text": "ĐỀ CỬ CHỦ TỊCH FED",
+     "animation": {
+      "kind": "bay"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "giay"
+  },
+  {
+   "id": "d013a",
+   "line": 13,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tn1",
+     "role": "thuong-nhan",
+     "pos": "giua",
+     "pose": "moi"
+    },
+    {
+     "id": "tn2",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "facing": "phai"
+    },
+    {
+     "id": "tn3",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "giay",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "text": "ĐỀ CỬ CHỦ TỊCH FED"
+    }
+   ]
+  },
+  {
+   "id": "d014a",
+   "line": 14,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tn1",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "om-mat",
+     "action": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "scale": 1.2,
+     "text": "−9,5% TRONG 1 NGÀY",
+     "params": {
+      "diem": [
+       5595,
+       5500,
+       5300,
+       5100,
+       4884
+      ],
+      "mau": "do"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    }
+   ],
+   "camera": "rung"
+  },
+  {
+   "id": "d015a",
+   "line": 15,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "nhun-vai",
+     "action": "nhay"
+    }
+   ],
+   "props": [],
+   "camera": "can",
+   "focus": "q"
+  },
+  {
+   "id": "d016a",
+   "line": 16,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "tn1",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    },
+    {
+     "id": "tn2",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    },
+    {
+     "id": "tn3",
+     "role": "thuong-nhan",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coc1",
+     "type": "coc",
+     "pos": {
+      "x": 0.27,
+      "y": 0.6
+     },
+     "animation": {
+      "kind": "roi"
+     }
+    },
+    {
+     "id": "coc2",
+     "type": "coc",
+     "pos": {
+      "x": 0.52,
+      "y": 0.6
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.1
+     }
+    },
+    {
+     "id": "coc3",
+     "type": "coc",
+     "pos": {
+      "x": 0.77,
+      "y": 0.6
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.2
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.2
+     },
+     "text": "MẠNH NHẤT TỪ 1982",
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d017a",
+   "line": 17,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "bac",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "text": "BẠC",
+     "params": {
+      "nhan": [
+       "BẠC"
+      ]
+     },
+     "animation": {
+      "kind": "do"
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.4,
+      "y": 0.25
+     },
+     "text": "BẠC −30%"
+    }
+   ]
+  },
+  {
+   "id": "d018a",
+   "line": 18,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "giay",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.58,
+      "y": 0.45
+     },
+     "text": "ĐỀ CỬ CHỦ TỊCH FED",
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "giay"
+  },
+  {
+   "id": "d019a",
+   "line": 19,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "giay",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.42,
+      "y": 0.5
+     },
+     "scale": 1.6,
+     "text": "ĐỀ CỬ CHỦ TỊCH FED",
+     "animation": {
+      "kind": "phong"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d020a",
+   "line": 20,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.45,
+      "y": 0.35
+     },
+     "params": {
+      "nhan": "LO ÂU"
+     },
+     "animation": {
+      "kind": "bay"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d021a",
+   "line": 21,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "phai"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d022a",
+   "line": 22,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "cot",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "text": "LO ÂU",
+     "animation": {
+      "kind": "truot"
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.4,
+      "y": 0.4
+     },
+     "to": {
+      "x": 0.4,
+      "y": 0.75
+     },
+     "animation": {
+      "kind": "roi",
+      "start": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "d023a",
+   "line": 23,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": "giua",
+     "pose": "gio-tay",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "params": {
+      "diem": [
+       5595,
+       4884
+      ],
+      "mau": "do"
+     }
+    },
+    {
+     "id": "giay",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.56,
+      "y": 0.45
+     },
+     "text": "ĐỀ CỬ"
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d024a",
+   "line": 24,
+   "set": "san-giao-dich",
+   "actors": [],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "text": "THÁNG 2 … 11",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "transition": "mo",
+   "camera": "keo-ra",
+   "title_card": "Thế giới có chiến tranh, sao vàng lại rơi?"
+  },
+  {
+   "id": "d025a",
+   "line": 25,
+   "set": "san-giao-dich",
+   "actors": [],
+   "props": [
+    {
+     "id": "cau",
+     "type": "bang-ron",
+     "pos": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "scale": 1.4,
+     "text": "THẾ GIỚI CÓ CHIẾN TRANH… SAO VÀNG LẠI RƠI?",
+     "params": {
+      "mau": "#1A1A1A"
+     },
+     "animation": {
+      "kind": "mo"
+     }
+    }
+   ],
+   "transition": "den"
+  },
+  {
+   "id": "d026a",
+   "line": 26,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup",
+     "action": "vao"
+    }
+   ],
+   "props": [
+    {
+     "id": "cau",
+     "type": "bang-ron",
+     "pos": {
+      "x": 0.45,
+      "y": 0.35
+     },
+     "text": "SAO VÀNG LẠI RƠI?",
+     "params": {
+      "mau": "#1A1A1A"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "c"
+  },
+  {
+   "id": "d027a",
+   "line": 27,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "pose": "moi",
+     "action": "vao"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d028a",
+   "line": 28,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "pose": "moi"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [],
+   "camera": "can",
+   "focus": "c"
+  },
+  {
+   "id": "d029a",
+   "line": 29,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.8,
+      "y": 0.3
+     },
+     "text": "2025"
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.52,
+      "y": 0.6
+     },
+     "text": "2025: +64%",
+     "animation": {
+      "kind": "phong",
+      "from": 0.6,
+      "to": 1.0
+     }
+    }
+   ],
+   "transition": "quet",
+   "title_card": "Năm 2025 – tháng 1/2026"
+  },
+  {
+   "id": "d030a",
+   "line": 30,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.52,
+      "y": 0.55
+     },
+     "text": "THÁNG 1/2026: +27%",
+     "animation": {
+      "kind": "phong",
+      "from": 1.0,
+      "to": 1.4
+     }
+    },
+    {
+     "id": "pl",
+     "type": "pallet",
+     "pos": {
+      "x": 0.82,
+      "y": 0.8
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d031a",
+   "line": 31,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "vo-tay",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.45,
+      "y": 0.5
+     },
+     "scale": 1.5,
+     "animation": {
+      "kind": "roi",
+      "start": 0.0,
+      "end": 0.3
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.45,
+      "y": 0.18
+     },
+     "text": "25/01: VƯỢT 5.000 USD",
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "rung"
+  },
+  {
+   "id": "d032a",
+   "line": 32,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "scale": 0.8
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "scale": 2.4
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d033a",
+   "line": 33,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "bang",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.65,
+      "y": 0.45
+     },
+     "scale": 1.4,
+     "text": "4 LÝ DO: ? ? ? ?",
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d034a",
+   "line": 34,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "kh1",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "action": "di"
+    },
+    {
+     "id": "kh2",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "action": "di"
+    },
+    {
+     "id": "kh3",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.44,
+      "y": 0.86
+     },
+     "action": "di"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.32,
+      "y": 0.3
+     },
+     "params": {
+      "nhan": "NỖI SỢ"
+     },
+     "animation": {
+      "kind": "phong",
+      "from": 0.6,
+      "to": 1.3
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.7,
+      "y": 0.2
+     },
+     "text": "1. NỖI SỢ"
+    }
+   ]
+  },
+  {
+   "id": "d035a",
+   "line": 35,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.5,
+      "y": 0.25
+     },
+     "params": {
+      "nhan": "NỖI SỢ"
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d036a",
+   "line": 36,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.42,
+      "y": 0.35
+     },
+     "scale": 1.6,
+     "params": {
+      "nhan": "GRIN-LEN · VÊ-NÊ-XU-Ê-LA"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "may"
+  },
+  {
+   "id": "d037a",
+   "line": 37,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "muscle": 0.0,
+     "action": "run"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.4,
+      "y": 0.2
+     },
+     "text": "2. ĐÔ LA YẾU"
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d038a",
+   "line": 38,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "muscle": 0.0
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.1,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "gio-tay"
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "d039a",
+   "line": 39,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "params": {
+      "kim": 0.4
+     },
+     "animation": {
+      "kind": "quay-kim",
+      "from": 0.4,
+      "to": 0.25
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.15
+     },
+     "text": "3. KỲ VỌNG HẠ LÃI SUẤT"
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "van"
+  },
+  {
+   "id": "d040a",
+   "line": 40,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "moi"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "xn",
+     "type": "xe-nang",
+     "pos": {
+      "x": 0.15,
+      "y": 0.78
+     },
+     "to": {
+      "x": 0.45,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "truot"
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.18
+     },
+     "text": "4. >1.000 TẤN/NĂM"
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d041a",
+   "line": 41,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "facing": "trai"
+    },
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "xn",
+     "type": "xe-nang",
+     "pos": {
+      "x": 0.45,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d042a",
+   "line": 42,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "moi"
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.1,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.22,
+      "y": 0.86
+     },
+     "action": "di"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.58,
+      "y": 0.6
+     },
+     "scale": 0.7
+    },
+    {
+     "id": "so",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.78,
+      "y": 0.6
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d043a",
+   "line": 43,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "ket",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "params": {
+      "mo": true
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "scale": 0.6,
+     "params": {
+      "trang_thai": "ngu"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "ket"
+  },
+  {
+   "id": "d044a",
+   "line": 44,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "so",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "scale": 1.3,
+     "animation": {
+      "kind": "moc",
+      "from": 0,
+      "to": 6
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "so"
+  },
+  {
+   "id": "d045a",
+   "line": 45,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "ls",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.65,
+      "y": 0.28
+     },
+     "params": {
+      "dinh_dang": "LÃI SUẤT {n}%"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 6,
+      "to": 1
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "ls"
+  },
+  {
+   "id": "d046a",
+   "line": 46,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "so",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "animation": {
+      "kind": "moc",
+      "from": 0,
+      "to": 1
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.75,
+      "y": 0.62
+     },
+     "scale": 0.6,
+     "params": {
+      "trang_thai": "ngu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d047a",
+   "line": 47,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "params": {
+      "nhan": [
+       "NỖI SỢ",
+       "LÃI THẤP"
+      ]
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.18
+     },
+     "text": "VÀNG TĂNG = SỢ + LÃI THẤP",
+     "animation": {
+      "kind": "xep",
+      "start": 0.4
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "vang"
+  },
+  {
+   "id": "d048a",
+   "line": 48,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.62,
+      "y": 0.55
+     },
+     "params": {
+      "nhan": [
+       "NỖI SỢ",
+       "LÃI THẤP"
+      ]
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "can",
+   "focus": "c"
+  },
+  {
+   "id": "d049a",
+   "line": 49,
+   "set": "eo-bien",
+   "actors": [],
+   "props": [
+    {
+     "id": "tau1",
+     "type": "tau-dau",
+     "pos": {
+      "x": 0.65,
+      "y": 0.62
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    },
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.15,
+      "y": 0.22
+     },
+     "text": "28/02/2026"
+    }
+   ],
+   "camera": "lia-phai",
+   "transition": "den",
+   "title_card": "Thứ Bảy, 28/02/2026"
+  },
+  {
+   "id": "d050a",
+   "line": 50,
+   "set": "eo-bien",
+   "actors": [],
+   "props": [
+    {
+     "id": "tau1",
+     "type": "tau-dau",
+     "pos": {
+      "x": 0.75,
+      "y": 0.62
+     }
+    },
+    {
+     "id": "phao",
+     "type": "phao-chan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.7
+     },
+     "text": "ĐÓNG",
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ],
+   "camera": "toan"
+  },
+  {
+   "id": "d051a",
+   "line": 51,
+   "set": "eo-bien",
+   "actors": [],
+   "props": [
+    {
+     "id": "tau1",
+     "type": "tau-dau",
+     "pos": {
+      "x": 0.25,
+      "y": 0.62
+     },
+     "scale": 0.7
+    },
+    {
+     "id": "tau2",
+     "type": "tau-dau",
+     "pos": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "scale": 0.7
+    },
+    {
+     "id": "tau3",
+     "type": "tau-dau",
+     "pos": {
+      "x": 0.75,
+      "y": 0.62
+     },
+     "scale": 0.7,
+     "animation": {
+      "kind": "rung"
+     }
+    },
+    {
+     "id": "phao",
+     "type": "phao-chan",
+     "pos": {
+      "x": 0.1,
+      "y": 0.7
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.2
+     },
+     "text": "~1/5 DẦU THẾ GIỚI",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d052a",
+   "line": 52,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "sach",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "text": "SÁCH VỞ: CHIẾN TRANH → VÀNG ↑",
+     "animation": {
+      "kind": "mo"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "c"
+  },
+  {
+   "id": "d053a",
+   "line": 53,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.65,
+      "y": 0.68
+     },
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "GIÁ CẢ",
+       "FED",
+       "ĐÔ LA",
+       "VÀNG"
+      ]
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d054a",
+   "line": 54,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.55,
+      "y": 0.68
+     },
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "GIÁ CẢ",
+       "FED",
+       "ĐÔ LA",
+       "VÀNG"
+      ]
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d055a",
+   "line": 55,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.55,
+      "y": 0.68
+     },
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "GIÁ CẢ",
+       "FED",
+       "ĐÔ LA",
+       "VÀNG"
+      ]
+     },
+     "animation": {
+      "kind": "do",
+      "from": 0,
+      "to": 1
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.2
+     },
+     "text": "DẦU > 100 USD/THÙNG",
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "lia-phai"
+  },
+  {
+   "id": "d056a",
+   "line": 56,
+   "set": "cay-xang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.45,
+      "y": 0.7
+     },
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "GIÁ CẢ",
+       "FED",
+       "ĐÔ LA",
+       "VÀNG"
+      ],
+      "da_do": 1
+     },
+     "animation": {
+      "kind": "do",
+      "from": 1,
+      "to": 2
+     }
+    },
+    {
+     "id": "tru",
+     "type": "tru-xang",
+     "pos": {
+      "x": 0.75,
+      "y": 0.6
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d057a",
+   "line": 57,
+   "set": "cay-xang",
+   "actors": [
+    {
+     "id": "tx",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tru",
+     "type": "tru-xang",
+     "pos": {
+      "x": 0.65,
+      "y": 0.55
+     },
+     "scale": 1.3,
+     "text": "XĂNG +37,4%",
+     "params": {
+      "dinh_dang": "+{n}%"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 0,
+      "to": 37.4
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "tru"
+  },
+  {
+   "id": "d058a",
+   "line": 58,
+   "set": "cay-xang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "bong",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.55,
+      "y": 0.45
+     },
+     "text": "GIÁ CẢ",
+     "animation": {
+      "kind": "phong",
+      "from": 0.3,
+      "to": 1.0
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "bong"
+  },
+  {
+   "id": "d059a",
+   "line": 59,
+   "set": "cay-xang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.75
+     },
+     "to": {
+      "x": 0.45,
+      "y": 0.55
+     },
+     "action": "nhay",
+     "pose": "gio-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "bong",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.48,
+      "y": 0.3
+     },
+     "text": "GIÁ CẢ",
+     "animation": {
+      "kind": "phong",
+      "from": 1.0,
+      "to": 1.8
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.2,
+      "y": 0.2
+     },
+     "text": "LẠM PHÁT MỸ 3,7%"
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d060a",
+   "line": 60,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "bong",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.1,
+      "y": 0.3
+     },
+     "to": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "text": "GIÁ CẢ",
+     "params": {
+      "co": 1.4
+     },
+     "animation": {
+      "kind": "truot"
+     }
+    },
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.55,
+      "y": 0.55
+     },
+     "params": {
+      "kim": 0.25
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d061a",
+   "line": 61,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai",
+     "facing": "phai"
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "bong",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.55,
+      "y": 0.25
+     },
+     "text": "GIÁ CẢ",
+     "params": {
+      "co": 1.4
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "fed"
+  },
+  {
+   "id": "d062a",
+   "line": 62,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "action": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "scale": 1.2,
+     "animation": {
+      "kind": "quay-kim",
+      "from": 0.25,
+      "to": 0.85
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.15
+     },
+     "text": "16/09: LÃI SUẤT 3,75–4%",
+     "animation": {
+      "kind": "xep",
+      "start": 0.5
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "van",
+   "weight": 1
+  },
+  {
+   "id": "d063a",
+   "line": 63,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "bong",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.15
+     },
+     "text": "GIÁ CẢ",
+     "params": {
+      "co": 1.6
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    },
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.55,
+      "y": 0.6
+     },
+     "params": {
+      "kim": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "d064a",
+   "line": 64,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "muscle": 0.2
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.35,
+      "y": 0.5
+     },
+     "params": {
+      "kim": 0.85
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "dola"
+  },
+  {
+   "id": "d065a",
+   "line": 65,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "muscle": 1.0,
+     "action": "nhay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.15
+     },
+     "text": "USD CAO NHẤT 19 THÁNG",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "dola"
+  },
+  {
+   "id": "d066a",
+   "line": 66,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "muscle": 1.0
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.62,
+      "y": 0.7
+     },
+     "animation": {
+      "kind": "do",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "rung"
+  },
+  {
+   "id": "d067a",
+   "line": 67,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "ls",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.65,
+      "y": 0.28
+     },
+     "params": {
+      "dinh_dang": "LÃI SUẤT {n}%"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 1,
+      "to": 5
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d068a",
+   "line": 68,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "so",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "scale": 1.4,
+     "animation": {
+      "kind": "moc",
+      "from": 0,
+      "to": 12
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "so"
+  },
+  {
+   "id": "d069a",
+   "line": 69,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "ket",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "params": {
+      "mo": true
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "scale": 0.6,
+     "params": {
+      "trang_thai": "ngu"
+     }
+    },
+    {
+     "id": "so",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.8,
+      "y": 0.6
+     },
+     "params": {
+      "tien": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "d070a",
+   "line": 70,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "ket",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "params": {
+      "mo": true
+     }
+    },
+    {
+     "id": "so",
+     "type": "so-tiet-kiem",
+     "pos": {
+      "x": 0.78,
+      "y": 0.6
+     },
+     "animation": {
+      "kind": "moc",
+      "from": 4,
+      "to": 12
+     }
+    },
+    {
+     "id": "tien",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "to": {
+      "x": 0.75,
+      "y": 0.55
+     },
+     "text": "₫",
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d071a",
+   "line": 71,
+   "set": "ngan-hang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "tien",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "scale": 1.4,
+     "text": "TÍNH LÃI…",
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "can",
+   "focus": "tien"
+  },
+  {
+   "id": "d072a",
+   "line": 72,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "len",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.25,
+      "y": 0.35
+     },
+     "text": "↑ NỖI SỢ"
+    },
+    {
+     "id": "xuong",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.75,
+      "y": 0.35
+     },
+     "text": "↓ LÃI SUẤT"
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d073a",
+   "line": 73,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.78,
+      "y": 0.86
+     },
+     "pose": "moi",
+     "muscle": 1.0,
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.22,
+      "y": 0.4
+     },
+     "params": {
+      "nhan": "NỖI SỢ"
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.5,
+      "y": 0.65
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.15
+     },
+     "text": "NỖI SỢ ↑   LÃI SUẤT ↓"
+    }
+   ]
+  },
+  {
+   "id": "d074a",
+   "line": 74,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "moi",
+     "muscle": 1.0,
+     "facing": "trai"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.22,
+      "y": 0.4
+     },
+     "to": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "params": {
+      "nhan": "NỖI SỢ"
+     },
+     "animation": {
+      "kind": "roi"
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.55,
+      "y": 0.65
+     },
+     "to": {
+      "x": 0.7,
+      "y": 0.65
+     },
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ],
+   "camera": "rung"
+  },
+  {
+   "id": "d075a",
+   "line": 75,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "params": {
+      "trang_thai": "mu-cuu-ho"
+     },
+     "animation": {
+      "kind": "xep",
+      "start": 0.5
+     }
+    },
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "scale": 0.5,
+     "params": {
+      "nhan": [
+       "VÀNG"
+      ]
+     },
+     "animation": {
+      "kind": "do"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d076a",
+   "line": 76,
+   "set": "eo-bien",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": "giua",
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "GIÁ CẢ",
+       "FED",
+       "ĐÔ LA",
+       "VÀNG"
+      ],
+      "da_do": 6
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d077a",
+   "line": 77,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "ket",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "scale": 2.0,
+     "animation": {
+      "kind": "mo"
+     }
+    }
+   ],
+   "transition": "den",
+   "camera": "day-vao",
+   "focus": "ket",
+   "title_card": "Quý 3/2026"
+  },
+  {
+   "id": "d078a",
+   "line": 78,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "moi"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [
+    {
+     "id": "bc",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.55,
+      "y": 0.62
+     },
+     "scale": 1.3,
+     "text": "BÁO CÁO QUÝ 3 · WGC",
+     "animation": {
+      "kind": "roi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d079a",
+   "line": 79,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.6,
+      "y": 0.35
+     },
+     "scale": 1.3,
+     "text": "TH 7 · TH 8 · TH 9",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "lich"
+  },
+  {
+   "id": "d080a",
+   "line": 80,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "xn1",
+     "type": "xe-nang",
+     "pos": {
+      "x": 0.0,
+      "y": 0.78
+     },
+     "to": {
+      "x": 0.35,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "truot"
+     }
+    },
+    {
+     "id": "xn2",
+     "type": "xe-nang",
+     "pos": {
+      "x": 0.0,
+      "y": 0.78
+     },
+     "to": {
+      "x": 0.12,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "truot",
+      "start": 0.2
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.18
+     },
+     "text": "QUÝ 3: +321 TẤN",
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "lia-phai"
+  },
+  {
+   "id": "d081a",
+   "line": 81,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "so",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.6,
+      "y": 0.3
+     },
+     "params": {
+      "dinh_dang": "+{n}%"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 0,
+      "to": 42
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "so"
+  },
+  {
+   "id": "d082a",
+   "line": 82,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "action": "nhay"
+    }
+   ],
+   "props": [
+    {
+     "id": "ds",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.35
+     },
+     "text": "DANH SÁCH NGƯỜI MUA"
+    }
+   ]
+  },
+  {
+   "id": "d083a",
+   "line": 83,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "tq",
+     "type": "pallet",
+     "pos": {
+      "x": 0.3,
+      "y": 0.75
+     },
+     "params": {
+      "co": "TRUNG QUỐC 63 TẤN",
+      "cao": 6
+     }
+    },
+    {
+     "id": "bl",
+     "type": "pallet",
+     "pos": {
+      "x": 0.6,
+      "y": 0.75
+     },
+     "params": {
+      "co": "BA LAN 40 TẤN",
+      "cao": 4
+     }
+    }
+   ],
+   "camera": "trung"
+  },
+  {
+   "id": "d084a",
+   "line": 84,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "moi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "etf",
+     "type": "xe-nang",
+     "pos": {
+      "x": 0.0,
+      "y": 0.78
+     },
+     "to": {
+      "x": 0.45,
+      "y": 0.78
+     },
+     "text": "QUỸ ETF",
+     "animation": {
+      "kind": "truot"
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.18
+     },
+     "text": "QUỸ ETF +211 TẤN",
+     "animation": {
+      "kind": "xep",
+      "start": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "d085a",
+   "line": 85,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "pl",
+     "type": "pallet",
+     "pos": {
+      "x": 0.62,
+      "y": 0.75
+     },
+     "params": {
+      "cao": 3
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "can",
+   "focus": "pl"
+  },
+  {
+   "id": "d086a",
+   "line": 86,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "muscle": 0.6
+    },
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "ket",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.45,
+      "y": 0.6
+     },
+     "scale": 1.6,
+     "params": {
+      "mo": true
+     },
+     "animation": {
+      "kind": "dong",
+      "start": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "d087a",
+   "line": 87,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "ket",
+     "type": "ket-sat",
+     "pos": {
+      "x": 0.4,
+      "y": 0.6
+     },
+     "scale": 1.6,
+     "params": {
+      "mo": false
+     }
+    },
+    {
+     "id": "khoa",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.4,
+      "y": 0.4
+     },
+     "text": "🔒 🔒 🔒",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "ket"
+  },
+  {
+   "id": "d088a",
+   "line": 88,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "kh1",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "kh2",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     }
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "text": "SJC 136 TRIỆU/LƯỢNG"
+    }
+   ],
+   "transition": "quet",
+   "camera": "toan"
+  },
+  {
+   "id": "d089a",
+   "line": 89,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "kh1",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.05,
+      "y": 0.86
+     },
+     "action": "di",
+     "facing": "trai"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.18
+     },
+     "text": "VÀNG MIẾNG, XU −19%",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d090a",
+   "line": 90,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tu",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "scale": 1.3,
+     "text": "TỦ TRANG SỨC · PHỦ BỤI"
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.2
+     },
+     "text": "TRANG SỨC −17%",
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "d091a",
+   "line": 91,
+   "set": "kho-vang",
+   "actors": [
+    {
+     "id": "tk",
+     "role": "thu-kho",
+     "pos": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "xn",
+     "type": "xe-nang",
+     "pos": {
+      "x": 0.0,
+      "y": 0.78
+     },
+     "to": {
+      "x": 0.35,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ],
+   "split": {
+    "set": "tiem-vang",
+    "actors": [
+     {
+      "id": "q",
+      "role": "quan",
+      "pos": {
+       "x": 0.5,
+       "y": 0.86
+      },
+      "pose": "nhun-vai"
+     }
+    ],
+    "props": [
+     {
+      "id": "gia",
+      "type": "bang-led",
+      "pos": {
+       "x": 0.5,
+       "y": 0.3
+      },
+      "text": "VẮNG KHÁCH"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d092a",
+   "line": 92,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "anh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "scale": 1.3,
+     "text": "ẢNH: HÀNG NGƯỜI THÁNG 1",
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "anh"
+  },
+  {
+   "id": "d093a",
+   "line": 93,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "scale": 1.2,
+     "text": "3.513 USD/OZ",
+     "params": {
+      "diem": [
+       5595,
+       5100,
+       4700,
+       4300,
+       4100,
+       3800,
+       3513
+      ],
+      "mau": "do"
+     },
+     "animation": {
+      "kind": "ve-bieu-do"
+     }
+    }
+   ],
+   "transition": "den",
+   "camera": "day-vao",
+   "focus": "man",
+   "title_card": "Thứ Năm, 20/11/2026"
+  },
+  {
+   "id": "d094a",
+   "line": 94,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "chi",
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "man",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "params": {
+      "diem": [
+       5595,
+       5100,
+       4700,
+       4300,
+       4100,
+       3800,
+       3513
+      ],
+      "mau": "do"
+     }
+    },
+    {
+     "id": "thuoc",
+     "type": "thuoc-day",
+     "pos": {
+      "x": 0.35,
+      "y": 0.45
+     },
+     "text": "−37%",
+     "animation": {
+      "kind": "mo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d095a",
+   "line": 95,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.45,
+      "y": 0.6
+     },
+     "scale": 1.8,
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "rung"
+  },
+  {
+   "id": "d096a",
+   "line": 96,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "kh1",
+     "role": "dam-dong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lich",
+     "type": "lich",
+     "pos": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "text": "ĐẾM NGÀY…",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "lich"
+  },
+  {
+   "id": "d097a",
+   "line": 97,
+   "set": "san-giao-dich",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "b9",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.45,
+      "y": 0.5
+     },
+     "scale": 0.6,
+     "text": "T9",
+     "animation": {
+      "kind": "phong",
+      "from": 1,
+      "to": 0.2,
+      "start": 0.0,
+      "end": 0.35
+     }
+    },
+    {
+     "id": "b10",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "scale": 0.6,
+     "text": "T10",
+     "animation": {
+      "kind": "phong",
+      "from": 1,
+      "to": 0.2,
+      "start": 0.3,
+      "end": 0.65
+     }
+    },
+    {
+     "id": "b11",
+     "type": "bong-bay",
+     "pos": {
+      "x": 0.75,
+      "y": 0.5
+     },
+     "scale": 0.6,
+     "text": "T11",
+     "animation": {
+      "kind": "phong",
+      "from": 1,
+      "to": 0.2,
+      "start": 0.6,
+      "end": 0.95
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.18
+     },
+     "text": "3 THÁNG GIẢM LIÊN TIẾP"
+    }
+   ]
+  },
+  {
+   "id": "d098a",
+   "line": 98,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.1,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "khoanh-tay"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.0,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.15,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "cam-kinh-lup"
+    },
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.75,
+      "y": 0.86
+     },
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "params": {
+      "kim": 0.85
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d099a",
+   "line": 99,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.55,
+      "y": 0.55
+     },
+     "params": {
+      "kim": 0.85
+     }
+    },
+    {
+     "id": "cuoc",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.75,
+      "y": 0.25
+     },
+     "params": {
+      "dinh_dang": "{n}%: TĂNG TIẾP THÁNG 12"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 50,
+      "to": 92
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "cuoc"
+  },
+  {
+   "id": "d100a",
+   "line": 100,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "params": {
+      "kim": 0.85
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.82
+     },
+     "scale": 0.7,
+     "params": {
+      "trang_thai": "ngu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d101a",
+   "line": 101,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "nga",
+     "type": "nga-ba",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "scale": 1.3,
+     "params": {
+      "trai": "FED VẶN TIẾP",
+      "phai": "FED DỪNG TAY"
+     },
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d102a",
+   "line": 102,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay",
+     "muscle": 1.0
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.35,
+      "y": 0.82
+     },
+     "scale": 0.8
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.25
+     },
+     "text": "NGẢ 1: VÀNG CÒN BỊ ĐÈ"
+    }
+   ],
+   "camera": "lia-trai"
+  },
+  {
+   "id": "d103a",
+   "line": 103,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "fed",
+     "role": "ong-fed",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "animation": {
+      "kind": "quay-kim",
+      "from": 0.85,
+      "to": 0.6
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "animation": {
+      "kind": "phong",
+      "from": 0.6,
+      "to": 1.0
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.15
+     },
+     "text": "NGẢ 2: VÀNG CÓ CỬA HỒI"
+    }
+   ],
+   "camera": "lia-phai"
+  },
+  {
+   "id": "d104a",
+   "line": 104,
+   "set": "phong-fed",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "nga",
+     "type": "nga-ba",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "params": {
+      "trai": "?",
+      "phai": "?"
+     }
+    },
+    {
+     "id": "mu",
+     "type": "suong-mu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "animation": {
+      "kind": "mo"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d105a",
+   "line": 105,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.0,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "moi"
+    },
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.0,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.18,
+      "y": 0.86
+     },
+     "action": "di"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "text": "SJC 136 TRIỆU/LƯỢNG"
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d106a",
+   "line": 106,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "scale": 1.2,
+     "params": {
+      "dinh_dang": "SJC {n} TRIỆU/LƯỢNG"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 190,
+      "to": 136
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "gia"
+  },
+  {
+   "id": "d107a",
+   "line": 107,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "om-mat",
+     "action": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.2
+     },
+     "text": "−59 TRIỆU/LƯỢNG",
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "rung"
+  },
+  {
+   "id": "d108a",
+   "line": 108,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tram1",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "animation": {
+      "kind": "xep"
+     }
+    },
+    {
+     "id": "tram2",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "animation": {
+      "kind": "xep",
+      "start": 0.3
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d109a",
+   "line": 109,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tram1",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "text": "CHÊNH VỚI THẾ GIỚI",
+     "animation": {
+      "kind": "dong"
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.2
+     },
+     "text": "+18–21 TRIỆU/LƯỢNG",
+     "animation": {
+      "kind": "xep",
+      "start": 0.4
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "tram1"
+  },
+  {
+   "id": "d110a",
+   "line": 110,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tram2",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.72,
+      "y": 0.7
+     },
+     "text": "CHÊNH MUA–BÁN",
+     "animation": {
+      "kind": "dong"
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.72,
+      "y": 0.2
+     },
+     "text": "CHÊNH MUA–BÁN 4,5 TRIỆU",
+     "animation": {
+      "kind": "xep",
+      "start": 0.4
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "tram2"
+  },
+  {
+   "id": "d111a",
+   "line": 111,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tram1",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.55,
+      "y": 0.7
+     },
+     "text": "CHÊNH VỚI THẾ GIỚI"
+    },
+    {
+     "id": "tien",
+     "type": "to-giay",
+     "pos": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "to": {
+      "x": 0.68,
+      "y": 0.6
+     },
+     "text": "₫ −4,5 TRIỆU",
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d112a",
+   "line": 112,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.0,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "xe",
+     "type": "xe-may",
+     "pos": {
+      "x": 0.0,
+      "y": 0.78
+     },
+     "to": {
+      "x": 0.38,
+      "y": 0.78
+     },
+     "animation": {
+      "kind": "truot"
+     }
+    }
+   ],
+   "transition": "quet"
+  },
+  {
+   "id": "d113a",
+   "line": 113,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "to": {
+      "x": 1.0,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "cam-kinh-lup"
+    }
+   ],
+   "props": [],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d114a",
+   "line": 114,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "to": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "action": "di",
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [],
+   "camera": "lia-phai"
+  },
+  {
+   "id": "d115a",
+   "line": 115,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.45,
+      "y": 0.86
+     },
+     "pose": "om-mat"
+    }
+   ],
+   "props": [],
+   "camera": "can",
+   "focus": "c"
+  },
+  {
+   "id": "d116a",
+   "line": 116,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.35,
+      "y": 0.35
+     },
+     "text": "SJC"
+    },
+    {
+     "id": "tg",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.75,
+      "y": 0.3
+     },
+     "scale": 0.7,
+     "params": {
+      "diem": [
+       5595,
+       5100,
+       4700,
+       4300,
+       4100,
+       3800,
+       3513
+      ],
+      "mau": "do",
+      "nhan": "THẾ GIỚI"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d117a",
+   "line": 117,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tg",
+     "type": "bang-dien-tu",
+     "pos": {
+      "x": 0.75,
+      "y": 0.3
+     },
+     "scale": 0.7,
+     "params": {
+      "diem": [
+       3700,
+       3600,
+       3513
+      ],
+      "mau": "do"
+     },
+     "animation": {
+      "kind": "ve-bieu-do",
+      "end": 0.5
+     }
+    },
+    {
+     "id": "gia",
+     "type": "bang-led",
+     "pos": {
+      "x": 0.3,
+      "y": 0.35
+     },
+     "params": {
+      "dinh_dang": "SJC {n}"
+     },
+     "animation": {
+      "kind": "dem-so",
+      "from": 140,
+      "to": 136,
+      "start": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "d118a",
+   "line": 118,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "tram1",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.6,
+      "y": 0.7
+     }
+    },
+    {
+     "id": "tram2",
+     "type": "tram-thu-phi",
+     "pos": {
+      "x": 0.82,
+      "y": 0.7
+     }
+    },
+    {
+     "id": "kl",
+     "type": "kinh-lup",
+     "pos": {
+      "x": 0.42,
+      "y": 0.5
+     },
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "q"
+  },
+  {
+   "id": "d119a",
+   "line": 119,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "anh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.45
+     },
+     "text": "ẢNH: HÀNG NGƯỜI THÁNG 1",
+     "animation": {
+      "kind": "dong"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d120a",
+   "line": 120,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": "giua",
+     "pose": "moi"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.2,
+      "y": 0.3
+     },
+     "scale": 0.6,
+     "params": {
+      "nhan": "NỖI SỢ"
+     }
+    },
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.8,
+      "y": 0.45
+     },
+     "scale": 0.6,
+     "params": {
+      "kim": 0.5
+     }
+    },
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "scale": 0.5,
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "VÀNG"
+      ]
+     }
+    }
+   ],
+   "transition": "mo",
+   "camera": "keo-ra"
+  },
+  {
+   "id": "d121a",
+   "line": 121,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    }
+   ],
+   "props": [
+    {
+     "id": "may",
+     "type": "dam-may",
+     "pos": {
+      "x": 0.45,
+      "y": 0.25
+     },
+     "scale": 0.8,
+     "params": {
+      "nhan": "NỖI SỢ"
+     }
+    },
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.8,
+      "y": 0.45
+     },
+     "scale": 0.6,
+     "animation": {
+      "kind": "quay-kim",
+      "from": 0.6,
+      "to": 0.2
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.65
+     },
+     "animation": {
+      "kind": "phong",
+      "from": 0.6,
+      "to": 1.2
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.12
+     },
+     "text": "1. SỢ + LÃI THẤP → VÀNG TĂNG"
+    }
+   ]
+  },
+  {
+   "id": "d122a",
+   "line": 122,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "chi"
+    },
+    {
+     "id": "dola",
+     "role": "ong-do-la",
+     "pos": {
+      "x": 0.85,
+      "y": 0.86
+     },
+     "pose": "gio-tay",
+     "muscle": 1.0,
+     "facing": "trai"
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "van-dong-ho",
+     "pos": {
+      "x": 0.4,
+      "y": 0.45
+     },
+     "scale": 0.6,
+     "animation": {
+      "kind": "quay-kim",
+      "from": 0.2,
+      "to": 0.85
+     }
+    },
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.62,
+      "y": 0.65
+     },
+     "animation": {
+      "kind": "phong",
+      "from": 1.2,
+      "to": 0.6
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.12
+     },
+     "text": "2. LÃI CAO → VÀNG GIẢM"
+    }
+   ]
+  },
+  {
+   "id": "d123a",
+   "line": 123,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.35,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "vang",
+     "type": "thoi-vang",
+     "pos": {
+      "x": 0.6,
+      "y": 0.65
+     },
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "trung",
+   "focus": "c"
+  },
+  {
+   "id": "d124a",
+   "line": 124,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "khoanh-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "dom",
+     "type": "domino",
+     "pos": {
+      "x": 0.45,
+      "y": 0.7
+     },
+     "params": {
+      "nhan": [
+       "DẦU",
+       "XĂNG",
+       "GIÁ CẢ",
+       "FED",
+       "ĐÔ LA",
+       "VÀNG"
+      ]
+     },
+     "animation": {
+      "kind": "do",
+      "from": 0,
+      "to": 1
+     }
+    },
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.5,
+      "y": 0.12
+     },
+     "text": "3. CHIẾN TRANH ≠ VÀNG TĂNG",
+     "animation": {
+      "kind": "xep",
+      "start": 0.6
+     }
+    }
+   ],
+   "camera": "lia-phai"
+  },
+  {
+   "id": "d125a",
+   "line": 125,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "bh",
+     "type": "bien-hieu",
+     "pos": {
+      "x": 0.6,
+      "y": 0.4
+     },
+     "scale": 1.3,
+     "text": "KHÔNG PHẢI LỜI KHUYÊN ĐẦU TƯ",
+     "params": {
+      "mau": "#FFF3C4"
+     },
+     "animation": {
+      "kind": "xep"
+     }
+    }
+   ],
+   "camera": "day-vao",
+   "focus": "bh"
+  },
+  {
+   "id": "d126a",
+   "line": 126,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "gio-tay"
+    }
+   ],
+   "props": [
+    {
+     "id": "br",
+     "type": "bang-ron",
+     "pos": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "scale": 1.2,
+     "text": "ĐĂNG KÝ KÊNH",
+     "params": {
+      "mau": "#E0483E"
+     },
+     "animation": {
+      "kind": "mo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d127a",
+   "line": 127,
+   "set": "tiem-vang",
+   "actors": [
+    {
+     "id": "c",
+     "role": "cuong",
+     "pos": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "vo-tay"
+    },
+    {
+     "id": "q",
+     "role": "quan",
+     "pos": {
+      "x": 0.08,
+      "y": 0.86
+     },
+     "pose": "nhun-vai"
+    }
+   ],
+   "props": [
+    {
+     "id": "vong",
+     "type": "vong",
+     "pos": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "scale": 1.3,
+     "animation": {
+      "kind": "rung"
+     }
+    }
+   ],
+   "camera": "keo-ra"
+  }
+ ],
+ "thieu_tai_nguyen": [
+  {
+   "loai": "dao-cu",
+   "ten": "dien-thoai",
+   "mo_ta": "điện thoại trong tay khi chụp ảnh tự sướng",
+   "dong": 5
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "thoi-bac",
+   "mo_ta": "thỏi bạc nứt đôi (đang tạm dùng thoi-vang có nhãn BẠC)",
+   "dong": 17
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "to-giay-co-bap",
+   "mo_ta": "tờ giấy đề cử mọc hai cánh tay cơ bắp, khoanh tay",
+   "dong": 19
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "cot-chong",
+   "mo_ta": "cái cột chữ LO ÂU đỡ thỏi vàng, bị rút ra",
+   "dong": 22
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "bang-den",
+   "mo_ta": "tấm bảng đen bốn ô trống",
+   "dong": 33
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "cai-o",
+   "mo_ta": "cái ô Quân giơ lên che",
+   "dong": 35
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "qua-ta",
+   "mo_ta": "quả tạ cho Ông Đô La (nhỏ khi yếu, khổng lồ khi mạnh)",
+   "dong": 37
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "cuon-sach",
+   "mo_ta": "cuốn sách dày, trang vẽ mũi tên vàng đi lên",
+   "dong": 52
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "tien-chay",
+   "mo_ta": "tờ tiền mọc chân chạy (đang tạm dùng to-giay trượt)",
+   "dong": 70
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "day-keo-co",
+   "mo_ta": "sợi dây kéo co nối đám mây, thỏi vàng và Ông Đô La",
+   "dong": 73
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "xe-tai",
+   "mo_ta": "xe tải thùng in chữ QUỸ ETF (đang tạm dùng xe-nang)",
+   "dong": 84
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "o-khoa",
+   "mo_ta": "ổ khoá to treo cửa thép",
+   "dong": 87
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "tu-trang-suc",
+   "mo_ta": "tủ kính trang sức phủ bụi, mạng nhện",
+   "dong": 90
+  },
+  {
+   "loai": "dao-cu",
+   "ten": "chia-khoa",
+   "mo_ta": "chìa khoá xe máy Cường lắc lắc",
+   "dong": 115
+  }
+ ]
+}

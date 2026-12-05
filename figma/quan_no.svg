@@ -1,0 +1,9 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+<!-- Nơ bướm của Quân dấm, toạ độ khung "Dáng chuẩn" 400x600, đồng bộ lớp "Nơ" trong Figma (component 1:2).
+     Cổ đã rút ngắn: lớp Đầu, Mặt và Nơ cùng dịch xuống 24px (đầu tròn cy 140 -> 164, đáy đầu y 234). Vai giữ y 272. -->
+<g transform="translate(0 24)">
+<path d="M196 222 L169 209 Q162 222 169 235 Z" fill="#E8A33D" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M204 222 L231 209 Q238 222 231 235 Z" fill="#E8A33D" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="193.5" y="214.5" width="13" height="15" rx="3.5" fill="#E8A33D" stroke="#1A1A1A" stroke-width="3.5"/>
+</g>
+</svg>

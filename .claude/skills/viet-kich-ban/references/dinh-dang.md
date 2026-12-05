@@ -19,6 +19,7 @@ C(nghi ngờ): <lời Cường, kèm biểu cảm>
   > chữ: <chữ nằm trong cảnh: biển hiệu, bảng LED, nhãn>
   > máy: cận
   > nguồn: F3, C1
+  > phụ đề: <dạng viết của lời thoại, khi lời có số hoặc phiên âm>
 ```
 
 ### Phần đầu: dàn diễn viên và bối cảnh
@@ -43,6 +44,7 @@ C(nghi ngờ): <lời Cường, kèm biểu cảm>
 | `chữ` | khi cần | Chữ nằm trong cảnh, ngắn (tối đa khoảng 6 từ), được dùng số và ký hiệu |
 | `máy` | khi cần | `toàn`, `trung`, `cận`, `đẩy vào`, `kéo ra`, `lia trái`, `lia phải`, `rung` |
 | `nguồn` | dòng có số liệu hoặc nhận định dữ kiện | mã `F..` (dữ kiện) và `C..` (phép tính) trong `nghien_cuu.md` |
+| `phụ đề` | khi lời thoại có số, phiên âm hay thẻ âm thanh | Câu hiện làm phụ đề, **dạng viết**: số và ký hiệu (`9,5%`, `16/9`, `5.600 USD`), tên gốc (`Fed`, `Kevin Warsh`, `SJC`), bỏ thẻ `[cười]`. Nội dung phải trùng ý từng chữ với lời đọc. Không ghi thì phụ đề lấy chính lời thoại. |
 
 - Dòng trống được phép. Ghi chú cho người làm dùng `<!-- ... -->` trên một dòng riêng.
 
@@ -98,7 +100,7 @@ Q(nghiêm túc): Trên sàn Luân Đôn, giá rô-bút-ta vượt năm nghìn đ
  "sets": [{"id": "quan-ca-phe", "name": "...", "desc": "..."}],
  "lines": [
   {"i": 1, "scene": "Mở đầu", "title_card": null, "set": "quan-ca-phe", "speaker": "quan",
-   "expression": "dẫn chuyện", "text": "...", "visual": "...", "onscreen": "...",
+   "expression": "dẫn chuyện", "text": "...", "sub": null, "visual": "...", "onscreen": "...",
    "camera": null, "sources": []}
  ]}
 ```

@@ -19,7 +19,10 @@ EXPRESSIONS = {
     "C": ["cười khẩy", "cười lớn", "nghi ngờ", "bực bội"],
 }
 TAGS = {"[cười]", "[thở dài]"}
-ATTACH_KEYS = {"hình": "visual", "chữ": "onscreen", "nguồn": "sources", "cảnh": "set", "máy": "camera"}
+ATTACH_KEYS = {"hình": "visual", "chữ": "onscreen", "nguồn": "sources", "cảnh": "set", "máy": "camera",
+               "phụ đề": "sub"}
+# Từ cho thấy lời thoại đang viết theo cách đọc (số, tên riêng phiên âm): nên có "> phụ đề:" dạng viết.
+RE_SPOKEN = re.compile(r"phẩy|phần trăm|nghìn|trăm|triệu|Phét|\b\w+-\w+\b|\[[^\]]*\]")
 CAMERAS = {"toàn", "trung", "cận", "đẩy vào", "kéo ra", "lia trái", "lia phải", "rung"}
 SYLLABLES_PER_MIN = 200
 GAP_SEC = 0.35
@@ -122,7 +125,7 @@ def parse(path: Path):
                 warnings.append(f"dòng {no} ({who}): {w}")
             lines.append({"i": len(lines) + 1, "scene": chapter, "title_card": card if chapter_first else None,
                           "set": cur_set, "speaker": SPEAKERS[who], "expression": last_expr[who],
-                          "text": text, "visual": None, "onscreen": None, "camera": None, "sources": [],
+                          "text": text, "sub": None, "visual": None, "onscreen": None, "camera": None, "sources": [],
                           "_no": no, "_who": who, "_first": chapter_first})
             chapter_first = False
             continue
@@ -174,6 +177,8 @@ def parse(path: Path):
         if ln["visual"] and ln["visual"] == prev_visual:
             warnings.append(f"dòng {ln['_no']}: khung hình trùng dòng trước")
         prev_visual = ln["visual"]
+        if not ln["sub"] and RE_SPOKEN.search(ln["text"]):
+            warnings.append(f"dòng {ln['_no']}: lời viết theo cách đọc (số, phiên âm, thẻ), nên thêm '> phụ đề:' dạng viết")
         if ln["_who"] == run_who:
             run_len += 1
         else:
