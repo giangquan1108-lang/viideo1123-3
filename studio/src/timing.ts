@@ -6,6 +6,7 @@ export { FPS };
 
 export const TimelineSchema = z.object({
   duration: z.number().finite().positive().optional(),
+  audio: z.string().trim().min(1).optional(),
   lines: z.array(z.object({
     i: z.number().int().positive(),
     start: z.number().finite().min(0),

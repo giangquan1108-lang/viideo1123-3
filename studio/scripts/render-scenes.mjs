@@ -7,7 +7,7 @@ import { TimelineSchema, shotTimes } from "../src/timing.ts";
 
 import { musicChanges, soundCues } from "#scenes/audio-cues";
 import { generateAudio } from "./papercut-audio.mjs";
-import { mixAudio, muxAudio } from "./mix-audio.mjs";
+import { loadVoice, mixAudio, muxAudio } from "./mix-audio.mjs";
 
 const require = createRequire(import.meta.url);
 function readJson(path) {
@@ -48,8 +48,9 @@ async function main() {
     args.splice(musicAt, separate ? 2 : 1);
   }
   const options = args.filter((arg) => !arg.startsWith("--timeline="));
-  if (options.some((arg) => !/^--(?:frames|concurrency|browser-executable|log)=.+$/.test(arg))) {
-    throw new Error("Tùy chọn được hỗ trợ: --nhac (một file), --timeline=, --frames=, --concurrency=, --browser-executable=, --log=.");
+  const softwareGl = options.includes("--gl=swangle");
+  if (options.some((arg) => arg !== "--gl=swangle" && !/^--(?:frames|concurrency|browser-executable|log)=.+$/.test(arg))) {
+    throw new Error("Tùy chọn được hỗ trợ: --nhac (một file), --timeline=, --frames=, --concurrency=, --browser-executable=, --log=, --gl=swangle.");
   }
 
   const { errors, warnings, kichBan, scenes } = checkScenes(readJson(scriptPath), readJson(scenePath), { strict: false });
@@ -59,7 +60,9 @@ async function main() {
     const ids = scenes.shots.filter((shot) => shot.line === asset.dong).map((shot) => shot.id);
     console.warn(`Tài nguyên tạm ở ${ids.join(", ")}: ${asset.ten}`);
   }
-  const timeline = timelinePaths.length ? TimelineSchema.parse(readJson(timelinePaths[0].slice("--timeline=".length))) : undefined;
+  const timelinePath = timelinePaths[0]?.slice("--timeline=".length);
+  if (timelinePaths.length && !timelinePath) throw new Error("--timeline= cần đường dẫn tới timeline.json.");
+  const timeline = timelinePath ? TimelineSchema.parse(readJson(timelinePath)) : undefined;
   const { total, lines, shots } = shotTimes(kichBan, scenes, timeline);
   const { first, last } = frameInterval(options, total);
   const cues = soundCues(shots, kichBan);
@@ -73,12 +76,16 @@ async function main() {
     const props = join(temp, "props.json");
     const video = join(temp, "video.mp4");
     const final = join(temp, "final.mp4");
+    const voice = timeline?.audio ? loadVoice(timelinePath, timeline, temp) : undefined;
     const sources = await generateAudio(join(temp, "am-thanh"), {
       kinds: [...new Set(cues.map(({ kind }) => kind))],
       synthesizeMusic: !musicFile,
       browserExecutable: options.find((option) => option.startsWith("--browser-executable="))?.slice("--browser-executable=".length),
+      softwareGl,
     });
-    const { audio, musicLevels } = mixAudio({ temp, first, last, total, cues, changes, musicFile, ...sources });
+    const { audio, musicLevels, speechLevels } = mixAudio({
+      temp, first, last, total, cues, changes, musicFile, voice, ...sources,
+    });
     writeFileSync(props, JSON.stringify({ kichBan, scenes, timeline }));
     const cli = join(dirname(require.resolve("@remotion/cli/package.json")), "remotion-cli.js");
     const result = spawnSync(process.execPath, [
@@ -93,6 +100,7 @@ async function main() {
     writeFileSync(output.replace(/\.mp4$/i, ".cues.json"), JSON.stringify({
       fps: scenes.fps, first, last, scope: "full-timeline", cues, counts,
       music: musicFile ? { file: musicFile, ...musicLevels } : changes,
+      speech: speechLevels,
     }, null, 2) + "\n");
     console.log(`Tổng thời gian (tạo/trộn âm thanh, render và mux): ${((performance.now() - started) / 1000).toFixed(2)} giây.`);
   } finally {

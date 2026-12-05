@@ -58,19 +58,22 @@ Hỏi người dùng muốn dùng bài nào. Bài nhạc là file trong `assets/
 
 ## Bước 4: Render
 
+Tạo giọng đọc từ thư mục video bằng `pipeline/tao_giong.py` với Python trong `.venv`. VieNeu chạy cục bộ, mặc định dùng mẫu Quân và preset Adam bựa cho Cường. Nghe lại các dòng được cảnh báo và dùng `--redo <i>` để tạo lại dòng cần sửa. Xem [lệnh và tùy chọn tạo giọng](references/cong-cu.md).
+
 Chạy nền từ `studio/` (8 phút video mất khoảng 6–7 phút):
 
 ```powershell
-npm run render:scenes -- ../kich_ban/<id>/kich_ban.json ../kich_ban/<id>/scenes.json ../kich_ban/<id>/xuat/video.mp4 --nhac "../assets/nhac/<file>"
+npm run render:scenes -- ../kich_ban/<id>/kich_ban.json ../kich_ban/<id>/scenes.json ../kich_ban/<id>/xuat/video.mp4 "--timeline=../kich_ban/<id>/timeline.json" --nhac "../assets/nhac/<file>"
 ```
 
-Tuỳ chọn: `--timeline=<timeline.json>` khi đã có giọng đọc, `--frames=<a>-<b>` để render thử một đoạn, `--concurrency=<n>`. Nhạc tự lặp có fade chéo và nằm thấp hơn hiệu ứng 20 dB.
+Dùng `--frames=<a>-<b>` và `--concurrency=3` để render thử một đoạn. Thêm `--gl=swangle` để dùng đồ họa phần mềm. Nhạc file tự lặp có fade chéo. Khi có giọng, mixer lấy RMS giọng làm mốc cho nhạc và hiệu ứng. Video không có giọng giữ mức nhạc file thấp hơn hiệu ứng 26 dB.
 
 ## Bước 5: Kiểm tra và cổng duyệt 3
 
 Claude tự kiểm trước khi gửi:
 - `ffprobe`: 1280×720, 30 fps, có luồng AAC 48 kHz stereo, thời lượng khớp ước tính.
 - Âm lượng `ffmpeg -af ebur128`: −14 LUFS ±1, true peak ≤ −1 dBTP.
+- Bản có giọng và nhạc file cần đạt `speech.voiceOverMusicDb` ≥ 18 trong `<out>.cues.json`. Nghe lại phát âm, mức giọng và hiệu ứng.
 - Trích 4–6 khung ở các mốc khác nhau để soát phụ đề, chữ trong cảnh, đạo cụ lơ lửng.
 
 **Cổng duyệt 3:** đưa người dùng đường dẫn `kich_ban/<id>/xuat/video.mp4` (file trên 30 MB chỉ mở được trong app desktop). Sửa theo góp ý ở đúng nơi sinh ra lỗi (kịch bản → Bước 1, hình → `scenes.json`, nhạc → Bước 3) rồi render lại.
@@ -83,7 +86,7 @@ Cập nhật `mo_ta.md`: tiêu đề, mô tả, mốc chương (lấy theo thờ
 
 | Thiếu | Hiện làm thế nào | Giai đoạn roadmap |
 |---|---|---|
-| Giọng đọc TTS, nhép môi theo giọng, `timeline.json` thật | Video chỉ có nhạc, hiệu ứng, phụ đề; thời gian ước lượng từ lời thoại | PHASE-002b (cần thu Bộ B hoặc chấp nhận giọng tạm) |
+| Nhép môi theo giọng và mốc từng từ | Phụ đề và hiệu ứng bám mốc từng dòng trong timeline | PHASE-002b (phần sau) |
 | Tự sinh `scenes.json` từ `> hình:` | Claude viết tay ở Bước 2 | PHASE-003 |
 | Xuất 1440p, file phụ đề `.srt`, thumbnail, kiểm tra cuối tự động | 720p, phụ đề in trên hình, kiểm tra tay ở Bước 5 | PHASE-003 |
 | Tài nguyên vẽ từ Figma | Thư viện vẽ bằng code | PHASE-004 |

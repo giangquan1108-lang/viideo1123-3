@@ -15,9 +15,12 @@ Mỗi ngưỡng ghi rõ cách kiểm **hiện tại**. Dòng đánh dấu *(dự
 |---|---|
 | Mix cuối −14 LUFS tích hợp (±1), true peak ≤ −1 dBTP | `ffmpeg -i video.mp4 -af ebur128=peak=true -f null -` ở bước 5 |
 | AAC 48 kHz stereo | `ffprobe` ở bước 5 |
-| Nhạc thấp hơn hiệu ứng khoảng 20 dB; hiệu ứng không chồng quá 3 cue trong 300 ms | do `render:scenes` bảo đảm; nghe thử ở cổng duyệt 3 |
+| Video không có giọng giữ nhạc file thấp hơn hiệu ứng 26 dB RMS trên cửa sổ có cue | `music` trong `<out>.cues.json` |
+| Hiệu ứng tối đa 3 cue trong 300 ms | `<out>.cues.json` và nghe thử ở cổng duyệt 3 |
 | Hiệu ứng hợp nghĩa, không lặp một tiếng tới mức gây mệt (xem số cue theo loại trong `<out>.cues.json`) | soát `cues.json` + nghe thử |
-| *(dự kiến)* Giọng: không cắt chữ, khoảng lặng đầu/cuối dòng ≤ 0,15 s, nghỉ 0,35 s giữa dòng; nhạc hạ dưới giọng khi có người nói | công cụ giọng PHASE-002b |
+| Giọng: lời nguyên vẹn, khoảng lặng đầu/cuối WAV dòng ≤ 0,15 s, chèn nghỉ 0,35 s giữa các WAV, 3 s ở đầu và cuối bản ghép | nghe lại dòng cảnh báo về âm thanh rỗng, dài bất thường hoặc clipping |
+| Khi có giọng, nhạc thấp hơn RMS giọng 22–27 dB ở phần có lời và 16–20 dB ở phần không lời. Chuyển mức êm qua khoảng nghỉ 0,35 s | So `speech.music` với `speech.voiceRmsDbfs` trong `<out>.cues.json` và nghe thử |
+| Hiệu ứng trong cửa sổ có cue và không lời thấp hơn RMS giọng 6–11 dB. Trong phần có lời, duck hiệu ứng tối đa 5 dB và giữ nghe rõ lời | `speech.effects` trong `<out>.cues.json` và nghe thử |
 
 ## Hình
 | Ngưỡng | Kiểm bằng |

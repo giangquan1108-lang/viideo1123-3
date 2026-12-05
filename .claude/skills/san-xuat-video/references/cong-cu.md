@@ -11,7 +11,8 @@ Python dùng `.venv` (3.11, tạo bằng uv) ở gốc dự án. Lệnh `npm` ch
 | Dàn cảnh | Claude viết `scenes.json` theo `dung-canh.md` | tay; tự sinh ở PHASE-003 |
 | Kiểm `scenes.json` | `npm run check:scenes -- <kich_ban.json> <scenes.json>` | khuôn zod, đối chiếu dòng, điểm tựa đạo cụ |
 | Still để chấm QA | `node scripts/qa-stills.mjs <kich_ban.json> <scenes.json> <thư mục> <shot-id>...` | 4 mốc mỗi shot + `frames.json` |
-| Dựng và xuất | `npm run render:scenes -- <kich_ban.json> <scenes.json> <out.mp4> [--nhac <file>] [--timeline=<file>] [--frames=a-b] [--concurrency=n]` | Remotion 4.0.548, React 19.1, TypeScript strict; 720p30 H.264 + AAC; ghi thêm `<out>.cues.json` |
+| Giọng đọc | `pipeline/tao_giong.py` với VieNeu-TTS v3 Turbo (`vieneu` 3.8.5) | chạy từ cache model cục bộ |
+| Dựng và xuất | `npm run render:scenes -- <kich_ban.json> <scenes.json> <out.mp4> [--nhac <file>] [--timeline=<file>] [--frames=a-b] [--concurrency=n] [--gl=swangle]` | Remotion 4.0.548, React 19.1, TypeScript strict. 720p30 H.264 + AAC. Ghi RMS giọng, nhạc và hiệu ứng vào `<out>.cues.json` khi có giọng. |
 | Hiệu ứng âm thanh và nền nhạc mặc định | `studio/audio-lib/` (79 hiệu ứng, nền nhạc; từ papercut-explainer, MIT) | render offline bằng Chrome của Remotion |
 | Icon | Tabler (MIT), tập con trong `studio/third_party/tabler/` | |
 | Nhạc file | người dùng đặt trong `assets/nhac/` | không vào git; người dùng tự đảm bảo giấy phép |
@@ -19,11 +20,20 @@ Python dùng `.venv` (3.11, tạo bằng uv) ở gốc dự án. Lệnh `npm` ch
 | Kiểm code studio | `npx tsc -p .`, `npx vitest run` | |
 | Thiết kế nhân vật | Figma, file key `z0NizJT1tRSONfeLUCmVmD` (component Quân `1:2`, Cường `1:31`) | sửa qua trình duyệt tích hợp khi Figma MCP hết lượt; thiết kế trong code ở `studio/src/nhan-vat.tsx` phải khớp |
 
+## Tạo giọng đọc
+
+Chạy từ gốc dự án. Khi dùng worktree, dùng Python và mẫu giọng từ repo nguồn nếu worktree thiếu các file cục bộ đó.
+
+```powershell
+& ./.venv/Scripts/python.exe pipeline/tao_giong.py "kich_ban/<id>"
+```
+
+Mặc định, `quan` clone zero-shot từ `giong/quan/quan_mau_1.wav` và `cuong` dùng preset `Adam bựa`. Mỗi vai có tùy chọn `--<vai>-ref <wav>` hoặc `--<vai>-preset <tên>`, với `<vai>` là `quan` hoặc `cuong`. Tool gửi nguyên `text` cùng các thẻ biểu cảm vào model. WAV và cache nằm trong `am_thanh/`. Dùng `--redo <i>` (lặp được) để bỏ cache cho dòng chỉ định. Dùng `--limit <n>` với `--output-dir <thư mục thử>` để kiểm tra vài dòng đầu. Timeline thử chỉ khớp với bản sao kịch bản và cảnh gồm cùng các dòng.
+
 ## Dự kiến (chưa có, không tự làm tạm)
 
 | Việc | Công cụ dự kiến | Giai đoạn |
 |---|---|---|
-| Giọng đọc | VieNeu-TTS v3 Turbo (`vieneu` 3.8.5) + LoRA riêng (`finetune/train_voice.ps1`); torch 2.8.0+cu128, transformers 4.57.6 khoá phiên bản | PHASE-002b, cần thu Bộ B |
 | Nhép môi | Rhubarb Lip Sync 1.13 (`--recognizer phonetic`, `--extendedShapes GHX`) | PHASE-002b |
 | Mốc từng từ, cue theo từ | faster-whisper `large-v3`, `word_timestamps=True`, `language="vi"` | PHASE-002b |
 | Tự sinh `scenes.json`, 1440p, `.srt`, thumbnail, kiểm tra cuối tự động | `claude -p` + script xuất | PHASE-003 |
