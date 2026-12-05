@@ -12,7 +12,7 @@ const draw = (props: React.ComponentProps<typeof SetBackground>) =>
   renderToStaticMarkup(React.createElement("svg", null, React.createElement(SetBackground, props)));
 
 describe("bối cảnh", () => {
-  it("vẽ đủ tám hình phân biệt được và có đủ mốc chân", () => {
+  it("vẽ đủ mười ba hình phân biệt được và có đủ mốc chân", () => {
     expect(Object.keys(SET_REGISTRY)).toEqual([...SET_IDS]);
     const markup = SET_IDS.map((id) => {
       for (const mark of MARKS) expect(resolveStagePoint(id, mark)).toEqual(MARK_POINTS[mark]);
@@ -21,7 +21,7 @@ describe("bối cảnh", () => {
       expect(svg).toContain("<path");
       return svg.replace(/data-set="[^"]+"/, "");
     });
-    expect(new Set(markup).size).toBe(8);
+    expect(new Set(markup).size).toBe(13);
   });
 
   it("giữ tọa độ tự do và cho thay artwork độc lập với mốc", () => {

@@ -51,11 +51,18 @@ function StageView({ stage, previous, shot, timing, frame, local, width, x, scri
     <g transform={`translate(${view.x} ${view.y}) scale(${view.zoom})`}>
       <SetBackground id={stage.set} recipe={recipe} width={width} />
       {props.map((p) => <SceneProp key={p.prop.id} {...p} width={width} frame={frame} />)}
+      {actors.map((a) => {
+        const feet = samplePuppet(a);
+        return <ellipse key={a.actor.id} data-shadow={a.actor.id} cx={feet.x * width} cy={feet.y * HEIGHT + 4}
+          rx={58 * a.actor.scale} ry={11 * a.actor.scale} fill="#000" opacity="0.25" />;
+      })}
+      <g style={{ filter: "drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff)" }}>
       {actors.map((a) => <Puppet key={a.actor.id} {...a} width={width} sceneFrame={frame}
         castMember={script.cast.find((member) => member.id === a.actor.role)}
         wardrobe={lookup(scenes.cast_presets, a.actor.role)}
         speaking={speaking && line.speaker === a.actor.role}
         expression={line.speaker === a.actor.role ? line.expression : undefined} />)}
+      </g>
     </g>
     </g>
   </svg>;

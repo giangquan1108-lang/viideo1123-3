@@ -28,6 +28,7 @@ export type AnimationKind = (typeof ANIMATIONS)[number];
 /** Id bối cảnh dùng chung với registry của studio/src/sets. */
 export const SET_IDS = [
   "tiem-vang", "san-giao-dich", "kho-vang", "phong-fed", "eo-bien", "cay-xang", "ngan-hang", "vuon-ca-phe",
+  "cang-container", "tiem-ca-phe", "san-chung-khoan", "ban-do-the-gioi", "studio-dan-chuyen",
 ] as const;
 
 /** Loại đạo cụ và các khóa params dành cho registry của studio/src/props. */

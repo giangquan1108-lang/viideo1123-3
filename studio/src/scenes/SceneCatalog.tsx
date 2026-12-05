@@ -26,8 +26,8 @@ export function SceneCatalog() {
       <text x="20" y="174">Đạo cụ</text>
       <text x="20" y="572">Dáng nhân vật</text>
     </g>
-    {SET_IDS.map((id, index) => <Tile key={id} label={id} x={20 + index * 178} y={37} w={170} h={114}>
-      <SetBackground id={id} width={170} height={96} />
+    {SET_IDS.map((id, index) => <Tile key={id} label={id} x={20 + index * 1240 / SET_IDS.length} y={37} w={1240 / SET_IDS.length - 4} h={70}>
+      <SetBackground id={id} width={1240 / SET_IDS.length - 4} height={52} />
     </Tile>)}
     {types.map((type, index) => <Tile key={type} label={type} x={20 + index % 10 * 124}
       y={184 + Math.floor(index / 10) * 120} w={116} h={112}>
