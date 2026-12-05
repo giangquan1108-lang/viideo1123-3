@@ -69,6 +69,10 @@ Làm theo [references/dung-canh.md](references/dung-canh.md) để viết `scene
 
 Lệnh này soát khuôn dữ liệu, độ phủ thời gian, nhịp hình, tài nguyên có tồn tại không và mã nguồn của số liệu. Sửa tới khi không còn lỗi. Tài nguyên còn thiếu ghi vào `thieu_tai_nguyen` của `scenes.json`, không tự bịa.
 
+### Dựng chủ đề mới bằng thư viện chung
+
+Ánh xạ mỗi `@canh` sang một `set_presets` trong `scenes.json`, chọn khung, khối và đường đứng. Khai nhận diện cho mỗi `@vai` trong `cast_presets`. Dàn shot theo từng dòng, dùng đạo cụ tham số và `icon` từ [danh mục](references/dung-canh.md). Đặt điểm tựa hoặc tay cầm, ghi các nhãn đã dùng thay thế, rồi chạy `npm run check:scenes -- <kich_ban.json> <scenes.json>` và `npm run render:scenes -- <kich_ban.json> <scenes.json> out/video.mp4` từ `studio/`. Kiểm các shot mẫu theo [chuẩn chất lượng](references/chuan-chat-luong.md).
+
 ## Bước 5: Bản nháp, có cổng duyệt 2
 
 ```powershell

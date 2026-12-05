@@ -1,6 +1,12 @@
-# Tài nguyên phải vẽ trong Figma
+# Tài nguyên cho video
 
-Figma là nguồn gốc duy nhất. `ytubi tai-nguyen` xuất mọi node có tên đúng mẫu `<nhóm>/<loại>/<tên>` thành `assets/<nhóm>/<loại>/<tên>.svg`, rồi cập nhật `assets/index.json`. Node đặt tên sai mẫu sẽ bị bỏ qua và bị báo lại.
+Figma quản lý tài nguyên vẽ riêng. `ytubi tai-nguyen` xuất mọi node có tên đúng mẫu `<nhóm>/<loại>/<tên>` thành `assets/<nhóm>/<loại>/<tên>.svg`, rồi cập nhật `assets/index.json`. Node đặt tên sai mẫu sẽ bị bỏ qua và bị báo lại.
+
+## Thư viện SVG của studio
+
+Dựng bối cảnh bằng khung và khối khai trong `set_presets` hoặc `layout`. Đặt trang phục vai phụ qua `cast_presets`. Dùng [danh mục dựng cảnh](dung-canh.md) để chọn đạo cụ tham số, mốc đứng và điểm tựa. Bảy bối cảnh và năm vai vàng có preset dựng sẵn.
+
+Đạo cụ `icon` dùng chín hình Tabler outline gồm `bolt`, `clock`, `droplet`, `leaf`, `map-pin`, `package`, `sparkles`, `star`, `world`. Màu, nét và nền có thể đổi qua `params`. Các SVG và bản quyền MIT nằm cùng [thư viện](../../../../studio/third_party/tabler/README.md). Khi thay bằng icon hoặc nhãn, ghi tài nguyên gốc và phương án thay vào báo cáo dựng.
 
 ## Nhân vật (`quan/...`, `cuong/...`)
 
@@ -12,7 +18,7 @@ Mọi phần của một nhân vật dùng chung khung 400×600 và cùng gốc 
 | `mat` | `dan-chuyen`, `vui`, `ngac-nhien`, `nghiem-tuc` (Quân); `cuoi-khay`, `cuoi-lon`, `nghi-ngo`, `buc-boi` (Cường) | 4 mỗi người | **chỉ lông mày và mắt** (cả dấu ??? và dấu gân giận) |
 | `mieng-im` | cùng tên với `mat` | 4 mỗi người | miệng khi không nói của từng biểu cảm |
 | `mieng` | `A` `B` `C` `D` `E` `F` `G` `H` `X` | 9 mỗi người | hình miệng khi nói, theo bộ Rhubarb (bảng dưới) |
-| `phu-kien` | `ca-vat` (Quân); `khan`, `kinh-lup` (Cường) | | |
+| `phu-kien` | `no` (Quân); `khan`, `kinh-lup` (Cường) | | |
 | `chan-tay` | `thong-so.json` | 1 | không vẽ: ghi độ dày nét (6), toạ độ vai, hông, độ dài cánh tay, cẳng tay, đùi, cẳng chân để code dựng tay chân |
 
 Hình miệng theo Rhubarb:

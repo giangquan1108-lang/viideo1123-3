@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { loadFont } from "@remotion/google-fonts/BeVietnamPro";
 import { NhanVat, Who } from "./nhan-vat";
 import { FPS, GAP_SEC, KichBan, timeLines, Timed } from "./thoi-gian";
+import { subtitleCues } from "./scenes/subtitles";
 
 const { fontFamily } = loadFont("normal", { weights: ["400", "700", "800"], subsets: ["vietnamese", "latin"] });
 const K = "#1A1A1A";
@@ -44,6 +45,8 @@ export const Animatic: React.FC<KichBan> = (kb) => {
   const { timed } = timeLines(kb);
   const idx = timed.findIndex((l) => frame >= l.from && frame < l.from + l.dur);
   const line = idx >= 0 ? timed[idx] : null;
+  const subtitle = line && subtitleCues(line, { from: line.from, talkEnd: line.from + line.dur })
+    .find(({ from, to }) => from <= frame && frame < to);
   const inIntro = frame < (timed[0]?.from ?? 0);
   const inOutro = !line && !inIntro;
 
@@ -84,14 +87,16 @@ export const Animatic: React.FC<KichBan> = (kb) => {
         </div>
       )}
 
-      {line && (
+      {line && subtitle && (
         <div style={{ position: "absolute", left: 140, right: 140, bottom: 26, display: "flex", justifyContent: "center" }}>
           <div style={{
             background: "rgba(26,26,26,0.86)", color: "#fff", borderRadius: 14, padding: "10px 20px",
             fontSize: 24, lineHeight: 1.35, textAlign: "center", maxWidth: 1000,
           }}>
             <b style={{ color: line.speaker === "quan" ? "#F2C46B" : "#C7A8F0" }}>{line.speaker === "quan" ? "Quân" : "Cường"}: </b>
-            {line.text.replace(/\[(cười|thở dài)\]/g, "")}
+            {subtitle.rows.map((row, index) => (
+              <React.Fragment key={index}>{index > 0 && <br />}{row}</React.Fragment>
+            ))}
           </div>
         </div>
       )}

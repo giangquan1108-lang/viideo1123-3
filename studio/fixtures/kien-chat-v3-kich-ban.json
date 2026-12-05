@@ -1,0 +1,88 @@
+{
+  "title": "Mẫu nâng chất lượng",
+  "sets": [
+    {
+      "id": "kho-vang",
+      "name": "kho-vang",
+      "desc": "kho-vang"
+    },
+    {
+      "id": "ngan-hang",
+      "name": "ngan-hang",
+      "desc": "ngan-hang"
+    },
+    {
+      "id": "phong-fed",
+      "name": "phong-fed",
+      "desc": "phong-fed"
+    },
+    {
+      "id": "san-giao-dich",
+      "name": "san-giao-dich",
+      "desc": "san-giao-dich"
+    },
+    {
+      "id": "tiem-vang",
+      "name": "tiem-vang",
+      "desc": "tiem-vang"
+    }
+  ],
+  "lines": [
+    {
+      "i": 1,
+      "scene": "Mở đầu",
+      "speaker": "quan",
+      "expression": "dẫn chuyện",
+      "text": "SJC lại nhúc nhích, nhìn tờ giá này.",
+      "sub": "SJC lại nhúc nhích, nhìn tờ giá này."
+    },
+    {
+      "i": 2,
+      "scene": "Mở đầu",
+      "speaker": "cuong",
+      "expression": "cười khẩy",
+      "text": "Soi kỹ xem 9,5% từ đâu ra.",
+      "sub": "Soi kỹ xem 9,5% từ đâu ra."
+    },
+    {
+      "i": 3,
+      "scene": "Mở đầu",
+      "speaker": "cuong",
+      "expression": "nghiêm túc",
+      "text": "Sổ tiết kiệm có tiếng tiền vào.",
+      "sub": "Sổ tiết kiệm có tiếng tiền vào."
+    },
+    {
+      "i": 4,
+      "scene": "Giá sập",
+      "speaker": "cuong",
+      "expression": "ngạc nhiên",
+      "text": "Giá tụt nhanh, Fed chưa kịp nói.",
+      "sub": "Giá tụt nhanh, Fed chưa kịp nói."
+    },
+    {
+      "i": 5,
+      "scene": "Giá sập",
+      "speaker": "quan",
+      "expression": "nghiêm túc",
+      "text": "Domino đổ, bắt đầu từ 100 USD/thùng.",
+      "sub": "Domino đổ, bắt đầu từ 100 USD/thùng."
+    },
+    {
+      "i": 6,
+      "scene": "Giá sập",
+      "speaker": "cuong",
+      "expression": "bực bội",
+      "text": "Khoan đã, uống ngụm cà phê nào.",
+      "sub": "Khoan đã, uống ngụm cà phê nào."
+    },
+    {
+      "i": 7,
+      "scene": "Giá sập",
+      "speaker": "quan",
+      "expression": "dẫn chuyện",
+      "text": "Tin kiểm chứng trước khi tin lời đồn.",
+      "sub": "Tin kiểm chứng trước khi tin lời đồn."
+    }
+  ]
+}

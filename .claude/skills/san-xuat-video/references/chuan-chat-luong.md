@@ -38,3 +38,21 @@ Mỗi ngưỡng có cách kiểm tra. Ngưỡng nào có lệnh kiểm tự đ�
 ## Cổng duyệt của người dùng
 1. **Dàn ý:** đúng chủ đề, góc nhìn hay, đúng ranh giới nội dung.
 2. **Bản nháp:** xem contact sheet và nghe cả bài. Chỉ khi người dùng đồng ý mới xuất bản cuối.
+
+## Bảng chấm shot SceneVideo 720p
+
+Tham khảo stix, `references/qc-rubric.md`. Chấm từng shot bằng bốn mốc 0%, 33%, 67% và 100%. Khi hành động hoặc chuyển cảnh nằm giữa các mốc, xem thêm frame ở giữa nhịp đó hoặc đoạn MP4. Mỗi tiêu chí chấm ĐẠT hoặc TRƯỢT. Một shot đạt khi mọi tiêu chí áp dụng đều đạt.
+
+| Tiêu chí | ĐẠT | TRƯỢT |
+| --- | --- | --- |
+| Chuyển động | Chân trụ bám sàn, chân bước đổi pha, tay rảnh đánh đối chiều. Pose đổi mượt. Cảnh có diễn tiến hoặc giữ hình có chủ đích. | Chân trượt hoặc nổi, hoạt ảnh đứt nhịp hay đứng hình ngoài chủ đích. |
+| Tay và đạo cụ | Điểm cầm bám vào tay qua các tư thế. Đạo cụ nảy đúng lúc và nằm ở lớp phù hợp. | Đạo cụ lơ lửng khỏi tay, che mặt hoặc xuyên hình khác ngoài chủ đích. |
+| Đạo cụ lơ lửng không chủ đích | Vật chạm sàn, mặt đỡ hoặc tay. Vật bay, vật nổi và lớp đồ họa có chủ đích rõ trong shot. | Có khoảng hở vô cớ giữa đáy vật và mặt đỡ, hoặc tọa độ/đích lệch mốc đỡ. |
+| Bố cục và nét | Sàn và chi tiết chính dễ đọc, nét đồng nhất và boil nhẹ. Chữ và phụ đề nằm trong vùng đọc được, kể cả lúc máy nghiêng. | Chi tiết cần đọc bị cắt, nền lộ mép, nét nhấp mạnh hoặc chữ mất tương phản. |
+| Liên tục và nhịp | Chuyển cảnh và thay đổi vị trí có lý do theo nội dung. Diễn viên hoặc đạo cụ cần nối tiếp giữ vị trí và trạng thái hợp lý. | Nhân vật hay đạo cụ nhảy vị trí giữa các shot nối tiếp, nhãn hoặc chuyển cảnh đến sai nhịp. |
+
+Chạy `npm run check:scenes -- <kich_ban.json> <scenes.json>` để kiểm khai báo điểm tựa và tọa độ neo của đạo cụ trên cảnh ghép. Dùng các mốc hình để soi độ chạm thực tế của nét SVG, vùng nước và mặt đỡ. Chạy từ `studio/` để xuất bốn ảnh mỗi shot. Kết quả gồm `frames.json` ghi frame cục bộ và frame toàn video. Có thể thêm `:frame,frame,...` vào id để kiểm nhịp ngắn.
+
+~~~powershell
+node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/qa-stills.mjs <kich_ban.json> <scenes.json> out/qa shot-id
+~~~

@@ -1,0 +1,113 @@
+{
+  "title": "Mẫu dựng cảnh vàng",
+  "cast": [
+    {
+      "id": "ong-fed",
+      "name": "Ông Fed",
+      "desc": "ông già đeo kính tròn, vest xám, thẻ đeo cổ in chữ FED, luôn đứng cạnh van lãi suất"
+    },
+    {
+      "id": "dam-dong",
+      "name": "Đám đông mua vàng",
+      "desc": "năm đến tám người que đội nón, cầm phong bì tiền, xếp hàng"
+    },
+    {
+      "id": "thuong-nhan",
+      "name": "Thương nhân sàn giao dịch",
+      "desc": "áo sơ mi trắng, cà vạt đỏ, tai nghe, tay cầm cốc cà phê"
+    }
+  ],
+  "sets": [
+    {
+      "id": "tiem-vang",
+      "name": "Tiệm vàng Việt Nam",
+      "desc": "quầy kính sáng, bảng LED giá đỏ trên tường, cửa cuốn, vỉa hè có hàng người"
+    },
+    {
+      "id": "san-giao-dich",
+      "name": "Sàn giao dịch",
+      "desc": "bảng điện tử khổng lồ có biểu đồ giá vàng, dãy bàn máy tính, đèn trần trắng"
+    },
+    {
+      "id": "phong-fed",
+      "name": "Phòng máy của Fed",
+      "desc": "một cái van lãi suất khổng lồ gắn đồng hồ đo kim đỏ, ống dẫn chằng chịt"
+    },
+    {
+      "id": "cay-xang",
+      "name": "Cây xăng ở Mỹ",
+      "desc": "bảng giá số lớn, trụ bơm, ô tô xếp hàng"
+    }
+  ],
+  "lines": [
+    {
+      "i": 1,
+      "scene": "Mở đầu",
+      "title_card": null,
+      "set": "tiem-vang",
+      "speaker": "quan",
+      "expression": "dẫn chuyện",
+      "text": "Tháng một năm nay, người ta xếp hàng từ sáng sớm để mua vàng.",
+      "visual": "hàng người dài uốn quanh vỉa hè trước tiệm vàng, Quân đứng cuối hàng, ngáp",
+      "onscreen": null,
+      "camera": "toàn",
+      "sources": []
+    },
+    {
+      "i": 2,
+      "scene": "Mở đầu",
+      "title_card": null,
+      "set": "tiem-vang",
+      "speaker": "quan",
+      "expression": "dẫn chuyện",
+      "text": "Mỗi lượng vàng miếng lúc đó khoảng một trăm chín mươi triệu đồng.",
+      "visual": "cận bảng LED đỏ trên tường tiệm, số nhảy lên liên tục rồi dừng",
+      "onscreen": "SJC ~190 TRIỆU/LƯỢNG",
+      "camera": "cận",
+      "sources": [
+        "F18"
+      ]
+    },
+    {
+      "i": 9,
+      "scene": "Ngày vàng sập",
+      "title_card": "Thứ Sáu, 30/01/2026",
+      "set": "san-giao-dich",
+      "speaker": "quan",
+      "expression": "nghiêm túc",
+      "text": "Mọi chuyện bắt đầu đổi chiều vào một ngày thứ Sáu.",
+      "visual": "sàn giao dịch sáng sủa, bảng điện tử khổng lồ có biểu đồ vàng dựng đứng, thương nhân cụng cốc ăn mừng",
+      "onscreen": null,
+      "camera": "toàn",
+      "sources": []
+    },
+    {
+      "i": 56,
+      "scene": "Nghịch lý chiến tranh",
+      "title_card": null,
+      "set": "cay-xang",
+      "speaker": "cuong",
+      "expression": "cười khẩy",
+      "text": "Quân thứ hai: xăng.",
+      "visual": "domino thùng dầu đổ đập vào quân domino hình trụ bơm xăng",
+      "onscreen": null,
+      "camera": null,
+      "sources": []
+    },
+    {
+      "i": 62,
+      "scene": "Nghịch lý chiến tranh",
+      "title_card": null,
+      "set": "phong-fed",
+      "speaker": "cuong",
+      "expression": "cười khẩy",
+      "text": "Ngày mười sáu tháng chín, Phét tăng lãi suất lần đầu tiên kể từ năm hai nghìn không trăm hai mươi ba.",
+      "visual": "ông Fed dùng cả hai tay vặn van lên, kim đồng hồ đo nhảy vọt",
+      "onscreen": "16/09: LÃI SUẤT 3,75–4%",
+      "camera": "đẩy vào",
+      "sources": [
+        "F12"
+      ]
+    }
+  ]
+}
